@@ -1,0 +1,501 @@
+id_animal,nombre,especie,raza,genero,color,fecha_nacimiento_estimada,peso_kg,tiene_microchip,condicion_ingreso,fecha_actualizacion
+AN-0001,Max,Perro,Labrador,Macho,Negro,2018-05-12,28.5,True,Sano,2023-10-01 10:00:00
+AN-0002,  luna  ,Perro,Pastor Aleman,Hembra,Marron,2020-02-15,22.1,True,Enfermo,2023-10-02 11:30:00
+AN-0003,,Gato,Siames,Hembra,Blanco,2021-08-10,4.2,False,Herido,2023-10-03 09:15:00
+AN-0004,ROCKY,Perro,Bulldog,Macho,Blanco y Negro,2019-11-20,,True,Sano,2023-10-04 14:20:00
+AN-0005,Simba,GATO,Mestizo,Macho,Naranja,2022-01-05,5.1,False,Desnutrido,2023-10-05 16:45:00
+AN-0006,  koko  ,Conejo,,Macho,Gris,2023-03-12,1.8,False,Sano,2023-10-06 08:10:00
+AN-0007,Kira,Perro,  golden retriever  ,Hembra,Dorado,2017-07-22,30.2,True,Sano,2023-10-07 12:05:00
+AN-0008,Milo,Perro,Beagle,Macho,Tricolor,2021-05-30,12.5,True,Herido,2023-10-08 15:50:00
+AN-0009,Nala,Gato,Persa,Hembra,Gris,2018-09-14,3.8,True,Enfermo,2023-10-09 10:25:00
+AN-0010,Thor,PERRO,Husky,Macho,Blanco y Gris,2019-12-01,25.4,True,Sano,2023-10-10 17:30:00
+AN-0011,Mia,Gato,  mestizo  ,Hembra,Negro,2022-11-11,3.2,False,Sano,2023-10-11 09:40:00
+AN-0012,Bruno,Perro,Boxer,Macho,Marron,2020-04-18,27.8,True,Desnutrido,2023-10-12 11:15:00
+AN-0013,,Perro,Mestizo,Hembra,Negro,2021-02-25,15.6,False,Sano,2023-10-13 14:00:00
+AN-0014,Coco,Conejo,Enano,Macho,Blanco,2023-01-10,,False,Sano,2023-10-14 16:20:00
+AN-0015,  bimba  ,Perro,Bichon Maltes,Hembra,Blanco,2020-08-05,5.5,True,Enfermo,2023-10-15 10:55:00
+AN-0016,Lola,Perro,Yorkshire,Hembra,Gris,2016-09-19,3.1,True,Sano,2023-10-16 08:30:00
+AN-0017,Leo,Gato,Sphynx,Macho,Rosa,2021-12-05,4.5,True,Sano,2023-10-17 12:45:00
+AN-0018,ZEUS,Perro,Doberman,Macho,Negro y Fuego,2018-03-22,35.0,True,Herido,2023-10-18 15:10:00
+AN-0019,  nina  ,Gato,Mestizo,Hembra,Carey,2022-06-30,3.9,False,Enfermo,2023-10-19 09:20:00
+AN-0020,Toby,PERRO,Cocker,Macho,Dorado,2019-07-14,14.2,True,Sano,2023-10-20 11:40:00
+AN-0021,,Conejo,Belier,Hembra,Blanco y Negro,2023-05-01,2.1,False,Sano,2023-10-21 16:05:00
+AN-0022,Gala,Perro,  galgo  ,Hembra,Atigrado,2020-10-10,21.5,True,Desnutrido,2023-10-22 14:30:00
+AN-0023,Odin,Perro,Mastin,Macho,Arena,2017-01-15,45.8,True,Sano,2023-10-23 10:15:00
+AN-0024,Felix,GATO,Comun Europeo,Macho,Naranja y Blanco,2021-04-08,,False,Herido,2023-10-24 08:50:00
+AN-0025,  linda  ,Perro,Chihuahua,Hembra,Crema,2022-09-12,2.5,True,Sano,2023-10-25 13:25:00
+AN-0026,Rex,Perro,Pastor Belga,Macho,Negro,2019-11-05,29.3,True,Sano,2023-10-26 17:00:00
+AN-0027,Misha,Gato,Azul Ruso,Hembra,Gris,2020-03-25,4.1,True,Enfermo,2023-10-27 11:10:00
+AN-0028,,Perro,Mestizo,Macho,Blanco,2021-08-18,18.7,False,Sano,2023-10-28 09:35:00
+AN-0029,CHISPA,Perro,Bodeguero,Hembra,Blanco y Negro,2022-02-14,8.4,True,Sano,2023-10-29 15:45:00
+AN-0030,  tom  ,Gato,,Macho,Gris y Blanco,2018-06-20,5.8,True,Sano,2023-10-30 12:20:00
+AN-0031,Duna,Perro,Pointer,Hembra,Blanco y Naranja,2019-09-08,24.1,True,Herido,2023-10-31 16:30:00
+AN-0032,Lucky,PERRO,Border Collie,Macho,Blanco y Negro,2020-12-12,19.5,True,Sano,2023-11-01 10:40:00
+AN-0033,Pelusa,Conejo,Angora,Hembra,Blanco,2023-02-28,1.9,False,Sano,2023-11-02 14:15:00
+AN-0034,  baloo  ,Perro,Terranova,Macho,Negro,2017-05-05,,True,Sano,2023-11-03 09:05:00
+AN-0035,Sira,Gato,Mestizo,Hembra,Negro,2021-10-10,3.5,False,Enfermo,2023-11-04 11:55:00
+AN-0036,Rambo,Perro,Bulldog Frances,Macho,Fawn,2022-04-16,12.8,True,Sano,2023-11-05 15:25:00
+AN-0037,Cleo,GATO,Siames,Hembra,Crema,2019-08-22,4.0,True,Sano,2023-11-06 13:10:00
+AN-0038,,Perro,  podenco  ,Macho,Canela,2020-01-30,16.3,False,Desnutrido,2023-11-07 10:45:00
+AN-0039,MAYA,Perro,Malamute,Hembra,Gris y Blanco,2018-11-11,32.4,True,Sano,2023-11-08 16:50:00
+AN-0040,  garfield  ,Gato,Persa,Macho,Naranja,2017-07-07,6.2,True,Enfermo,2023-11-09 08:20:00
+AN-0041,Aria,Perro,Mestizo,Hembra,Negro y Fuego,2021-06-15,20.1,True,Sano,2023-11-10 12:35:00
+AN-0042,Duke,Perro,Dogo Argentino,Macho,Blanco,2019-02-20,42.5,True,Sano,2023-11-11 14:10:00
+AN-0043,Luna,Gato,Carey,Hembra,Multicolor,2022-08-05,3.7,False,Herido,2023-11-12 09:55:00
+AN-0044,  chester  ,PERRO,Beagle,Macho,Tricolor,2020-05-18,,True,Sano,2023-11-13 11:25:00
+AN-0045,Molly,Perro,Basset Hound,Hembra,Tricolor,2018-10-25,23.6,True,Sano,2023-11-14 15:40:00
+AN-0046,Salem,Gato,Comun Europeo,Macho,Negro,2021-01-12,4.8,True,Sano,2023-11-15 10:15:00
+AN-0047,,Conejo,Toy,Macho,Marron,2023-04-20,1.2,False,Sano,2023-11-16 13:50:00
+AN-0048,Tyson,Perro,Staffordshire,Macho,Atigrado,2019-06-08,26.7,True,Sano,2023-11-17 16:20:00
+AN-0049,  kiwi  ,GATO,Mestizo,Hembra,Blanco y Negro,2022-03-14,3.4,False,Desnutrido,2023-11-18 09:10:00
+AN-0050,Lassie,Perro,  collie  ,Hembra,Sable,2017-12-01,22.9,True,Sano,2023-11-19 11:45:00
+AN-0051,Rocky,Perro,Labrador,Macho,Amarillo,2020-07-22,31.0,True,Sano,2023-11-20 14:30:00
+AN-0052,  bela  ,Perro,Pastor Aleman,Hembra,Negro y Fuego,2021-02-18,25.5,True,Enfermo,2023-11-21 08:55:00
+AN-0053,,Gato,Siames,Macho,Crema,2019-09-10,5.0,False,Herido,2023-11-22 12:20:00
+AN-0054,MAX,Perro,Bulldog,Macho,Atigrado,2018-11-05,,True,Sano,2023-11-23 15:10:00
+AN-0055,Nala,GATO,Mestizo,Hembra,Gris,2022-05-20,4.1,False,Desnutrido,2023-11-24 10:40:00
+AN-0056,  toby  ,Conejo,,Macho,Blanco,2023-01-15,1.6,False,Sano,2023-11-25 13:15:00
+AN-0057,Luna,Perro,  golden retriever  ,Hembra,Blanco,2019-04-12,28.7,True,Sano,2023-11-26 16:50:00
+AN-0058,Coco,Perro,Beagle,Macho,Tricolor,2021-08-30,13.2,True,Herido,2023-11-27 09:25:00
+AN-0059,Simba,Gato,Persa,Macho,Blanco,2020-06-14,4.5,True,Enfermo,2023-11-28 11:55:00
+AN-0060,Kira,PERRO,Husky,Hembra,Gris y Blanco,2018-12-25,22.8,True,Sano,2023-11-29 14:40:00
+AN-0061,Leo,Gato,  mestizo  ,Macho,Naranja,2022-02-11,4.9,False,Sano,2023-11-30 08:30:00
+AN-0062,Milo,Perro,Boxer,Macho,Atigrado,2019-07-18,29.1,True,Desnutrido,2023-12-01 12:10:00
+AN-0063,,Perro,Mestizo,Hembra,Marron,2021-10-25,17.4,False,Sano,2023-12-02 15:35:00
+AN-0064,Thor,Conejo,Enano,Macho,Gris,2023-06-10,,False,Sano,2023-12-03 10:05:00
+AN-0065,  mia  ,Perro,Bichon Maltes,Hembra,Blanco,2020-03-05,4.8,True,Enfermo,2023-12-04 13:45:00
+AN-0066,Bruno,Perro,Yorkshire,Macho,Negro y Fuego,2017-09-19,3.5,True,Sano,2023-12-05 16:20:00
+AN-0067,Bimba,Gato,Sphynx,Hembra,Gris,2022-01-05,3.8,True,Sano,2023-12-06 09:50:00
+AN-0068,ZEUS,Perro,Doberman,Macho,Marron,2019-05-22,33.5,True,Herido,2023-12-07 11:25:00
+AN-0069,  nina  ,Gato,Mestizo,Hembra,Blanco y Negro,2021-08-30,4.2,False,Enfermo,2023-12-08 14:10:00
+AN-0070,Toby,PERRO,Cocker,Macho,Negro,2020-02-14,13.8,True,Sano,2023-12-09 16:55:00
+AN-0071,,Conejo,Belier,Macho,Marron,2023-07-01,2.3,False,Sano,2023-12-10 08:40:00
+AN-0072,Gala,Perro,  galgo  ,Hembra,Negro,2018-11-10,23.1,True,Desnutrido,2023-12-11 12:15:00
+AN-0073,Odin,Perro,Mastin,Macho,Atigrado,2021-04-15,48.2,True,Sano,2023-12-12 15:50:00
+AN-0074,Felix,GATO,Comun Europeo,Macho,Gris Tigre,2022-09-08,,False,Herido,2023-12-13 10:30:00
+AN-0075,  linda  ,Perro,Chihuahua,Hembra,Blanco,2020-12-12,2.8,True,Sano,2023-12-14 13:05:00
+AN-0076,Rex,Perro,Pastor Belga,Macho,Marron,2017-06-05,27.9,True,Sano,2023-12-15 16:40:00
+AN-0077,Misha,Gato,Azul Ruso,Hembra,Gris Oscuro,2019-10-25,4.4,True,Enfermo,2023-12-16 09:10:00
+AN-0078,,Perro,Mestizo,Macho,Tricolor,2022-01-18,15.2,False,Sano,2023-12-17 11:45:00
+AN-0079,CHISPA,Perro,Bodeguero,Hembra,Blanco,2021-05-14,9.1,True,Sano,2023-12-18 14:20:00
+AN-0080,  tom  ,Gato,,Macho,Naranja,2020-08-20,5.2,True,Sano,2023-12-19 16:55:00
+AN-0081,Duna,Perro,Pointer,Hembra,Negro y Blanco,2018-03-08,25.6,True,Herido,2023-12-20 08:35:00
+AN-0082,Lucky,PERRO,Border Collie,Macho,Mirlo,2022-07-12,18.9,True,Sano,2023-12-21 12:10:00
+AN-0083,Pelusa,Conejo,Angora,Hembra,Gris,2023-09-28,2.0,False,Sano,2023-12-22 15:45:00
+AN-0084,  baloo  ,Perro,Terranova,Macho,Marron,2019-11-05,,True,Sano,2023-12-23 10:20:00
+AN-0085,Sira,Gato,Mestizo,Hembra,Carey,2020-04-10,3.9,False,Enfermo,2023-12-24 13:55:00
+AN-0086,Rambo,Perro,Bulldog Frances,Macho,Blanco y Negro,2021-09-16,11.5,True,Sano,2023-12-25 16:30:00
+AN-0087,Cleo,GATO,Siames,Hembra,Blanco y Marron,2018-02-22,4.3,True,Sano,2023-12-26 09:05:00
+AN-0088,,Perro,  podenco  ,Macho,Blanco y Naranja,2022-06-30,14.8,False,Desnutrido,2023-12-27 11:40:00
+AN-0089,MAYA,Perro,Malamute,Hembra,Negro y Blanco,2017-08-11,30.5,True,Sano,2023-12-28 14:15:00
+AN-0090,  garfield  ,Gato,Persa,Macho,Blanco,2019-01-07,5.9,True,Enfermo,2023-12-29 16:50:00
+AN-0091,Aria,Perro,Mestizo,Hembra,Marron Oscuro,2020-11-15,19.4,True,Sano,2023-12-30 08:25:00
+AN-0092,Duke,Perro,Dogo Argentino,Macho,Blanco,2021-03-20,41.2,True,Sano,2023-12-31 12:00:00
+AN-0093,Luna,Gato,Carey,Hembra,Negro y Naranja,2018-10-05,4.0,False,Herido,2024-01-01 15:35:00
+AN-0094,  chester  ,PERRO,Beagle,Macho,Bicolor,2022-04-18,,True,Sano,2024-01-02 10:10:00
+AN-0095,Molly,Perro,Basset Hound,Hembra,Blanco y Limon,2019-09-25,22.4,True,Sano,2024-01-03 13:45:00
+AN-0096,Salem,Gato,Comun Europeo,Macho,Gris,2020-06-12,5.1,True,Sano,2024-01-04 16:20:00
+AN-0097,,Conejo,Toy,Macho,Blanco y Gris,2023-11-20,1.4,False,Sano,2024-01-05 08:55:00
+AN-0098,Tyson,Perro,Staffordshire,Macho,Negro,2021-02-08,25.3,True,Sano,2024-01-06 12:30:00
+AN-0099,  kiwi  ,GATO,Mestizo,Hembra,Tricolor,2018-07-14,3.6,False,Desnutrido,2024-01-07 15:05:00
+AN-0100,Lassie,Perro,  collie  ,Hembra,Tricolor,2020-12-01,21.8,True,Sano,2024-01-08 10:40:00
+AN-0101,  Coco  ,Perrro,Mestizo,macho,Marrón,2017-04-12,14.2,True,Sano,2026-05-02 18:45:01
+AN-0102,Thor,Gato,Persa,HEMBRA,Gris,2019-11-30,3.8,False,Enfermo,2026-05-02 18:45:01
+AN-0103,Mia,Pájaro,NULL,H,Amarillo,2022-08-15,0.45,False,Sano,2026-05-02 18:45:01
+AN-0104,NULL,Dragón,Fuego,M,Rojo,2025-02-30,850.0,True,Herido,2026-05-02 18:45:01
+AN-0105,Kira,Perro,Beagle,Hembra,Tricolor,2020-05-10,12.0,SI,Sano,2026-05-02 18:45:01
+AN-0106,Nala,GATO,Siames,H,Blanco,2021-01-01,NaN,False,En observación,2026-05-02 18:45:01
+AN-0107,PEPE,Perro,Labrador,MACHO,Negro,12/05/2018,30.5,True,Sano,2026-05-02 18:45:01
+AN-0108,Lola,Conejo,Enano,Hembra,Blanco,2022-03-20,1.2,NO,Sano,2026-05-02 18:45:01
+AN-0109,Toby,Perro,Husky,Macho,Gris/Blanco,2016-10-15,25.4,True,Sano,2026-05-02 18:45:01
+AN-0110,Bimba,Gato,Comun,Hembra,Atigrado,2028-05-20,4.1,False,Sano,2026-05-02 18:45:01
+AN-0111,Bruno,Perro,Boxer,Macho,Canela,2019-07-12,650.0,True,Enfermo,2026-05-02 18:45:01
+AN-0112,Zoe,Hamster,Ruso,H,Gris,2023-01-10,0.05,False,Sano,2026-05-02 18:45:01
+AN-0113,Lucas,Perrro,Mestizo,macho,Canela,2021-04-15,12.5,True,Sano,2026-05-02 18:45:01
+AN-0114,Pipo,Gato,Persa,Macho,Blanco,2020-06-05,4.5,True,Sano,2026-05-02 18:45:01
+AN-0115,Bella,Perro,Caniche,Hembra,Blanco,2015-12-25,5.2,True,Desnutrido,2026-05-02 18:45:01
+AN-0116,Leo,Gato,Siames,Macho,Crema,2022-09-14,3.9,False,Sano,2026-05-02 18:45:01
+AN-0117,Kira,Perro,Husky,Hembra,Negro/Gris,2018-11-20,24.1,True,Herido,2026-05-02 18:45:01
+AN-0118,Thor,Perro,Pastor Aleman,Macho,Negro/Fuego,2017-03-05,32.0,True,Sano,2026-05-02 18:45:01
+AN-0119,Mia,Gato,Mestizo,Hembra,Negro,2021-05-12,NaN,False,Sano,2026-05-02 18:45:01
+AN-0120,Coco,Pájaro,Canario,Macho,Amarillo,2023-05-01,0.02,False,Sano,2026-05-02 18:45:01
+AN-0121,Pipo,Gato,None,macho,Gris,2020-04-10,4.1,True,Sano,2026-05-02 18:45:01
+AN-0122,Luna,Perro,Labrador,H,Marrón,2019-02-14,28.2,True,Enfermo,2026-05-02 18:45:01
+AN-0123,Simba,Gato,Persa,Macho,Naranja,2021-12-12,5.0,False,Sano,2026-05-02 18:45:01
+AN-0124,Nala,Perro,Beagle,Hembra,Tricolor,2020-08-08,11.5,True,Sano,2026-05-02 18:45:01
+AN-0125,Toby,Conejo,Belier,Macho,Gris,2022-11-11,2.1,False,Sano,2026-05-02 18:45:01
+AN-0126,Lola,Perro,Chihuahua,Hembra,Arena,2021-03-03,2.5,True,Herido,2026-05-02 18:45:01
+AN-0127,Bruno,Gato,Angora,Macho,Blanco,2018-06-06,4.8,True,Sano,2026-05-02 18:45:01
+AN-0128,Zoe,Pájaro,Periquito,Hembra,Verde,2023-07-07,0.04,False,Sano,2026-05-02 18:45:01
+AN-0129,Thor,Perro,Golden,Macho,Dorado,2017-09-09,35.0,True,Sano,2026-05-02 18:45:01
+AN-0130,Kira,Tortuga,Rusa,Hembra,Verde/Marron,2010-01-01,1.5,False,Sano,2026-05-02 18:45:01
+AN-0131,Bimba,Unicornio,Magico,H,Arcoiris,2024-13-01,450.0,True,Sano,2026-05-02 18:45:01
+AN-0132,Lucas,Perro,Mestizo,Macho,Negro,2019-04-20,15.2,True,Sano,2026-05-02 18:45:01
+AN-0133,Mia,Gato,Siames,Hembra,Crema,2022-02-02,3.5,False,Desnutrido,2026-05-02 18:45:01
+AN-0134,Coco,Hamster,Sirio,Macho,Dorado,2023-08-08,0.15,False,Sano,2026-05-02 18:45:01
+AN-0135,Bella,Perro,Dalmata,Hembra,Blanco/Negro,2018-10-10,22.0,True,Sano,2026-05-02 18:45:01
+AN-0136,Leo,Gato,Mestizo,Macho,Naranja,2021-06-06,4.2,False,Enfermo,2026-05-02 18:45:01
+AN-0137,Toby,Perro,Pointer,Macho,Blanco/Marron,2019-05-05,26.5,True,Sano,2026-05-02 18:45:01
+AN-0138,Nala,Perro,Mestizo,Hembra,Marrón,2020-03-03,18.0,True,Herido,2026-05-02 18:45:01
+AN-0139,Lola,Gato,Comun,Hembra,Gris,2022-01-01,3.8,True,Sano,2026-05-02 18:45:01
+AN-0140,Bruno,Hamster,Ruso,Macho,Blanco,2023-09-09,0.06,False,Sano,2026-05-02 18:45:01
+AN-0141,Zoe,Perro,Yorkshire,Hembra,Gris/Fuego,2021-12-12,3.2,True,Sano,2026-05-02 18:45:01
+AN-0142,Thor,Gato,Siames,Macho,Blanco,2019-07-07,4.0,True,En observación,2026-05-02 18:45:01
+AN-0143,Mia,Pájaro,Canario,Hembra,Amarillo,2023-02-02,0.03,False,Sano,2026-05-02 18:45:01
+AN-0144,Coco,Perro,Boxer,Macho,Atigrado,2017-11-11,29.0,True,Sano,2026-05-02 18:45:01
+AN-0145,Bella,Conejo,Enano,Hembra,Gris,2022-04-04,1.1,False,Sano,2026-05-02 18:45:01
+AN-0146,Kira,Dragón,,M,Negro,2023-01-11,9.4,0,En observación,2026-05-02 18:45:00
+AN-0147,Toby,Dragón,Siames,H,Atigrado,2021-09-16,12.9,1,Enfermo,2026-05-02 18:45:00
+AN-0148,Simba,Tortuga,Comun, Macho,Canela,2020-07-25,29.6,False,Enfermo,2026-05-02 18:45:00
+AN-0149,Lola,Tortuga,Persa,h,Blanco,2015-01-29,15.5,True,En observación,2026-05-02 18:45:00
+AN-0150,Bella,Conejo,Mestizo,H,Negro,31/02/2023,6.1,SI,En observación,2026-05-02 18:45:00
+AN-0151,Max,GATO,NULL,M,Naranja,2022-09-21,16.4,True,Herido,2026-05-02 18:45:00
+AN-0152,Bimba,gato ,Labrador,Hembra,Marrón,2021-03-07,12.3,True,Desnutrido,2026-05-02 18:45:00
+AN-0153,Lucas,GATO,Labrador,H,Blanco y Negro,2022-09-06,23.9,NO,Desnutrido,2026-05-02 18:45:00
+AN-0154,Leo,Dragón,Labrador,macho,Negro,2016-05-13,20.1,1,Desnutrido,2026-05-02 18:45:00
+AN-0155,Bella,Pájaro,Mestizo,HEMBRA,Canela,2022-03-15,33.9,1,Herido,2026-05-02 18:45:00
+AN-0156,Leo,Tortuga,NULL,HEMBRA,Marrón,2019-04-13,13.8,False,Desnutrido,2026-05-02 18:45:00
+AN-0157,Max,Tortuga,Beagle,h,Atigrado,2016-08-01,3.5,SI,Desnutrido,2026-05-02 18:45:00
+AN-0158,Bimba,Dragón,Caniche,HEMBRA,Canela,2019-08-30,13.1,0,Herido,2026-05-02 18:45:00
+AN-0159,Lucas,GATO,Mestizo,H,Naranja,2015-04-26,8.2,NO,Enfermo,2026-05-02 18:45:00
+AN-0160,Coco,Conejo,Bulldog, Macho,Blanco,15-10-2020,NaN,True,Desnutrido,2026-05-02 18:45:00
+AN-0161,Lucas,Gato,Beagle,Hembra,Gris,2018-08-24,32.2,NO,Sano,2026-05-02 18:45:00
+AN-0162,Max,gato ,Comun,H,Negro,2020-04-07,8.3,NO,En observación,2026-05-02 18:45:00
+AN-0163,Kira,Dragón,NULL,HEMBRA,Atigrado,2015-01-19,32.3,True,Herido,2026-05-02 18:45:00
+AN-0164,Luna,gato ,Caniche,macho,Atigrado,2022-03-07,4.2,NO,Enfermo,2026-05-02 18:45:00
+AN-0165,Rocky,Conejo,Labrador,H,Canela,2018-04-08,850.0,1,Sano,2026-05-02 18:45:00
+AN-0166,Bella,T-Rex,Caniche,H,Atigrado,2017-06-14,21.5,SI,En observación,2026-05-02 18:45:00
+AN-0167,Mia,Conejo,Caniche,Hembra,Marrón,2018-08-18,16.5,NO,Sano,2026-05-02 18:45:00
+AN-0168,Kira,Pájaro,Labrador,Hembra,Marrón,2019-12-23,10.4,NO,Sano,2026-05-02 18:45:00
+AN-0169,NULL,Pájaro,NULL,Hembra,Canela,2022-05-22,31.2,NO,Sano,2026-05-02 18:45:00
+AN-0170,Leo,Perrro,NULL,macho,Blanco y Negro,2016-06-09,25.1,1,Desnutrido,2026-05-02 18:45:00
+AN-0171,  Pepe  ,GATO,Labrador,H,Negro,2017-02-08,18.5,SI,Enfermo,2026-05-02 18:45:00
+AN-0172,Kira,Gato,,H,Canela,2020-04-17,16.3,1,Herido,2026-05-02 18:45:00
+AN-0173,Bella,gato ,Caniche,Hembra,Negro,2023-01-27,4.5,False,Sano,2026-05-02 18:45:00
+AN-0174,Bella,Pájaro,Mestizo,H,Marrón,2021-05-11,25.5,False,Desnutrido,2026-05-02 18:45:00
+AN-0174,nemo,Pájaro,,Macho,Atigrado,31/02/2023,8.7,1,Desnutrido,2026-05-02 18:45:00
+AN-0176,Kira,Gato,Bulldog,Macho,Negro,2018-12-16,12.6,True,Herido,2026-05-02 18:45:00
+AN-0177,Simba,Gato,NULL,Macho,Canela,2018-06-23,13.0,False,En observación,2026-05-02 18:45:00
+AN-0178,Toby,Conejo,Bulldog, Macho,Gris,2018-12-28,5.2,1,Desnutrido,2026-05-02 18:45:00
+AN-0179,Luna,Hamster,Beagle,H,Marrón,2015-11-11,9.7,0,Sano,2026-05-02 18:45:00
+AN-0180,NULL,Tortuga,Labrador,H,Blanco,2028-10-15,,0,En observación,2026-05-02 18:45:00
+AN-0181,Kira,Gato,Siames,HEMBRA,Marrón,2018-06-25,8.0,NO,Sano,2026-05-02 18:45:00
+AN-0182,,Gato,Comun,Macho,Atigrado,2017-12-12,29.9,True,Enfermo,2026-05-02 18:45:00
+AN-0183,Rocky,Gato,Caniche,h,Blanco,2015-11-05,31.8,SI,Sano,2026-05-02 18:45:00
+AN-0184,Nala,Conejo,Caniche,macho,Blanco y Negro,2017-02-02,15.6,1,Sano,2026-05-02 18:45:00
+AN-0185,Thor,Hamster,Labrador,Hembra,Canela,2019-12-06,11.1,SI,En observación,2026-05-02 18:45:00
+AN-0186,Bella,T-Rex,Comun,h,Blanco y Negro,2015-06-25,25.3,NO,Enfermo,2026-05-02 18:45:00
+AN-0187,Leo,Hamster,Bulldog,M,Blanco,2020-12-04,4.2,SI,Desnutrido,2026-05-02 18:45:00
+AN-0188,Kira,Gato,Persa,macho,Negro,2015-08-02,33.0,0,Sano,2026-05-02 18:45:00
+AN-0189,NULL,Pájaro,Labrador,H,Gris,2020-04-02,21.4,0,Herido,2026-05-02 18:45:00
+AN-0190,Bimba,GATO,,HEMBRA,Blanco y Negro,2020-01-28,32.2,0,Sano,2026-05-02 18:45:00
+AN-0191,NULL,Hamster,Siames, Macho,Gris,2019-02-15,14.8,1,Enfermo,2026-05-02 18:45:00
+AN-0192,Bella,GATO,Caniche,macho,Marrón,2018-10-02,32.5,NO,Sano,2026-05-02 18:45:00
+AN-0193,Lucas,Perrro,,M,Negro,2022-05-06,2.9,0,Sano,2026-05-02 18:45:00
+AN-0194,Nala,Gato,Labrador,M,Blanco,2020-07-18,4.9,SI,Enfermo,2026-05-02 18:45:00
+AN-0195,Thor,Gato,Labrador, Macho,Gris,2023-02-10,2.3,False,Enfermo,2026-05-02 18:45:00
+AN-0196,Max,Hamster,Persa,M,Canela,2017-06-17,27.7,True,Sano,2026-05-02 18:45:00
+AN-0197,Leo,Dragón,Comun,H,Negro,2016-02-01,22.6,True,Sano,2026-05-02 18:45:00
+AN-0198,Bella,Dragón,Persa, Macho,Gris,2020-03-31,29.5,0,Sano,2026-05-02 18:45:00
+AN-0199,Lola,Gato,Beagle,h,Blanco,2019-02-21,2.4,True,Enfermo,2026-05-02 18:45:00
+AN-0200,NULL,Tortuga,Caniche,HEMBRA,Negro,31/02/2023,NaN,False,Enfermo,2026-05-02 18:45:00
+AN-0201,Kira,Tortuga,Beagle, Macho,Blanco y Negro,2021-07-28,32.3,1,Sano,2026-05-02 18:45:00
+AN-0202,  Pepe  ,Pájaro,Labrador,Hembra,Blanco,2022-05-13,30.9,1,Desnutrido,2026-05-02 18:45:00
+AN-0203,Rocky,Perro,Labrador, Macho,Blanco,2019-03-23,30.2,SI,Sano,2026-05-02 18:45:00
+AN-0204,Nala,T-Rex,Labrador,HEMBRA,Negro,2022-02-24,4.3,1,Desnutrido,2026-05-02 18:45:00
+AN-0205,,Conejo,,H,Gris,2018-04-28,31.4,NO,Desnutrido,2026-05-02 18:45:00
+AN-0206,Bimba,T-Rex,NULL,H,Marrón,2020-08-16,31.3,NO,Enfermo,2026-05-02 18:45:00
+AN-0207,Luna,Tortuga,Caniche,macho,Canela,2020-08-30,17.7,True,Herido,2026-05-02 18:45:00
+AN-0208,Simba,gato ,Labrador,H,Blanco,2015-02-21,33.2,True,Sano,2026-05-02 18:45:00
+AN-0209,Simba,Gato,,H,Naranja,2015-04-01,12.8,True,En observación,2026-05-02 18:45:00
+AN-0209,Thor,Pájaro,Comun,Hembra,Marrón,2028-10-15,1.8,NO,Herido,2026-05-02 18:45:00
+AN-0211,Bella,GATO,Mestizo,macho,Naranja,2019-05-16,33.9,NO,Sano,2026-05-02 18:45:00
+AN-0212,Thor,Tortuga,Beagle, Macho,Blanco y Negro,2019-02-22,14.5,0,En observación,2026-05-02 18:45:00
+AN-0213,Simba,Hamster,Bulldog,Macho,Blanco y Negro,2015-02-01,1.7,False,En observación,2026-05-02 18:45:00
+AN-0214,Bimba,Gato,,macho,Blanco y Negro,2018-07-02,10.2,0,Sano,2026-05-02 18:45:00
+AN-0215,Thor,Conejo,Caniche,h,Atigrado,2019-04-23,24.6,0,Enfermo,2026-05-02 18:45:00
+AN-0216,Lucas,Conejo,Labrador, Macho,Blanco,2019-12-07,3.6,False,Sano,2026-05-02 18:45:00
+AN-0217,Lola,Gato,NULL,h,Naranja,2019-12-14,13.2,0,Desnutrido,2026-05-02 18:45:00
+AN-0218,Kira,Pájaro,Persa,M,Canela,2017-03-22,19.2,SI,Enfermo,2026-05-02 18:45:00
+AN-0219,,Hamster,Bulldog,h,Marrón,2022-03-13,9.2,SI,En observación,2026-05-02 18:45:00
+AN-0220,Bimba,Perro,Comun,HEMBRA,Atigrado,2017-04-29,NaN,SI,En observación,2026-05-02 18:45:00
+AN-0221,Kira,Dragón,Caniche,M,Atigrado,2018-01-11,19.9,False,En observación,2026-05-02 18:45:00
+AN-0222,Simba,Conejo,Caniche, Macho,Naranja,2018-10-03,9.3,NO,En observación,2026-05-02 18:45:00
+AN-0223,Bella,Dragón,NULL,h,Blanco y Negro,2016-04-02,20.4,1,En observación,2026-05-02 18:45:00
+AN-0224,Bella,Conejo,Siames,H,Canela,2016-03-11,18.9,NO,En observación,2026-05-02 18:45:00
+AN-0225,Max,Tortuga,Persa,HEMBRA,Canela,31/02/2023,-5.5,0,Herido,2026-05-02 18:45:00
+AN-0226,nemo,GATO,Bulldog,H,Naranja,2020-04-12,18.4,1,Herido,2026-05-02 18:45:00
+AN-0227,Toby,Gato,Bulldog,h,Negro,2019-07-11,6.2,True,Sano,2026-05-02 18:45:00
+AN-0228,Bimba,Gato,Beagle,macho,Marrón,2017-04-13,14.4,False,Desnutrido,2026-05-02 18:45:00
+AN-0229,Simba,Perrro,,H,Blanco,2016-03-15,25.0,SI,Desnutrido,2026-05-02 18:45:00
+AN-0230,Lucas,Pájaro,Mestizo,Macho,Atigrado,2022-10-26,15.1,True,En observación,2026-05-02 18:45:00
+AN-0231,Coco,T-Rex,Persa,macho,Canela,2022-07-27,31.1,0,En observación,2026-05-02 18:45:00
+AN-0232,  Pepe  ,Perrro,Caniche,macho,Blanco,2018-04-23,23.7,1,Herido,2026-05-02 18:45:00
+AN-0233,Coco,Gato,Beagle,macho,Blanco,2022-11-25,27.5,True,Herido,2026-05-02 18:45:00
+AN-0234,Lucas,gato ,Bulldog,h,Naranja,2016-02-03,29.8,SI,En observación,2026-05-02 18:45:00
+AN-0235,Mia,Pájaro,Siames,H,Canela,2015-12-30,34.4,SI,Sano,2026-05-02 18:45:00
+AN-0236,Lucas,Perrro,,Macho,Marrón,2017-05-07,10.5,0,Herido,2026-05-02 18:45:00
+AN-0237,Bella,Tortuga,Labrador,Macho,Gris,2019-09-03,24.8,NO,En observación,2026-05-02 18:45:00
+AN-0238,Simba,Tortuga,Mestizo,Hembra,Blanco,2019-06-17,6.9,NO,Sano,2026-05-02 18:45:00
+AN-0239,Kira,gato ,Comun,Hembra,Blanco y Negro,2017-03-31,26.3,NO,Sano,2026-05-02 18:45:00
+AN-0240,,Gato,Comun,Hembra,Blanco y Negro,2028-10-15,NaN,NO,Enfermo,2026-05-02 18:45:00
+AN-0241,Simba,gato ,Caniche, Macho,Canela,2020-08-18,24.1,1,Enfermo,2026-05-02 18:45:00
+AN-0242,Max,Tortuga,Caniche,h,Negro,2016-11-03,20.7,True,En observación,2026-05-02 18:45:00
+AN-0243,Lola,Perrro,Persa,macho,Gris,2022-12-26,7.2,False,Herido,2026-05-02 18:45:00
+AN-0244,Bella,Gato,NULL,h,Naranja,2021-11-01,15.8,SI,Sano,2026-05-02 18:45:00
+AN-0244,Bella,Perro,Beagle,macho,Canela,2016-12-19,15.1,SI,Desnutrido,2026-05-02 18:45:00
+AN-0246,Toby,Pájaro,Siames, Macho,Negro,2017-03-19,24.8,0,Herido,2026-05-02 18:45:00
+AN-0247,,Perrro,,Hembra,Atigrado,2023-01-07,26.3,1,Desnutrido,2026-05-02 18:45:00
+AN-0248,Lucas,Gato,Labrador,M,Naranja,2022-09-18,8.5,NO,Desnutrido,2026-05-02 18:45:00
+AN-0249,Max,Hamster,Bulldog,h,Canela,2018-04-15,2.0,SI,Enfermo,2026-05-02 18:45:00
+AN-0250,Bimba,Perro,Persa,macho,Naranja,31/02/2023,30.0,True,Desnutrido,2026-05-02 18:45:00
+AN-0251,Leo,gato ,Beagle,Hembra,Gris,2017-03-23,27.2,1,Herido,2026-05-02 18:45:00
+AN-0252,Kira,gato ,,Hembra,Marrón,2018-06-05,6.8,SI,Herido,2026-05-02 18:45:00
+AN-0253,Lola,gato ,Labrador,H,Blanco y Negro,2016-03-21,9.6,NO,Sano,2026-05-02 18:45:00
+AN-0254,Max,T-Rex,Caniche, Macho,Blanco y Negro,2015-08-29,11.3,True,Desnutrido,2026-05-02 18:45:00
+AN-0255,Mia,Gato,Persa,H,Negro,2018-10-24,29.1,NO,Sano,2026-05-02 18:45:00
+AN-0256,Luna,Conejo,Labrador,Macho,Blanco y Negro,2021-07-09,23.5,0,En observación,2026-05-02 18:45:00
+AN-0257,Lola,Pájaro,Caniche,HEMBRA,Gris,2021-08-30,30.0,NO,Herido,2026-05-02 18:45:00
+AN-0258,Mia,Pájaro,Labrador,macho,Naranja,2017-10-15,7.3,False,Herido,2026-05-02 18:45:00
+AN-0259,Bella,Conejo,Caniche,macho,Negro,2020-06-21,11.7,1,En observación,2026-05-02 18:45:00
+AN-0260,,GATO,Labrador, Macho,Canela,2016-02-10,NaN,SI,Enfermo,2026-05-02 18:45:00
+AN-0261,Luna,gato ,NULL,Hembra,Naranja,2022-01-13,4.9,SI,Sano,2026-05-02 18:45:00
+AN-0262,Bimba,Pájaro,Beagle,Macho,Atigrado,2017-12-06,2.5,1,Sano,2026-05-02 18:45:00
+AN-0263,Coco,Perro,Mestizo,Hembra,Gris,2018-09-10,28.3,0,Herido,2026-05-02 18:45:00
+AN-0264,nemo,Perrro,Caniche,Macho,Canela,2017-04-19,11.9,SI,En observación,2026-05-02 18:45:00
+AN-0265,Mia,Dragón,Labrador,macho,Negro,2018-04-10,23.5,0,En observación,2026-05-02 18:45:00
+AN-0266,Kira,Hamster,,Hembra,Blanco y Negro,2017-10-14,20.1,False,Sano,2026-05-02 18:45:00
+AN-0267,NULL,Perrro,Persa,h,Atigrado,2022-04-28,17.6,NO,Sano,2026-05-02 18:45:00
+AN-0268,Max,Dragón,Beagle,M,Atigrado,2018-05-30,25.0,0,Sano,2026-05-02 18:45:00
+AN-0269,Luna,Hamster,Siames,Hembra,Negro,2018-10-11,13.1,SI,Desnutrido,2026-05-02 18:45:00
+AN-0270,Thor,Perro,Siames,HEMBRA,Marrón,2028-10-15,-5.5,0,En observación,2026-05-02 18:45:00
+AN-0271,NULL,Gato,Labrador,macho,Blanco y Negro,2015-12-06,2.5,SI,Herido,2026-05-02 18:45:00
+AN-0272,Kira,Dragón,Comun,HEMBRA,Blanco y Negro,2019-09-12,4.3,False,Desnutrido,2026-05-02 18:45:00
+AN-0273,Mia,Perro,,M,Naranja,2022-08-22,5.5,False,En observación,2026-05-02 18:45:00
+AN-0274,NULL,Hamster,Comun,M,Gris,2020-04-08,23.5,1,Herido,2026-05-02 18:45:00
+AN-0275,  Pepe  ,Perrro,Mestizo,h,Marrón,31/02/2023,850.0,True,Desnutrido,2026-05-02 18:45:00
+AN-0276,,Perrro,NULL,HEMBRA,Atigrado,2018-09-04,31.9,1,Desnutrido,2026-05-02 18:45:00
+AN-0277,Simba,Hamster,Comun,Hembra,Blanco,2021-03-16,24.1,1,Desnutrido,2026-05-02 18:45:00
+AN-0278,  Pepe  ,Conejo,Bulldog,M,Negro,2015-06-07,10.0,0,En observación,2026-05-02 18:45:00
+AN-0279,  Pepe  ,Tortuga,Mestizo,Macho,Blanco y Negro,2019-03-27,22.1,False,Enfermo,2026-05-02 18:45:00
+AN-0279,Luna,Conejo,Bulldog,macho,Canela,15-10-2020,NaN,SI,Sano,2026-05-02 18:45:00
+AN-0281,Leo,Gato,NULL,macho,Gris,2018-04-25,32.2,False,Desnutrido,2026-05-02 18:45:00
+AN-0282,,T-Rex,Siames,h,Blanco y Negro,2016-01-27,2.8,False,Desnutrido,2026-05-02 18:45:00
+AN-0283,Simba,T-Rex,, Macho,Naranja,2016-10-27,11.2,NO,Sano,2026-05-02 18:45:00
+AN-0284,NULL,GATO,Persa, Macho,Marrón,2022-12-27,30.6,False,Sano,2026-05-02 18:45:00
+AN-0285,Toby,Tortuga,Persa,H,Atigrado,2021-01-18,34.1,1,Sano,2026-05-02 18:45:00
+AN-0286,Lola,Tortuga,NULL,h,Gris,2022-01-23,10.5,False,Enfermo,2026-05-02 18:45:00
+AN-0287,Bimba,Gato,Siames,h,Canela,2021-05-30,33.1,1,Desnutrido,2026-05-02 18:45:00
+AN-0288,Kira,Gato,Bulldog,macho,Atigrado,2021-10-07,6.8,NO,Desnutrido,2026-05-02 18:45:00
+AN-0289,Rocky,Gato,,h,Blanco,2015-10-07,30.6,NO,Sano,2026-05-02 18:45:00
+AN-0290,Rocky,Perro,NULL,Hembra,Marrón,2023-01-07,19.9,False,Herido,2026-05-02 18:45:00
+AN-0291,NULL,Perro,Labrador,Hembra,Blanco,2019-12-04,24.1,False,Sano,2026-05-02 18:45:00
+AN-0292,Leo,Hamster,Bulldog,h,Blanco y Negro,2023-02-24,29.5,SI,Herido,2026-05-02 18:45:00
+AN-0293,Toby,T-Rex,,Hembra,Negro,2023-03-08,17.0,True,Desnutrido,2026-05-02 18:45:00
+AN-0294,Lola,gato ,Beagle, Macho,Negro,2021-11-19,5.0,NO,En observación,2026-05-02 18:45:00
+AN-0295,Lucas,Tortuga,Siames,macho,Naranja,2016-12-18,10.5,SI,Enfermo,2026-05-02 18:45:00
+AN-0296,Nala,Perrro,Labrador,M,Canela,2018-07-23,5.0,NO,Sano,2026-05-02 18:45:00
+AN-0297,Kira,Tortuga,Bulldog,H,Canela,2022-03-29,13.7,1,Sano,2026-05-02 18:45:00
+AN-0298,Kira,Perro,Caniche, Macho,Blanco y Negro,2019-04-25,12.1,False,Enfermo,2026-05-02 18:45:00
+AN-0299,Bella,Tortuga,Labrador,macho,Blanco,2016-04-01,9.6,False,Sano,2026-05-02 18:45:00
+AN-0300,Lola,Tortuga,Comun,M,Negro,31/02/2023,NULL,NO,En observación,2026-05-02 18:45:00
+AN-0301,LUNA,Perro ,Caniche,M,Canela,2017-05-08,24.8,No,SANO,2026-05-02 18:45:00
+AN-0302,Bella,Tortuga,Persa,Masculino,Blanco,2020-12-15,32.6,0,Desnutrido,2026-05-02 18:45:00
+AN-0303,Rocky,Pájaro,Caniche,M,Gris,2021-05-04,16.8,0,Desnutrido,2026-05-02 18:45:00
+AN-0304,LUNA,Pajaro,Caniche,M,Marrón,2021-05-17,,No,sano,2026-05-02 18:45:00
+AN-0305,Rocky,Hamster,Bulldog,H,Canela,2015-08-07,17.9,F,En observación,2026-05-02 18:45:00
+AN-0306,Simba,Perro,N/A,femenino,BLANCO,2021-03-06,19,8,No,Enfermo,2026-05-02 18:45:00
+AN-0307,Kira,Pajaro,Bulldog,m,Naranja,2021-12-20,11.4,T,Herido,2026-05-02 18:45:00
+AN-0308,Nala,Pajaro,Desc.,M,Negro,2020/07/25,2.7,Si,Enfermo,2026-05-02
+AN-0309,Bella,Conejo,Comun,Macho,blanco,2016-01-20,28.0,0,Herido leve,2026-05-02 18:45:00
+AN-0310,LUNA,Perro,Siames,HEMBRA,N/A,2017-01-29,15.9,No,Sano,2026-05-02 18:45:00
+AN-0311,Kira,Conejo,N/A,femenino,Gris,2021-09-29,23.6,True,Desnutrido,2026-05-02 18:45:00
+AN-0312, mAx ,Perro ,mestizo,Hembra,N/A,2020-11-28,9.0,F,Sano,2026-05-02 18:45:00
+AN-0313,Bella,Gata,Caniche,Macho,Negro,2015-06-13,21.0,False,En observación,2026-05-02 18:45:00
+AN-0314,Rocky,Pajaro,Desc.,HEMBRA,BLANCO,2022-10-22,10.0,False,Sano,2026-05-02 18:45:00
+AN-0315,Rocky,Pajaro,Labrador,H,Marrón,25/01/2015,15.9,False,sano,2026-05-02 18:45:00
+AN-0316,Rocky,Pájaro,Beagle,Hembra,N/A,2019-09-29,9.9,Si,sano,2026-05-02 18:45:00
+AN-0317,Kira,Tortuga,Comun,H,Canela,2021-03-06,20.5,1,Sano,2026-05-02 18:45:00
+AN- 0318,Nala,Gato,mestizo,macho,Blanco,2015-07-22,19.6,F,En observación,2026-05-02 18:45:00
+AN-0319,Simba,Gata,Bulldog,Masculino,Negro,2015-08-18,31.2,0,En observación,2026-05-02 18:45:00
+AN-0320,Max,Perro ,N/A,m,Negro,2015-03-22,30.0,True,Sano,2026-05-02 18:45:00
+AN-0321,Luna,Pájaro,N/A,m,Gris,2019-11-09,7.7,Si,Sano,2026-05-02 18:45:00
+AN-0322,Lucas,Perro,Desc.,macho,blanco,2020-07-03,19.5,F,Enfermo,2026-05-02
+AN-0323,Max,Pajaro,mestizo,femenino,N/A,2019-02-08,27.8,0,Sano,2026-05-02 18:45:00
+AN-0324,Thor,Pájaro,mestizo,H,N/A,2015-06-08,27,9,T,sano,2026-05-02 18:45:00
+AN-0325,Lucas,Gata,Persa,Macho,Gris,2019-11-30,11.1,Si,Herido,2026-05-02 18:45:00
+AN-0326,Mia,Gato,Labrador,HEMBRA,Marrón,2022-04-01,30.5,0,Herido leve,2026-05-02 18:45:00
+AN-0327,Bimba,Perro,Bulldog,femenino,Negro,2015-05-18,28.0,False,Herido leve,2026-05-02 18:45:00
+AN-0328,Rocky,Hamster,Comun,Masculino,BLANCO,2023-03-03,25.0,No,Desnutrido,2026-05-02 18:45:00
+AN-0329,Rocky,Pájaro,Siames,M,Naranja,2021-07-19,29.9,Si,sano,2026-05-02 18:45:00
+AN-0330,Thor,Pájaro,Siames,Hembra,Canela,29/09/2016,22.4,1,SANO,2026-05-02 18:45:00
+AN-0331,LUNA,Conejo,Caniche,macho,Blanco,2022-10-05,20.7,0,En observación,2026-05-02 18:45:00
+AN-0332,Mia,Perro ,Persa,macho,Canela,2016-04-22,6.7,False,sano,2026-05-02 18:45:00
+AN-0333,Bimba,Gato,Bulldog,Hembra,Negro,2015-08-27,16.9,T,Sano,2026-05-02 18:45:00
+AN-0334,Coco,Perro ,Bulldog,Masculino,N/A,2020-03-23,19.6,True,Herido leve,2026-05-02 18:45:00
+AN-0335,Lola,Hamster,Bulldog,m,Blanco,2018-01-09,30.5,0,Enfermo,2026-05-02 18:45:00
+an-0336,Bimba,Tortuga,Mestizo,Hembra,N/A,2021-09-29,10.1,T,Sano,2026-05-02
+AN-0337,Lola,Gata,Mestizo,HEMBRA,Gris,2020-11-03,14.2,True,Enfermo,2026-05-02 18:45:00
+AN-0338,Thor,Gato,Beagle,HEMBRA,Gris,2015-09-18,15.1,1,Herido leve,2026-05-02 18:45:00
+AN-0339,LUNA,Perro,Persa,H,Marrón,2019-02-16,23.7,T,Sano,2026-05-02 18:45:00
+AN-0340,Bimba,Conejo,Persa,m,Canela,2016-01-23,28.1,True,Herido,2026-05-02 18:45:00
+AN-0341,Bella,Pájaro,mestizo,Masculino,Atigrado,2020-06-01,32.2,False,Herido,2026-05-02 18:45:00
+AN-0342,Bella,Hamster,Labrador,M,N/A,2020-04-25,9,0,True,sano,2026-05-02 18:45:00
+AN-0343,Lola,Hamster,Mestizo,Masculino,Gris,2018-10-08,17.5,False,sano,2026-05-02 18:45:00
+AN-0344,Rocky,Perro,mestizo,Macho,Canela,2021-01-22,3.9,True,Herido,2026-05-02 18:45:00
+AN-0345,Lucas,Pájaro,mestizo,HEMBRA,Marrón,24/12/2016,27.2,False,sano,2026-05-02 18:45:00
+AN-0346,Toby,Perro,Mestizo,m,Marrón,2017-06-04,29.5,1,Herido leve,2026-05-02 18:45:00
+AN-0347,Thor,Pajaro,Caniche,M,Negro,2021-09-11,34.6,0,SANO,2026-05-02 18:45:00
+AN-0348,Bimba,Pájaro,mestizo,femenino,blanco,2019-11-22,18.9,T,En observación,2026-05-02 18:45:00
+AN-0349, mAx ,Gata,Comun,HEMBRA,Naranja,2021-07-28,6.4,True,Desnutrido,2026-05-02 18:45:00
+AN-0350,Max,Perro,Siames,H,BLANCO,2017-01-07,16.7,1,Enfermo,2026-05-02
+AN-0351,Thor,Conejo,N/A,M,Blanco,2022-07-01,2.1kg,Si,Herido leve,2026-05-02 18:45:00
+AN-0352,LUNA,Gato,Desc.,Macho,Negro,2017/04/03,27.9,F,Sano,2026-05-02 18:45:00
+AN-0353,Lucas,Hamster,Comun,Macho,BLANCO,2019-02-26,24.3,No,Herido leve,2026-05-02 18:45:00
+AN-0354,Nala,Pajaro,Labrador,Macho,Naranja,2020-12-03,18.7,T,Herido leve,2026-05-02 18:45:00
+AN-0355,NaN,Pajaro,Beagle,HEMBRA,Naranja,2023-01-18,34.7,No,SANO,2026-05-02 18:45:00
+AN-0356,Max,Gata,mestizo,femenino,N/A,2021-10-24,13.4,False,sano,2026-05-02 18:45:00
+AN-0357,Lola,Gata,Comun,HEMBRA,Atigrado,2020-06-30,18.2,0,En observación,2026-05-02 18:45:00
+AN-0358,Bella,Tortuga,Bulldog,macho,N/A,2018-07-19,21.0,Si,Sano,2026-05-02 18:45:00
+AN-0359,Leo,Conejo,N/A,femenino,Naranja,2019-08-01,24.6,Si,Herido,2026-05-02 18:45:00
+AN-0360,Bimba,Perro ,Caniche,Hembra,Atigrado,28/10/2018,23,3,True,SANO,2026-05-02 18:45:00
+AN-0361,Kira,Gata,mestizo,m,Marrón,2016-04-16,30.3,False,Desnutrido,2026-05-02 18:45:00
+AN-0362,Coco,Perro,Siames,m,Atigrado,2015-05-06,24.0,1,Sano,2026-05-02 18:45:00
+AN-0363,Coco,Perro,Labrador,Masculino,Marrón,30-05-2019,8.9,F,Sano,2026-05-02 18:45:00
+AN-0364,Nala,Perro ,N/A,M,Atigrado,2016-01-24,8.8,False,En observación,2026-05-02
+AN-0365,Kira,Hamster,Beagle,HEMBRA,Gris,2017-03-27,7.0,No,Enfermo,2026-05-02 18:45:00
+AN-0366,Max,Conejo,N/A,femenino,Atigrado,2019-08-18,28.5,No,En observación,2026-05-02 18:45:00
+AN-0367,Kira,Gato,N/A,H,Naranja,2021-06-06,13.4,Si,Herido leve,2026-05-02 18:45:00
+AN-0368,Leo,Perro,Desc.,M,BLANCO,2018-08-30,9.1,No,Herido,2026-05-02 18:45:00
+AN-0369,Kira,Gato,Comun,m,Canela,2018-02-07,35.0,Si,Desnutrido,2026-05-02 18:45:00
+AN-0370,Max,Gato,Comun,macho,Atigrado,2018-03-12,25.5,True,Sano,2026-05-02 18:45:00
+AN- 0371,Coco,Gato,Mestizo,Macho,Marrón,2023-02-10,4.5,T,Desnutrido,2026-05-02 18:45:00
+AN-0372,Mia,Perro,Siames,HEMBRA,Negro,2017-08-20,4.8,F,sano,2026-05-02 18:45:00
+AN-0373,Rocky,Pájaro,Mestizo,HEMBRA,Marrón,2017-02-03,8.6,False,En observación,2026-05-02 18:45:00
+AN-0374,Max,Conejo,Persa,Macho,Gris,2021/10/14,6.9,Si,En observación,2026-05-02 18:45:00
+AN-0375,Leo,Perro,Bulldog,M,Blanco,06/06/2022,23.4,T,Sano,2026-05-02 18:45:00
+AN-0376,null,Pajaro,Labrador,H,BLANCO,2016-11-19,5.1,False,sano,2026-05-02 18:45:00
+AN-0377,Bella,Conejo,Comun,femenino,N/A,2017-07-25,9.1,True,sano,2026-05-02 18:45:00
+an-0378, mAx ,Conejo,Persa,macho,Marrón,2015-09-08,6,6,True,Sano,2026-05-02
+AN-0379,Toby,Pájaro,Labrador,Hembra,BLANCO,2018-06-08,1.7,Si,En observación,2026-05-02 18:45:00
+AN-0380,Thor,Tortuga,Comun,macho,Marrón,2015-03-25,,True,En observación,2026-05-02 18:45:00
+AN-0381,Luna,Pajaro,Bulldog,femenino,blanco,2016-06-27,11.6,T,Sano,2026-05-02 18:45:00
+AN-0382,Leo,Hamster,Labrador,Macho,Blanco,2018-07-01,6.4,0,Sano,2026-05-02 18:45:00
+AN-0383,Bimba,Perro ,Persa,M,BLANCO,2019-11-04,6.4,0,En observación,2026-05-02 18:45:00
+AN-0384,Bimba,Perro ,Caniche,macho,N/A,2015-12-21,12.3,F,sano,2026-05-02 18:45:00
+AN-0385,Nala,Perro ,Beagle,HEMBRA,Canela,2018-01-25,17.8,No,SANO,2026-05-02 18:45:00
+AN-0386,Rocky,Conejo,mestizo,femenino,Marrón,2020-07-14,8.5,False,Herido,2026-05-02 18:45:00
+AN-0387,Rocky,Conejo,Labrador,M,Canela,2016-09-05,12.8,1,Herido,2026-05-02 18:45:00
+AN-0388,Luna,Perro ,Mestizo,Macho,BLANCO,2021-05-01,17.6,Si,Enfermo,2026-05-02 18:45:00
+AN-0389, mAx ,Conejo,Comun,Masculino,Naranja,2019-04-02,2.7,No,SANO,2026-05-02 18:45:00
+AN-0390,null,Conejo,Labrador,H,Gris,13/12/2020,23.1,No,Enfermo,2026-05-02 18:45:00
+AN-0391,null,Perro ,Labrador,macho,Blanco,2022-10-23,13.8,F,sano,2026-05-02 18:45:00
+AN-0392,LUNA,Hamster,Caniche,H,Naranja,2017-01-01,18.6,F,Enfermo,2026-05-02
+AN-0393,Simba,Hamster,mestizo,H,Canela,2016-07-04,13.3,T,SANO,2026-05-02 18:45:00
+AN-0394,Kira,Tortuga,Siames,M,Atigrado,2021-08-26,21.6,True,Herido,2026-05-02 18:45:00
+AN-0395,Rocky,Pájaro,Labrador,Hembra,BLANCO,2016-01-12,11.3,1,En observación,2026-05-02 18:45:00
+AN-0396,Nala,Hamster,Beagle,H,Atigrado,2018/10/09,14,8,1,SANO,2026-05-02 18:45:00
+AN-0397,Lola,Perro,Beagle,Macho,Gris,2019-11-04,7.3,Si,Desnutrido,2026-05-02 18:45:00
+AN-0398,Simba,Pájaro,Mestizo,Masculino,N/A,2018-05-27,1.4,No,Herido leve,2026-05-02 18:45:00
+AN-0399,Mia,Gata,Comun,femenino,Gris,2017-10-04,22.7,True,Herido leve,2026-05-02 18:45:00
+AN-0400,Bimba,Gata,mestizo,m,Naranja,2022-09-05,13.2,False,En observación,2026-05-02 18:45:00
+AN-0401,Simba,Perro,Labrador,h,Naranja,2019-08-09,7.9,True,En observación,2026-05-02 18:45:00
+AN-0402,Mia,GATO,Comun, Macho,Naranja,2020-09-05,8.6,SI,En observación,2026-05-02 18:45:00
+AN-0403,Leo,Perro,Bulldog,Hembra,Negro,2017-04-12,8.8,1,Herido,2026-05-02 18:45:00
+AN-0404,Nala,Perrro,Comun,Macho,Atigrado,2021-11-25,8.2,True,En observación,2026-05-02 18:45:00
+AN-0405,Nala,Perro,Siames,h,Marrón,10-12-2021,4.6,0,En observación,2026-05-02 18:45:00
+AN-0406,Kira,Conejo,Bulldog,h,Negro,2015-02-13,3.2,1,En observación,2026-05-02 18:45:00
+AN-0407,Bimba,Tortuga,Siames,M,Naranja,2016-01-22,34.8,0,Desnutrido,2026-05-02 18:45:00
+AN-0408,Bimba,Pájaro,Persa,h,Marrón,2019-10-10,4.4,0,Desnutrido,2026-05-02 18:45:00
+AN-0409,Leo,Gato,Beagle,HEMBRA,Blanco y Negro,2020-01-17,14.8,SI,Desnutrido,2026-05-02 18:45:00
+AN-0410,Rocky,Unicornio,Persa,Hembra,Marrón,2018-08-10,13.6,1,Desnutrido,2026-05-02 18:45:00
+AN-0411,Rocky,Perro,Persa,HEMBRA,Gris,2021-03-07,3.8,0,Herido,2026-05-02 18:45:00
+AN-0412,Lucas,Perro,Bulldog,H,Atigrado,2019-07-15,24.8,NO,En observación,2026-05-02 18:45:00
+AN-0413,Mia,Unicornio,Mestizo,h,Blanco,2018-01-17,16.0,False,En observación,2026-05-02 18:45:00
+AN-0414,Lucas,Tortuga,Siames,h,Canela,2015-03-18,20.5,0,Enfermo,2026-05-02 18:45:00
+AN-0415,Mia,Pez,Caniche,macho,Naranja,2022-01-28,12.7,0,Sano,2026-05-02 18:45:00
+AN-0416,Lola,Hamster,Beagle,HEMBRA,Atigrado,2019-09-25,33.9,False,Sano,2026-05-02 18:45:00
+AN-0417,Toby,GATO,Persa,macho,Negro,2018-09-29,27.5,False,En observación,2026-05-02 18:45:00
+AN-0418,Lucas,Pez,Comun,H,Blanco y Negro,2017-07-30,4.6,NO,Enfermo,2026-05-02 18:45:00
+AN-0419,Bella,Unicornio,Caniche,Macho,Atigrado,2019-12-20,23.6,0,Herido,2026-05-02 18:45:00
+AN-0420,Toby,Pez,Mestizo, Macho,Atigrado,2029-05-10,950.0,1,Sano,2026-05-02 18:45:00
+AN-0421,Bella,Perro,,macho,Negro,2018-12-05,31.6,0,En observación,2026-05-02 18:45:00
+AN-0422,Thor,Conejo,NULL,h,Naranja,2019-01-11,5.1,SI,Sano,2026-05-02 18:45:00
+AN-0423,Bimba,Pez,Mestizo,HEMBRA,Marrón,2021-11-17,6.4,False,Enfermo,2026-05-02 18:45:00
+AN-0424,,Perrro,,H,Atigrado,2021-04-20,11.2,1,Desnutrido,2026-05-02 18:45:00
+AN-0425,Coco,gato ,Siames,HEMBRA,Naranja,30/02/2024,NaN,0,Enfermo,2026-05-02 18:45:00
+AN-0426,Leo,GATO,Caniche,macho,Negro,2016-02-11,10.7,SI,Sano,2026-05-02 18:45:00
+AN-0427,NULL,gato ,Caniche,HEMBRA,Naranja,2016-12-05,15.4,0,Sano,2026-05-02 18:45:00
+AN-0428,Luna,Perrro,NULL,macho,Marrón,2021-01-08,33.8,1,Enfermo,2026-05-02 18:45:00
+AN-0429,Coco,Perro,Labrador, Macho,Naranja,2015-03-12,5.3,0,Sano,2026-05-02 18:45:00
+AN-0430,,Pájaro,Labrador,Hembra,Naranja,2020-11-18,31.9,1,Enfermo,2026-05-02 18:45:00
+AN-0431,Luna,GATO,Persa,H,Canela,2015-10-22,17.8,NO,Desnutrido,2026-05-02 18:45:00
+AN-0432,Lola,Pez,Siames,h,Atigrado,2019-12-02,34.3,0,Sano,2026-05-02 18:45:00
+AN-0433,Simba,Tortuga,Beagle,M,Marrón,2021-08-30,10.4,NO,En observación,2026-05-02 18:45:00
+AN-0434,Coco,Conejo,Mestizo,HEMBRA,Atigrado,2020-05-11,34.3,True,En observación,2026-05-02 18:45:00
+AN-0435,Bimba,Pájaro,Beagle,Hembra,Naranja,2015-06-14,7.1,0,Desnutrido,2026-05-02 18:45:00
+AN-0436,Bimba,Conejo,,M,Gris,2019-10-10,28.8,True,Desnutrido,2026-05-02 18:45:00
+AN-0437,Nala,Tortuga,NULL,h,Marrón,2017-06-30,18.5,True,Desnutrido,2026-05-02 18:45:00
+AN-0438,  Nemo  ,Pájaro,Mestizo,macho,Canela,2016-10-29,1.2,NO,Enfermo,2026-05-02 18:45:00
+AN-0439,NULL,Hamster,Labrador,HEMBRA,Negro,2020-10-23,30.2,SI,Desnutrido,2026-05-02 18:45:00
+AN-0439,Bimba,Gato,Persa, Macho,Negro,2016-06-19,7.1,False,Desnutrido,2026-05-02 18:45:00
+AN-0441,Simba,GATO,Mestizo,Macho,Negro,2018-11-15,28.5,1,Herido,2026-05-02 18:45:00
+AN-0442,NULL,Gato,Mestizo,macho,Gris,2019-06-02,29.4,False,Desnutrido,2026-05-02 18:45:00
+AN-0443,Lucas,Hamster,Persa,HEMBRA,Canela,2021-03-27,15.8,False,Sano,2026-05-02 18:45:00
+AN-0444,,Perro,Beagle, Macho,Naranja,2015-09-29,17.3,0,Enfermo,2026-05-02 18:45:00
+AN-0445,Nala,GATO,Beagle,H,Marrón,2015-10-21,3.3,SI,Enfermo,2026-05-02 18:45:00
+AN-0446,Lola,gato ,Bulldog,h,Atigrado,2023-03-13,27.1,0,Desnutrido,2026-05-02 18:45:00
+AN-0447,Lola,Perrro,Persa,macho,Blanco,2019-10-16,25.4,True,Sano,2026-05-02 18:45:00
+AN-0448,Toby,gato ,Mestizo,h,Blanco y Negro,2018-03-12,33.2,True,Enfermo,2026-05-02 18:45:00
+AN-0449,Bella,gato ,Mestizo,Macho,Atigrado,2021-04-26,24.6,False,Desnutrido,2026-05-02 18:45:00
+AN-0450,Luna,Perro,Comun,macho,Naranja,30/02/2024,NaN,SI,Herido,2026-05-02 18:45:00
+AN-0451,Leo,Gato,NULL,HEMBRA,Blanco y Negro,2017-05-26,15.7,NO,Sano,2026-05-02 18:45:00
+AN-0452,Thor,GATO,Caniche,M,Negro,2022-02-08,22.8,NO,Desnutrido,2026-05-02 18:45:00
+AN-0453,  Nemo  ,Conejo,Labrador, Macho,Blanco,2016-03-18,15.4,0,En observación,2026-05-02 18:45:00
+AN-0454,  Nemo  ,Hamster,NULL,Macho,Canela,2017-05-05,21.0,0,En observación,2026-05-02 18:45:00
+AN-0455,zeus,Pájaro,Labrador,HEMBRA,Naranja,2029-05-10,25.9,SI,En observación,2026-05-02 18:45:00
+AN-0456,Nala,gato ,Persa,HEMBRA,Naranja,2020-01-12,26.3,False,Sano,2026-05-02 18:45:00
+AN-0457,Coco,Pájaro,Siames,Macho,Gris,2022-01-08,32.8,SI,Sano,2026-05-02 18:45:00
+AN-0458,  Nemo  ,Perro,NULL,h,Gris,2017-01-30,28.5,True,Desnutrido,2026-05-02 18:45:00
+AN-0459,Toby,Tortuga,Comun,h,Blanco y Negro,2017-04-01,10.9,True,En observación,2026-05-02 18:45:00
+AN-0460,Mia,Tortuga,Caniche,HEMBRA,Negro,2018-12-18,15.2,SI,Herido,2026-05-02 18:45:00
+AN-0461,Rocky,Perro,Siames,macho,Gris,2019-07-16,19.1,1,En observación,2026-05-02 18:45:00
+AN-0462,,GATO,Siames, Macho,Gris,2016-11-25,24.5,NO,Sano,2026-05-02 18:45:00
+AN-0463,  Nemo  ,Hamster,Persa,h,Blanco y Negro,2021-01-26,19.7,0,Herido,2026-05-02 18:45:00
+AN-0464,Simba,Hamster,,H,Blanco,2020-08-06,16.2,0,Desnutrido,2026-05-02 18:45:00
+AN-0465,Max,Perro,NULL,Hembra,Naranja,2022-07-12,3.8,NO,Herido,2026-05-02 18:45:00
+AN-0466,Simba,Perrro,NULL, Macho,Blanco,2020-02-25,33.6,True,Desnutrido,2026-05-02 18:45:00
+AN-0467,Bella,Perro,Caniche,H,Canela,2016-11-05,12.7,NO,Herido,2026-05-02 18:45:00
+AN-0468,Coco,gato ,,macho,Marrón,2020-08-13,12.3,False,En observación,2026-05-02 18:45:00
+AN-0469,,Hamster,Labrador,h,Atigrado,2017-11-05,33.3,True,Herido,2026-05-02 18:45:00
+AN-0470,Coco,Gato,Mestizo,macho,Negro,2022-01-06,27.8,SI,Enfermo,2026-05-02 18:45:00
+AN-0471,zeus,Pájaro,Comun,macho,Negro,2018-10-01,14.5,SI,Desnutrido,2026-05-02 18:45:00
+AN-0472,,Gato,Mestizo,macho,Marrón,2016-04-21,3.5,0,Herido,2026-05-02 18:45:00
+AN-0473,Lucas,Gato,Caniche,H,Marrón,2022-01-10,18.8,True,Sano,2026-05-02 18:45:00
+AN-0474,Nala,gato ,Mestizo,HEMBRA,Negro,2016-07-26,29.9,False,Herido,2026-05-02 18:45:00
+AN-0475,Luna,Unicornio,NULL,macho,Naranja,30/02/2024,NULL,0,En observación,2026-05-02 18:45:00
+AN-0476,Lola,Gato,Comun,Hembra,Gris,2020-08-02,2.7,NO,Sano,2026-05-02 18:45:00
+AN-0477,zeus,Unicornio,Comun,Macho,Canela,2019-01-27,34.6,1,Herido,2026-05-02 18:45:00
+AN-0478,Mia,Unicornio,Siames,Hembra,Gris,2015-10-27,17.1,True,Enfermo,2026-05-02 18:45:00
+AN-0479,,Perro,Mestizo,M,Blanco y Negro,2017-01-21,4.0,SI,Desnutrido,2026-05-02 18:45:00
+AN-0479,Kira,Unicornio,Bulldog,macho,Gris,2019-04-02,950.0,1,Sano,2026-05-02 18:45:00
+AN-0481,Thor,Tortuga,NULL,HEMBRA,Canela,2020-08-22,22.4,True,Sano,2026-05-02 18:45:00
+AN-0482,Rocky,Hamster,Comun,macho,Gris,2015-08-18,14.9,1,Enfermo,2026-05-02 18:45:00
+AN-0483,Lucas,Pájaro,Mestizo,H,Canela,2017-12-26,21.2,0,Enfermo,2026-05-02 18:45:00
+AN-0484,Bella,Perrro,Mestizo,Hembra,Gris,2016-12-26,15.5,True,Sano,2026-05-02 18:45:00
+AN-0485,  Nemo  ,Unicornio,Persa,Hembra,Gris,2017-09-03,27.7,False,Sano,2026-05-02 18:45:00
+AN-0486,Simba,Pájaro,Mestizo,Hembra,Blanco y Negro,2021-10-19,7.5,NO,Sano,2026-05-02 18:45:00
+AN-0487,Bella,Hamster,NULL,macho,Atigrado,2017-12-19,20.4,1,Sano,2026-05-02 18:45:00
+AN-0488,,gato ,Persa,Hembra,Atigrado,2015-08-25,17.6,SI,Enfermo,2026-05-02 18:45:00
+AN-0489,Mia,Perrro,NULL,Macho,Blanco,2020-01-22,21.0,True,Herido,2026-05-02 18:45:00
+AN-0490,Kira,gato ,,HEMBRA,Atigrado,2029-05-10,20.5,True,Desnutrido,2026-05-02 18:45:00
+AN-0491,zeus,Pez,Comun,M,Atigrado,2016-10-31,18.9,True,Enfermo,2026-05-02 18:45:00
+AN-0492,zeus,Pez,Beagle,h,Negro,2022-04-25,13.3,True,Sano,2026-05-02 18:45:00
+AN-0493,Mia,Perrro,Caniche,HEMBRA,Blanco,2017-09-24,29.3,NO,Sano,2026-05-02 18:45:00
+AN-0494,Bimba,gato ,NULL,macho,Negro,2016-07-21,31.5,False,Enfermo,2026-05-02 18:45:00
+AN-0495,Lucas,Tortuga,Mestizo,Macho,Marrón,10-12-2021,2.0,False,Herido,2026-05-02 18:45:00
+AN-0496,,GATO,Beagle,M,Canela,2021-02-03,11.7,False,Sano,2026-05-02 18:45:00
+AN-0497,Bimba,Hamster,Bulldog,h,Gris,2016-10-30,28.9,SI,Herido,2026-05-02 18:45:00
+AN-0498,Simba,Perrro,NULL,h,Blanco,2019-02-21,16.0,1,Sano,2026-05-02 18:45:00
+AN-0499,Nala,Gato,Caniche,h,Marrón,2016-01-02,22.1,False,Herido,2026-05-02 18:45:00
+AN-0500,Lola,Tortuga,NULL,Macho,Canela,30/02/2024,,True,Desnutrido,2026-05-02 18:45:00

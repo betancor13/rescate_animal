@@ -1,0 +1,2001 @@
+id_visita,id_animal,id_sede,fecha_visita,motivo,diagnostico,coste_visita
+VM-0001,AN-0075,SD-07,2025-05-08 13:04:03,  REVISION  ,Cachorro sano,319.53
+VM-0002,AN-0130,SD-10,2024-06-22 22:51:03,urgencia,Cachorro sano,151.24
+VM-0003,AN-0237,SD-09,2025-10-28 06:31:03,  VACUNACION  ,Herida en pata trasera,296.77
+VM-0004,AN-0134,SD-07,2024-10-20 21:46:03,  VACUNACION  ,Estado general bueno,239.21
+VM-0005,AN-0436,SD-06,2025-05-06 19:38:03,  OPERACION  ,Leve deshidratacion,303.34
+VM-0006,AN-0060,SD-06,2025-07-13 07:56:03,vacunacion,Alergia alimentaria,295.52
+VM-0007,AN-0124,SD-05,2026-03-08 02:21:03,  REVISION  ,Leve deshidratacion,55.54
+VM-0008,AN-0225,SD-05,2024-06-10 06:25:03,  OPERACION  ,Cachorro sano,53.58
+VM-0009,AN-0338,SD-03,2025-01-02 12:40:03,  URGENCIA  ,Leve deshidratacion,425.7
+VM-0010,AN-0183,SD-06,2025-06-29 14:02:03,revision,Estado general bueno,96.64
+VM-0011,AN-0075,SD-07,2024-05-28 07:23:03,urgencia,Otitis externa,415.05
+VM-0012,AN-0194,SD-06,2024-11-11 11:31:03,urgencia,Herida en pata trasera,358.41
+VM-0013,AN-0123,SD-08,2024-06-18 02:24:03,  REVISION  ,Control rutinario ok,170.15
+VM-0014,AN-0389,SD-05,2025-04-23 01:25:03,operacion,Leve deshidratacion,40.99
+VM-0015,AN-0091,SD-10,2025-12-27 03:07:03,  OPERACION  ,Herida en pata trasera,151.08
+VM-0016,AN-0261,SD-04,2025-02-28 07:59:03,revision,Otitis externa,131.97
+VM-0017,AN-0377,SD-08,2025-09-07 16:57:03,  URGENCIA  ,Soplo cardiaco detectado,274.92
+VM-0018,AN-0237,SD-08,2024-08-06 10:04:03,  REVISION  ,Estado general bueno,78.8
+VM-0019,AN-0306,SD-04,2024-09-30 08:13:03,  URGENCIA  ,Control rutinario ok,102.18
+VM-0020,AN-0229,SD-10,2024-10-13 13:56:03,  URGENCIA  ,Cachorro sano,122.77
+VM-0021,AN-0350,SD-02,2025-10-21 14:05:03,operacion,Control rutinario ok,361.78
+VM-0022,AN-0058,SD-04,2025-05-20 09:10:03,  URGENCIA  ,Soplo cardiaco detectado,310.11
+VM-0023,AN-0328,SD-10,2024-10-30 00:34:03,  VACUNACION  ,Alergia alimentaria,35.97
+VM-0024,AN-0188,SD-09,2025-05-30 20:35:03,urgencia,Otitis externa,432.47
+VM-0025,AN-0134,SD-08,2025-07-11 08:13:03,urgencia,Parasitos detectados,198.14
+VM-0026,AN-0322,SD-02,2025-07-20 17:17:03,urgencia,Leve deshidratacion,197.02
+VM-0027,AN-0255,SD-08,2024-05-26 21:16:03,urgencia,Herida en pata trasera,435.28
+VM-0028,AN-0157,SD-02,2026-04-08 19:21:03,revision,Herida en pata trasera,223.62
+VM-0029,AN-0332,SD-05,2024-07-02 12:20:03,revision,Otitis externa,109.12
+VM-0030,AN-0109,SD-03,2025-05-07 21:50:03,  OPERACION  ,Soplo cardiaco detectado,156.6
+VM-0031,AN-0005,SD-10,2024-10-03 16:47:03,  URGENCIA  ,Herida en pata trasera,114.44
+VM-0032,AN-0192,SD-09,2025-07-16 03:06:03,  VACUNACION  ,Control rutinario ok,42.86
+VM-0033,AN-0262,SD-05,2024-09-16 20:15:03,vacunacion,Estado general bueno,75.28
+VM-0034,AN-0308,SD-08,2025-04-16 20:28:03,urgencia,Otitis externa,43.11
+VM-0035,AN-0079,SD-07,2025-02-12 00:52:03,operacion,Soplo cardiaco detectado,148.15
+VM-0036,AN-0144,SD-01,2024-07-17 09:02:03,  URGENCIA  ,Parasitos detectados,71.39
+VM-0037,AN-0095,SD-01,2024-08-04 01:47:03,vacunacion,Alergia alimentaria,170.27
+VM-0038,AN-0396,SD-05,2026-05-03 07:48:03,  VACUNACION  ,Control rutinario ok,203.33
+VM-0039,AN-0242,SD-10,2024-10-24 14:32:03,  REVISION  ,Leve deshidratacion,30.69
+VM-0040,AN-0206,SD-01,2025-11-30 09:45:03,  VACUNACION  ,Leve deshidratacion,208.81
+VM-0041,AN-0426,SD-05,2025-02-06 01:15:03,revision,Parasitos detectados,106.74
+VM-0042,AN-0006,SD-05,2025-04-11 17:56:03,operacion,Alergia alimentaria,268.29
+VM-0043,AN-0416,SD-02,2025-05-15 22:39:03,  REVISION  ,Otitis externa,400.91
+VM-0044,AN-0342,SD-10,2025-11-13 12:25:03,operacion,Herida en pata trasera,255.88
+VM-0045,AN-0190,SD-03,2024-09-15 09:38:03,  OPERACION  ,Leve deshidratacion,53.59
+VM-0046,AN-0315,SD-07,2025-10-19 15:35:03,revision,Parasitos detectados,355.6
+VM-0047,AN-0388,SD-03,2024-08-23 08:58:03,  OPERACION  ,Parasitos detectados,44.15
+VM-0048,AN-0305,SD-10,2025-01-12 03:25:03,operacion,Estado general bueno,404.06
+VM-0049,AN-0349,SD-01,2025-02-11 12:35:03,  VACUNACION  ,Control rutinario ok,311.32
+VM-0050,AN-0464,SD-03,2025-08-24 02:17:03,  VACUNACION  ,Otitis externa,408.84
+VM-0051,AN-0315,SD-04,2024-05-28 10:01:03,  URGENCIA  ,Estado general bueno,379.94
+VM-0052,AN-0181,SD-08,2026-03-28 17:23:03,  REVISION  ,Cachorro sano,146.41
+VM-0053,AN-0183,SD-07,2025-02-21 20:31:03,operacion,Estado general bueno,77.29
+VM-0054,AN-0156,SD-04,2025-08-17 12:58:03,  VACUNACION  ,Herida en pata trasera,211.29
+VM-0055,AN-0101,SD-03,2024-06-20 02:08:03,  OPERACION  ,Alergia alimentaria,184.68
+VM-0056,AN-0354,SD-09,2025-03-18 22:36:03,revision,Parasitos detectados,190.52
+VM-0057,AN-0080,SD-09,2024-09-09 15:16:03,  OPERACION  ,Otitis externa,368.26
+VM-0058,AN-0203,SD-10,2026-02-17 04:31:03,  OPERACION  ,Parasitos detectados,207.94
+VM-0059,AN-0320,SD-05,2024-10-10 06:12:03,  VACUNACION  ,Alergia alimentaria,48.9
+VM-0060,AN-0353,SD-07,2024-08-16 14:55:03,urgencia,Otitis externa,165.15
+VM-0061,AN-0350,SD-02,2025-06-24 01:42:03,  URGENCIA  ,Control rutinario ok,264.29
+VM-0062,AN-0190,SD-03,2024-09-25 23:05:03,urgencia,Soplo cardiaco detectado,172.81
+VM-0063,AN-0075,SD-02,2025-10-11 23:38:03,operacion,Herida en pata trasera,224.44
+VM-0064,AN-0345,SD-02,2024-07-28 02:34:03,vacunacion,Leve deshidratacion,101.84
+VM-0065,AN-0499,SD-01,2026-01-21 12:48:03,  REVISION  ,Control rutinario ok,419.95
+VM-0066,AN-0119,SD-05,2026-02-08 05:42:03,  VACUNACION  ,Herida en pata trasera,255.6
+VM-0067,AN-0007,SD-06,2024-10-30 13:20:03,operacion,Otitis externa,247.7
+VM-0068,AN-0190,SD-01,2025-05-04 08:31:03,  VACUNACION  ,Otitis externa,92.36
+VM-0069,AN-0100,SD-10,2025-09-17 11:14:03,  OPERACION  ,Soplo cardiaco detectado,123.64
+VM-0070,AN-0479,SD-06,2025-03-20 22:26:03,revision,Cachorro sano,410.27
+VM-0071,AN-0121,SD-07,2025-02-14 22:47:03,  OPERACION  ,Parasitos detectados,50.4
+VM-0072,AN-0160,SD-08,2025-08-11 01:13:03,  REVISION  ,Estado general bueno,232.73
+VM-0073,AN-0432,SD-08,2025-08-29 07:53:03,  VACUNACION  ,Cachorro sano,70.59
+VM-0074,AN-0369,SD-03,2025-11-07 12:23:03,  OPERACION  ,Control rutinario ok,326.05
+VM-0075,AN-0377,SD-06,2024-05-30 17:00:03,  OPERACION  ,Leve deshidratacion,56.78
+VM-0076,AN-0031,SD-06,2025-10-29 22:27:03,  OPERACION  ,Cachorro sano,444.87
+VM-0077,AN-0035,SD-02,2025-07-08 21:29:03,  URGENCIA  ,Herida en pata trasera,375.28
+VM-0078,AN-0184,SD-04,2025-08-22 19:51:03,  OPERACION  ,Herida en pata trasera,122.31
+VM-0079,AN-0143,SD-02,2026-03-25 19:27:03,  REVISION  ,Otitis externa,95.26
+VM-0080,AN-0133,SD-10,2025-08-23 01:48:03,  OPERACION  ,Control rutinario ok,425.45
+VM-0081,AN-0209,SD-02,2025-05-20 11:16:03,revision,Herida en pata trasera,193.42
+VM-0082,AN-0074,SD-10,2024-08-31 23:49:03,vacunacion,Parasitos detectados,344.71
+VM-0083,AN-0081,SD-02,2024-08-08 10:40:03,  URGENCIA  ,Control rutinario ok,354.89
+VM-0084,AN-0422,SD-08,2025-08-03 00:39:03,  REVISION  ,Leve deshidratacion,61.82
+VM-0085,AN-0164,SD-01,2025-07-09 19:59:03,urgencia,Cachorro sano,62.4
+VM-0086,AN-0436,SD-09,2024-10-23 18:54:03,revision,Leve deshidratacion,96.14
+VM-0087,AN-0161,SD-08,2025-05-27 00:16:03,revision,Otitis externa,273.24
+VM-0088,AN-0077,SD-07,2025-11-10 05:17:03,revision,Cachorro sano,51.93
+VM-0089,AN-0032,SD-01,2024-09-05 01:37:03,revision,Estado general bueno,106.94
+VM-0090,AN-0419,SD-08,2025-09-25 23:16:03,  OPERACION  ,Leve deshidratacion,85.17
+VM-0091,AN-0146,SD-08,2026-01-07 01:18:03,  URGENCIA  ,Herida en pata trasera,208.6
+VM-0092,AN-0215,SD-03,2025-03-20 21:41:03,  OPERACION  ,Leve deshidratacion,125.91
+VM-0093,AN-0460,SD-01,2026-03-11 19:13:03,urgencia,Alergia alimentaria,73.88
+VM-0094,AN-0396,SD-09,2025-05-26 22:11:03,  REVISION  ,Herida en pata trasera,209.36
+VM-0095,AN-0286,SD-10,2024-08-14 15:33:03,  URGENCIA  ,Control rutinario ok,315.79
+VM-0096,AN-0339,SD-10,2025-09-22 11:11:03,  REVISION  ,Alergia alimentaria,160.41
+VM-0097,AN-0280,SD-08,2026-02-25 13:19:03,  VACUNACION  ,Control rutinario ok,297.5
+VM-0098,AN-0487,SD-07,2024-05-21 15:45:03,operacion,Estado general bueno,375.49
+VM-0099,AN-0125,SD-08,2025-04-05 07:03:03,  REVISION  ,Control rutinario ok,295.74
+VM-0100,AN-0241,SD-06,2025-09-15 14:08:03,  VACUNACION  ,Otitis externa,217.83
+VM-0101,AN-0020,SD-09,2025-06-01 02:45:03,Revision,,193.54
+VM-0102,AN-0326,SD-06,2025-12-04 00:27:03,Urgencia,,297.12
+VM-0103,AN-0423,SD-03,2024-07-18 21:36:03,Vacunacion,,403.14
+VM-0104,AN-0451,SD-10,2024-12-31 14:16:03,Revision,,266.07
+VM-0105,AN-0435,SD-07,2024-10-13 01:19:03,Revision,,391.84
+VM-0106,AN-0371,SD-06,2025-12-30 07:11:03,Urgencia,,117.16
+VM-0107,AN-0134,SD-10,2025-06-08 10:44:03,Vacunacion,,190.14
+VM-0108,AN-0305,SD-10,2024-12-08 07:44:03,Urgencia,,245.17
+VM-0109,AN-0169,SD-06,2024-08-29 18:14:03,Operacion,,395.85
+VM-0110,AN-0472,SD-07,2024-10-14 20:45:03,Operacion,,118.67
+VM-0111,AN-0391,SD-03,2024-07-28 06:58:03,Operacion,,409.32
+VM-0112,AN-0182,SD-02,2024-11-01 00:02:03,Revision,,253.91
+VM-0113,AN-0208,SD-03,2025-07-18 21:53:03,Operacion,,381.31
+VM-0114,AN-0420,SD-08,2026-02-25 11:56:03,Urgencia,,276.45
+VM-0115,AN-0109,SD-10,2025-10-30 14:54:03,Urgencia,,114.94
+VM-0116,AN-0021,SD-08,2025-07-28 12:08:03,Operacion,,148.5
+VM-0117,AN-0174,SD-05,2026-03-08 05:06:03,Revision,,89.09
+VM-0118,AN-0094,SD-05,2025-05-08 11:22:03,Operacion,,230.35
+VM-0119,AN-0235,SD-03,2025-06-28 10:54:03,Revision,,395.51
+VM-0120,AN-0197,SD-08,2026-01-03 02:56:03,Operacion,,369.85
+VM-0121,AN-0318,SD-09,2024-11-15 12:21:03,Urgencia,,346.22
+VM-0122,AN-0483,SD-04,2026-03-13 16:25:03,Vacunacion,,79.0
+VM-0123,AN-0471,SD-01,2024-08-27 00:19:03,Urgencia,,328.24
+VM-0124,AN-0140,SD-07,2025-12-13 20:58:03,Vacunacion,,27.83
+VM-0125,AN-0393,SD-09,2024-10-07 16:25:03,Operacion,,357.03
+VM-0126,AN-0206,SD-09,2025-08-08 01:16:03,Urgencia,,213.02
+VM-0127,AN-0298,SD-03,2025-08-11 18:16:03,Urgencia,,85.03
+VM-0128,AN-0384,SD-09,2025-09-22 23:27:03,Revision,,158.79
+VM-0129,AN-0198,SD-06,2026-03-27 13:16:03,Vacunacion,,225.88
+VM-0130,AN-0040,SD-04,2025-10-01 10:38:03,Revision,,391.23
+VM-0131,AN-0297,SD-09,2026-04-27 12:50:03,Operacion,,286.07
+VM-0132,AN-0410,SD-04,2025-08-26 14:24:03,Vacunacion,,294.08
+VM-0133,AN-0431,SD-02,2025-12-25 20:46:03,Operacion,,26.04
+VM-0134,AN-0181,SD-03,2026-02-26 01:41:03,Urgencia,,307.36
+VM-0135,AN-0315,SD-06,2025-12-11 02:56:03,Vacunacion,,169.77
+VM-0136,AN-0445,SD-09,2026-04-05 11:17:03,Revision,,326.23
+VM-0137,AN-0149,SD-05,2024-09-12 21:43:03,Vacunacion,,441.37
+VM-0138,AN-0220,SD-04,2024-09-24 08:23:03,Revision,,38.81
+VM-0139,AN-0129,SD-06,2024-07-16 05:39:03,Vacunacion,,435.17
+VM-0140,AN-0300,SD-01,2025-08-08 14:51:03,Vacunacion,,305.87
+VM-0141,AN-0031,SD-10,2024-07-30 00:23:03,Revision,,236.46
+VM-0142,AN-0131,SD-06,2025-01-07 05:59:03,Operacion,,357.55
+VM-0143,AN-0005,SD-04,2024-12-12 00:38:03,Revision,,393.0
+VM-0144,AN-0021,SD-03,2025-06-13 21:53:03,Vacunacion,,105.21
+VM-0145,AN-0128,SD-10,2024-05-14 01:33:03,Revision,,422.0
+VM-0146,AN-0364,SD-03,2026-04-15 04:35:03,Vacunacion,,50.39
+VM-0147,AN-0055,SD-08,2025-02-13 13:49:03,Revision,,65.88
+VM-0148,AN-0331,SD-02,2025-05-06 22:38:03,Vacunacion,,323.04
+VM-0149,AN-0299,SD-05,2024-06-18 21:46:03,Revision,,179.13
+VM-0150,AN-0249,SD-02,2024-06-11 02:12:03,Vacunacion,,403.23
+VM-0151,AN-0493,SD-10,2024-06-23 13:12:03,Vacunacion,,362.65
+VM-0152,AN-0067,SD-09,2025-08-27 07:31:03,Revision,,319.35
+VM-0153,AN-0376,SD-05,2025-11-24 21:25:03,Urgencia,,135.84
+VM-0154,AN-0149,SD-07,2025-07-02 08:12:03,Revision,,153.96
+VM-0155,AN-0048,SD-05,2025-09-03 08:42:03,Operacion,,41.19
+VM-0156,AN-0237,SD-02,2025-01-02 05:01:03,Urgencia,,127.09
+VM-0157,AN-0077,SD-06,2025-04-12 07:06:03,Urgencia,,178.68
+VM-0158,AN-0353,SD-04,2026-04-24 22:45:03,Vacunacion,,277.64
+VM-0159,AN-0378,SD-01,2024-11-04 21:10:03,Operacion,,250.86
+VM-0160,AN-0310,SD-02,2026-04-27 05:11:03,Operacion,,366.33
+VM-0161,AN-0254,SD-04,2024-06-11 20:42:03,Operacion,,147.58
+VM-0162,AN-0141,SD-05,2024-12-03 08:57:03,Revision,,183.65
+VM-0163,AN-0009,SD-01,2024-08-05 02:01:03,Revision,,449.98
+VM-0164,AN-0294,SD-04,2025-05-27 06:27:03,Operacion,,246.91
+VM-0165,AN-0301,SD-01,2024-11-08 09:38:03,Operacion,,83.93
+VM-0166,AN-0169,SD-07,2026-03-17 10:09:03,Revision,,342.19
+VM-0167,AN-0313,SD-03,2024-11-07 10:43:03,Revision,,78.73
+VM-0168,AN-0282,SD-06,2026-04-03 18:44:03,Urgencia,,184.51
+VM-0169,AN-0364,SD-08,2026-02-07 17:17:03,Urgencia,,205.7
+VM-0170,AN-0437,SD-06,2024-07-24 05:23:03,Operacion,,91.15
+VM-0171,AN-0300,SD-08,2024-09-13 13:42:03,Operacion,,206.99
+VM-0172,AN-0152,SD-09,2025-02-07 07:41:03,Operacion,,356.05
+VM-0173,AN-0089,SD-08,2024-06-14 00:57:03,Urgencia,,433.41
+VM-0174,AN-0223,SD-02,2024-08-27 07:41:03,Revision,,51.51
+VM-0175,AN-0032,SD-04,2024-05-29 04:32:03,Vacunacion,,141.3
+VM-0176,AN-0222,SD-08,2026-03-06 08:32:03,Operacion,,196.1
+VM-0177,AN-0007,SD-10,2025-05-21 12:08:03,Operacion,,258.22
+VM-0178,AN-0333,SD-03,2026-02-20 20:41:03,Urgencia,,441.03
+VM-0179,AN-0268,SD-09,2025-02-17 12:41:03,Urgencia,,284.24
+VM-0180,AN-0348,SD-05,2025-02-23 17:15:03,Operacion,,272.15
+VM-0181,AN-0425,SD-01,2025-01-19 09:09:03,Revision,,397.41
+VM-0182,AN-0409,SD-05,2025-08-25 08:18:03,Operacion,,70.85
+VM-0183,AN-0188,SD-09,2024-08-06 02:55:03,Urgencia,,34.65
+VM-0184,AN-0083,SD-01,2024-06-08 02:37:03,Vacunacion,,134.37
+VM-0185,AN-0059,SD-01,2026-02-13 17:45:03,Vacunacion,,287.26
+VM-0186,AN-0082,SD-10,2024-10-02 22:39:03,Operacion,,187.51
+VM-0187,AN-0362,SD-05,2026-03-23 01:12:03,Operacion,,354.34
+VM-0188,AN-0282,SD-09,2025-02-28 21:19:03,Operacion,,30.58
+VM-0189,AN-0324,SD-10,2025-12-27 08:35:03,Revision,,159.97
+VM-0190,AN-0328,SD-03,2024-09-30 15:47:03,Vacunacion,,440.47
+VM-0191,AN-0406,SD-07,2025-04-28 04:06:03,Urgencia,,416.34
+VM-0192,AN-0020,SD-02,2025-12-27 03:36:03,Vacunacion,,48.71
+VM-0193,AN-0414,SD-03,2025-05-12 21:29:03,Operacion,,44.69
+VM-0194,AN-0219,SD-04,2025-06-25 15:25:03,Urgencia,,24.04
+VM-0195,AN-0425,SD-08,2024-07-19 00:49:03,Revision,,328.77
+VM-0196,AN-0316,SD-02,2025-03-17 19:41:03,Revision,,72.7
+VM-0197,AN-0236,SD-09,2024-09-04 11:30:03,Urgencia,,307.15
+VM-0198,AN-0117,SD-02,2026-01-17 13:03:03,Revision,,327.33
+VM-0199,AN-0192,SD-07,2025-11-21 16:18:03,Operacion,,138.91
+VM-0200,AN-0440,SD-07,2026-02-15 08:46:03,Vacunacion,,285.78
+VM-0201,AN-0106,SD-03,2025-06-28 16:33:03,Revision,Leve deshidratacion,-26.13
+VM-0202,AN-0465,SD-04,2025-10-24 04:59:03,Vacunacion,Herida en pata trasera,-68.61
+VM-0203,AN-0181,SD-10,2024-12-02 19:56:03,Vacunacion,Herida en pata trasera,-73.9
+VM-0204,AN-0172,SD-09,2025-08-09 17:53:03,Revision,Leve deshidratacion,-86.32
+VM-0205,AN-0477,SD-10,2026-03-26 21:21:03,Urgencia,Estado general bueno,-10.32
+VM-0206,AN-0333,SD-09,2026-03-15 19:42:03,Revision,Cachorro sano,-11.08
+VM-0207,AN-0493,SD-09,2025-10-30 21:09:03,Urgencia,Herida en pata trasera,-28.73
+VM-0208,AN-0464,SD-06,2025-03-14 05:02:03,Urgencia,Estado general bueno,-96.74
+VM-0209,AN-0060,SD-02,2025-06-19 19:31:03,Revision,Parasitos detectados,-33.02
+VM-0210,AN-0444,SD-04,2025-03-23 01:23:03,Vacunacion,Alergia alimentaria,-30.18
+VM-0211,AN-0406,SD-06,2025-03-05 04:13:03,Urgencia,Alergia alimentaria,114.82
+VM-0212,AN-0405,SD-02,2025-01-31 19:00:03,Operacion,Cachorro sano,69.06
+VM-0213,AN-0178,SD-03,2025-08-11 19:39:03,Vacunacion,Leve deshidratacion,87.24
+VM-0214,AN-0282,SD-08,2025-08-15 18:32:03,Operacion,Otitis externa,225.54
+VM-0215,AN-0247,SD-10,2025-04-03 21:38:03,Operacion,Control rutinario ok,334.93
+VM-0216,AN-0249,SD-02,2026-03-11 13:24:03,Vacunacion,Soplo cardiaco detectado,83.36
+VM-0217,AN-0447,SD-01,2025-04-28 00:58:03,Vacunacion,Otitis externa,362.17
+VM-0218,AN-0264,SD-03,2025-01-14 14:30:03,Vacunacion,Leve deshidratacion,333.47
+VM-0219,AN-0135,SD-06,2025-12-20 20:19:03,Revision,Soplo cardiaco detectado,230.36
+VM-0220,AN-0395,SD-07,2024-11-23 18:00:03,Operacion,Leve deshidratacion,107.46
+VM-0221,AN-0409,SD-04,2025-06-22 08:43:03,Vacunacion,Otitis externa,272.75
+VM-0222,AN-0275,SD-07,2025-10-24 20:45:03,Urgencia,Herida en pata trasera,332.0
+VM-0223,AN-0071,SD-02,2024-08-14 10:25:03,Urgencia,Estado general bueno,187.67
+VM-0224,AN-0413,SD-09,2025-11-14 01:20:03,Revision,Parasitos detectados,374.57
+VM-0225,AN-0118,SD-01,2025-10-08 06:31:03,Operacion,Otitis externa,443.58
+VM-0226,AN-0443,SD-10,2024-10-26 13:57:03,Revision,Control rutinario ok,62.2
+VM-0227,AN-0148,SD-08,2024-10-28 02:58:03,Operacion,Estado general bueno,49.81
+VM-0228,AN-0082,SD-09,2025-05-31 21:28:03,Revision,Soplo cardiaco detectado,120.25
+VM-0229,AN-0115,SD-10,2025-11-13 07:44:03,Vacunacion,Otitis externa,75.23
+VM-0230,AN-0474,SD-01,2024-09-09 06:15:03,Vacunacion,Estado general bueno,262.91
+VM-0231,AN-0469,SD-04,2025-08-11 13:00:03,Revision,Alergia alimentaria,319.66
+VM-0232,AN-0340,SD-08,2024-12-15 08:53:03,Operacion,Estado general bueno,44.33
+VM-0233,AN-0134,SD-03,2025-04-27 21:04:03,Vacunacion,Alergia alimentaria,264.56
+VM-0234,AN-0192,SD-03,2024-08-16 13:56:03,Vacunacion,Parasitos detectados,143.39
+VM-0235,AN-0010,SD-02,2024-08-13 02:53:03,Vacunacion,Estado general bueno,418.94
+VM-0236,AN-0378,SD-08,2025-11-03 05:54:03,Vacunacion,Otitis externa,311.66
+VM-0237,AN-0405,SD-06,2026-05-02 16:45:03,Vacunacion,Estado general bueno,83.2
+VM-0238,AN-0495,SD-07,2025-03-14 02:32:03,Vacunacion,Parasitos detectados,247.18
+VM-0239,AN-0325,SD-09,2025-03-14 13:57:03,Vacunacion,Leve deshidratacion,336.27
+VM-0240,AN-0272,SD-07,2025-07-07 11:28:03,Operacion,Control rutinario ok,37.17
+VM-0241,AN-0169,SD-01,2025-02-02 15:51:03,Urgencia,Parasitos detectados,250.65
+VM-0242,AN-0177,SD-06,2024-11-14 15:54:03,Urgencia,Cachorro sano,321.39
+VM-0243,AN-0217,SD-09,2024-10-15 18:37:03,Urgencia,Parasitos detectados,107.72
+VM-0244,AN-0330,SD-02,2024-10-18 06:21:03,Operacion,Soplo cardiaco detectado,404.94
+VM-0245,AN-0148,SD-05,2026-04-02 23:55:03,Revision,Control rutinario ok,303.45
+VM-0246,AN-0481,SD-03,2026-02-10 03:40:03,Urgencia,Herida en pata trasera,61.83
+VM-0247,AN-0247,SD-08,2025-11-29 08:18:03,Urgencia,Parasitos detectados,249.09
+VM-0248,AN-0117,SD-05,2025-12-24 22:10:03,Revision,Otitis externa,399.15
+VM-0249,AN-0084,SD-02,2025-10-13 20:22:03,Revision,Soplo cardiaco detectado,21.92
+VM-0250,AN-0120,SD-06,2026-03-31 23:28:03,Urgencia,Otitis externa,178.85
+VM-0251,AN-0028,SD-09,2026-01-05 09:58:03,Vacunacion,Control rutinario ok,244.58
+VM-0252,AN-0294,SD-06,2026-04-29 06:05:03,Urgencia,Estado general bueno,417.81
+VM-0253,AN-0124,SD-08,2026-03-04 23:56:03,Revision,Leve deshidratacion,287.6
+VM-0254,AN-0355,SD-05,2025-03-14 05:15:03,Operacion,Leve deshidratacion,236.25
+VM-0255,AN-0030,SD-03,2025-11-16 19:06:03,Vacunacion,Leve deshidratacion,210.89
+VM-0256,AN-0102,SD-05,2024-09-01 09:05:03,Vacunacion,Herida en pata trasera,425.94
+VM-0257,AN-0390,SD-10,2024-05-17 03:13:03,Revision,Estado general bueno,412.13
+VM-0258,AN-0413,SD-09,2025-07-04 06:22:03,Urgencia,Estado general bueno,407.38
+VM-0259,AN-0469,SD-03,2025-06-24 07:59:03,Revision,Cachorro sano,35.27
+VM-0260,AN-0289,SD-05,2024-11-17 08:01:03,Vacunacion,Otitis externa,345.57
+VM-0261,AN-0182,SD-06,2025-02-24 10:24:03,Vacunacion,Alergia alimentaria,89.24
+VM-0262,AN-0308,SD-06,2025-04-23 18:23:03,Revision,Leve deshidratacion,445.19
+VM-0263,AN-0334,SD-01,2026-03-20 21:58:03,Vacunacion,Estado general bueno,28.29
+VM-0264,AN-0053,SD-05,2026-01-24 14:31:03,Vacunacion,Otitis externa,289.18
+VM-0265,AN-0294,SD-07,2025-07-13 09:03:03,Operacion,Otitis externa,155.32
+VM-0266,AN-0031,SD-02,2024-11-21 23:46:03,Operacion,Control rutinario ok,287.45
+VM-0267,AN-0118,SD-05,2024-12-17 21:02:03,Operacion,Herida en pata trasera,245.81
+VM-0268,AN-0330,SD-10,2024-06-20 11:05:03,Urgencia,Otitis externa,332.92
+VM-0269,AN-0326,SD-02,2025-09-19 12:19:03,Vacunacion,Herida en pata trasera,269.25
+VM-0270,AN-0490,SD-01,2024-12-09 04:09:03,Operacion,Leve deshidratacion,395.17
+VM-0271,AN-0182,SD-03,2024-05-05 13:55:03,Revision,Soplo cardiaco detectado,220.01
+VM-0272,AN-0229,SD-05,2024-06-12 10:00:03,Operacion,Cachorro sano,84.22
+VM-0273,AN-0198,SD-01,2024-06-16 18:28:03,Urgencia,Alergia alimentaria,328.83
+VM-0274,AN-0210,SD-03,2025-05-28 03:06:03,Operacion,Leve deshidratacion,359.98
+VM-0275,AN-0458,SD-02,2025-04-27 02:31:03,Revision,Alergia alimentaria,280.56
+VM-0276,AN-0368,SD-01,2025-01-18 11:45:03,Urgencia,Estado general bueno,390.07
+VM-0277,AN-0274,SD-01,2025-04-15 12:33:03,Operacion,Control rutinario ok,333.06
+VM-0278,AN-0128,SD-09,2025-11-22 09:53:03,Revision,Alergia alimentaria,340.02
+VM-0279,AN-0472,SD-07,2024-11-16 13:50:03,Operacion,Leve deshidratacion,292.3
+VM-0280,AN-0332,SD-02,2024-11-27 19:00:03,Vacunacion,Otitis externa,354.8
+VM-0281,AN-0480,SD-02,2024-12-19 02:33:03,Vacunacion,Parasitos detectados,137.9
+VM-0282,AN-0173,SD-09,2025-11-30 09:57:03,Urgencia,Control rutinario ok,419.51
+VM-0283,AN-0364,SD-05,2025-02-12 20:39:03,Urgencia,Estado general bueno,111.9
+VM-0284,AN-0345,SD-05,2025-12-18 08:55:03,Vacunacion,Soplo cardiaco detectado,45.3
+VM-0285,AN-0344,SD-09,2025-12-07 20:50:03,Revision,Control rutinario ok,316.97
+VM-0286,AN-0274,SD-10,2025-12-19 11:19:03,Urgencia,Cachorro sano,225.95
+VM-0287,AN-0323,SD-10,2025-03-11 03:23:03,Revision,Parasitos detectados,445.46
+VM-0288,AN-0034,SD-10,2025-02-19 17:30:03,Revision,Herida en pata trasera,303.68
+VM-0289,AN-0343,SD-09,2024-09-12 04:30:03,Vacunacion,Otitis externa,370.91
+VM-0290,AN-0176,SD-03,2025-12-09 00:09:03,Vacunacion,Cachorro sano,191.48
+VM-0291,AN-0051,SD-10,2025-04-11 11:55:03,Operacion,Alergia alimentaria,213.7
+VM-0292,AN-0235,SD-09,2025-03-21 14:36:03,Urgencia,Soplo cardiaco detectado,202.09
+VM-0293,AN-0395,SD-07,2025-10-18 13:40:03,Vacunacion,Control rutinario ok,220.46
+VM-0294,AN-0123,SD-01,2025-01-28 14:31:03,Operacion,Cachorro sano,327.51
+VM-0295,AN-0318,SD-08,2025-05-03 05:47:03,Vacunacion,Control rutinario ok,61.86
+VM-0296,AN-0002,SD-07,2024-08-21 19:24:03,Operacion,Control rutinario ok,93.54
+VM-0297,AN-0031,SD-02,2025-12-24 19:59:03,Operacion,Cachorro sano,363.12
+VM-0298,AN-0097,SD-05,2024-06-16 20:02:03,Vacunacion,Herida en pata trasera,278.96
+VM-0299,AN-0212,SD-03,2025-02-16 23:40:03,Urgencia,Herida en pata trasera,177.83
+VM-0300,AN-0166,SD-05,2025-11-30 20:08:03,Operacion,Estado general bueno,327.67
+VM-0301,AN-0116,SD-01,2025-11-25 12:41:03,Operacion,Herida en pata trasera,336.23
+VM-0302,AN-0292,SD-01,2025-12-10 00:05:03,Revision,Parasitos detectados,173.51
+VM-0303,AN-0050,SD-04,2026-02-25 03:54:03,Operacion,Alergia alimentaria,342.94
+VM-0304,AN-0269,SD-08,2024-07-30 07:37:03,Urgencia,Soplo cardiaco detectado,433.62
+VM-0305,AN-0054,SD-05,2026-04-17 01:00:03,Operacion,Estado general bueno,99.08
+VM-0306,AN-0254,SD-05,2024-08-04 22:15:03,Revision,Herida en pata trasera,416.24
+VM-0307,AN-0169,SD-08,2026-02-19 21:51:03,Revision,Alergia alimentaria,406.51
+VM-0308,AN-0431,SD-05,2025-09-23 03:30:03,Operacion,Herida en pata trasera,105.94
+VM-0309,AN-0389,SD-01,2024-08-22 03:29:03,Revision,Otitis externa,328.02
+VM-0310,AN-0029,SD-04,2026-03-04 11:33:03,Vacunacion,Alergia alimentaria,320.31
+VM-0311,AN-0481,SD-10,2024-08-03 03:32:03,Revision,Leve deshidratacion,283.21
+VM-0312,AN-0192,SD-10,2024-08-14 12:02:03,Operacion,Leve deshidratacion,200.75
+VM-0313,AN-0006,SD-10,2024-10-15 09:32:03,Vacunacion,Leve deshidratacion,54.05
+VM-0314,AN-0071,SD-01,2025-01-19 10:17:03,Revision,Parasitos detectados,122.04
+VM-0315,AN-0089,SD-02,2026-04-03 23:07:03,Urgencia,Leve deshidratacion,355.51
+VM-0316,AN-0167,SD-02,2024-08-17 05:45:03,Operacion,Otitis externa,62.62
+VM-0317,AN-0472,SD-04,2026-02-07 23:23:03,Urgencia,Alergia alimentaria,142.1
+VM-0318,AN-0190,SD-05,2024-09-07 06:05:03,Revision,Leve deshidratacion,156.18
+VM-0319,AN-0435,SD-01,2026-04-04 03:31:03,Revision,Leve deshidratacion,187.4
+VM-0320,AN-0161,SD-05,2024-06-28 12:39:03,Operacion,Cachorro sano,310.92
+VM-0321,AN-0269,SD-04,2026-04-04 15:34:03,Operacion,Cachorro sano,387.91
+VM-0322,AN-0321,SD-09,2024-10-30 07:24:03,Vacunacion,Otitis externa,387.27
+VM-0323,AN-0362,SD-07,2024-10-10 03:04:03,Vacunacion,Cachorro sano,193.55
+VM-0324,AN-0404,SD-07,2025-09-02 06:56:03,Revision,Leve deshidratacion,112.09
+VM-0325,AN-0368,SD-01,2026-03-10 14:09:03,Revision,Control rutinario ok,362.35
+VM-0326,AN-0121,SD-01,2024-12-12 06:43:03,Vacunacion,Alergia alimentaria,357.09
+VM-0327,AN-0335,SD-09,2025-10-10 08:49:03,Operacion,Otitis externa,49.23
+VM-0328,AN-0306,SD-08,2026-03-13 22:51:03,Revision,Cachorro sano,336.64
+VM-0329,AN-0495,SD-05,2025-11-21 01:50:03,Urgencia,Control rutinario ok,136.24
+VM-0330,AN-0146,SD-10,2024-05-11 19:17:03,Urgencia,Alergia alimentaria,441.09
+VM-0331,AN-0269,SD-07,2024-11-20 23:39:03,Operacion,Control rutinario ok,115.79
+VM-0332,AN-0304,SD-01,2025-09-11 23:43:03,Vacunacion,Parasitos detectados,46.01
+VM-0333,AN-0341,SD-08,2025-06-10 10:16:03,Operacion,Soplo cardiaco detectado,368.99
+VM-0334,AN-0123,SD-09,2024-09-21 22:14:03,Operacion,Control rutinario ok,373.31
+VM-0335,AN-0070,SD-03,2024-12-16 22:12:03,Revision,Leve deshidratacion,331.85
+VM-0336,AN-0394,SD-08,2024-07-10 09:48:03,Urgencia,Alergia alimentaria,35.79
+VM-0337,AN-0326,SD-03,2026-05-01 15:52:03,Urgencia,Leve deshidratacion,86.04
+VM-0338,AN-0358,SD-05,2024-12-24 01:43:03,Urgencia,Parasitos detectados,442.21
+VM-0339,AN-0298,SD-09,2024-06-04 18:21:03,Revision,Estado general bueno,397.85
+VM-0340,AN-0490,SD-02,2025-05-17 15:19:03,Operacion,Otitis externa,376.05
+VM-0341,AN-0167,SD-10,2026-01-30 12:42:03,Operacion,Soplo cardiaco detectado,187.6
+VM-0342,AN-0096,SD-03,2025-11-04 09:35:03,Revision,Estado general bueno,133.58
+VM-0343,AN-0303,SD-02,2025-12-18 13:42:03,Revision,Alergia alimentaria,141.67
+VM-0344,AN-0082,SD-04,2024-12-19 11:38:03,Operacion,Estado general bueno,79.03
+VM-0345,AN-0261,SD-10,2024-11-07 06:24:03,Vacunacion,Alergia alimentaria,356.49
+VM-0346,AN-0187,SD-05,2024-07-08 07:11:03,Operacion,Leve deshidratacion,24.09
+VM-0347,AN-0099,SD-09,2025-11-01 18:26:03,Urgencia,Alergia alimentaria,318.32
+VM-0348,AN-0383,SD-05,2024-09-22 07:00:03,Urgencia,Otitis externa,182.6
+VM-0349,AN-0414,SD-04,2024-06-24 00:03:03,Vacunacion,Herida en pata trasera,62.85
+VM-0350,AN-0440,SD-03,2025-07-21 12:22:03,Revision,Parasitos detectados,372.47
+VM-0351,AN-0464,SD-02,2025-07-10 17:50:03,Operacion,Soplo cardiaco detectado,68.94
+VM-0352,AN-0004,SD-08,2024-09-22 19:36:03,Vacunacion,Control rutinario ok,323.56
+VM-0353,AN-0093,SD-07,2025-09-16 11:22:03,Vacunacion,Parasitos detectados,170.61
+VM-0354,AN-0096,SD-08,2025-04-09 23:57:03,Operacion,Cachorro sano,426.75
+VM-0355,AN-0438,SD-05,2025-02-19 12:13:03,Urgencia,Otitis externa,237.32
+VM-0356,AN-0248,SD-02,2024-11-26 06:02:03,Urgencia,Control rutinario ok,210.24
+VM-0357,AN-0300,SD-01,2025-01-01 21:02:03,Vacunacion,Estado general bueno,49.19
+VM-0358,AN-0253,SD-08,2024-11-17 21:14:03,Operacion,Estado general bueno,435.22
+VM-0359,AN-0113,SD-04,2025-09-12 01:34:03,Vacunacion,Control rutinario ok,302.92
+VM-0360,AN-0210,SD-09,2025-05-16 15:43:03,Revision,Estado general bueno,359.11
+VM-0361,AN-0141,SD-04,2025-09-12 19:39:03,Vacunacion,Otitis externa,153.74
+VM-0362,AN-0490,SD-06,2025-03-08 03:04:03,Revision,Leve deshidratacion,400.62
+VM-0363,AN-0295,SD-09,2025-06-15 14:13:03,Revision,Soplo cardiaco detectado,294.36
+VM-0364,AN-0236,SD-06,2024-05-26 09:36:03,Revision,Cachorro sano,132.65
+VM-0365,AN-0088,SD-07,2026-03-15 19:57:03,Operacion,Herida en pata trasera,138.29
+VM-0366,AN-0361,SD-03,2024-12-10 19:42:03,Operacion,Herida en pata trasera,345.1
+VM-0367,AN-0010,SD-03,2025-02-27 04:03:03,Revision,Otitis externa,138.93
+VM-0368,AN-0495,SD-03,2024-05-28 03:03:03,Revision,Parasitos detectados,369.27
+VM-0369,AN-0337,SD-05,2025-08-02 04:20:03,Operacion,Estado general bueno,357.05
+VM-0370,AN-0443,SD-05,2025-03-27 14:22:03,Vacunacion,Control rutinario ok,58.47
+VM-0371,AN-0022,SD-08,2024-07-04 06:03:03,Urgencia,Otitis externa,23.53
+VM-0372,AN-0347,SD-06,2024-12-13 15:46:03,Vacunacion,Parasitos detectados,88.92
+VM-0373,AN-0245,SD-06,2025-07-19 09:59:03,Revision,Alergia alimentaria,352.84
+VM-0374,AN-0414,SD-05,2024-07-14 15:09:03,Vacunacion,Leve deshidratacion,291.28
+VM-0375,AN-0272,SD-09,2026-03-10 21:21:03,Revision,Cachorro sano,334.42
+VM-0376,AN-0281,SD-07,2025-09-06 06:03:03,Urgencia,Parasitos detectados,287.9
+VM-0377,AN-0269,SD-10,2025-02-28 09:36:03,Revision,Cachorro sano,216.37
+VM-0378,AN-0425,SD-06,2024-10-28 03:16:03,Urgencia,Control rutinario ok,81.36
+VM-0379,AN-0294,SD-09,2026-03-23 15:50:03,Operacion,Herida en pata trasera,54.27
+VM-0380,AN-0410,SD-08,2024-09-02 04:32:03,Vacunacion,Otitis externa,140.42
+VM-0381,AN-0214,SD-10,2024-06-11 02:40:03,Urgencia,Alergia alimentaria,126.99
+VM-0382,AN-0112,SD-05,2026-03-23 07:04:03,Operacion,Soplo cardiaco detectado,274.08
+VM-0383,AN-0445,SD-01,2025-03-31 19:59:03,Urgencia,Leve deshidratacion,225.81
+VM-0384,AN-0192,SD-01,2024-09-05 08:18:03,Operacion,Parasitos detectados,412.86
+VM-0385,AN-0348,SD-07,2025-02-18 03:55:03,Urgencia,Control rutinario ok,260.91
+VM-0386,AN-0012,SD-02,2025-01-16 11:22:03,Revision,Soplo cardiaco detectado,294.14
+VM-0387,AN-0111,SD-10,2025-04-16 15:00:03,Operacion,Herida en pata trasera,108.83
+VM-0388,AN-0410,SD-03,2026-03-10 05:13:03,Vacunacion,Leve deshidratacion,269.64
+VM-0389,AN-0258,SD-01,2026-01-14 22:31:03,Vacunacion,Soplo cardiaco detectado,306.54
+VM-0390,AN-0456,SD-07,2026-04-21 19:10:03,Operacion,Estado general bueno,296.2
+VM-0391,AN-0364,SD-08,2024-06-17 23:30:03,Operacion,Estado general bueno,233.71
+VM-0392,AN-0040,SD-07,2025-01-18 14:49:03,Revision,Cachorro sano,185.85
+VM-0393,AN-0046,SD-01,2025-12-13 21:02:03,Revision,Leve deshidratacion,181.14
+VM-0394,AN-0428,SD-10,2026-04-21 12:40:03,Urgencia,Herida en pata trasera,426.83
+VM-0395,AN-0178,SD-09,2025-04-16 01:17:03,Revision,Herida en pata trasera,443.32
+VM-0396,AN-0259,SD-06,2025-01-12 16:56:03,Vacunacion,Control rutinario ok,205.77
+VM-0397,AN-0449,SD-09,2024-09-25 06:07:03,Vacunacion,Cachorro sano,216.61
+VM-0398,AN-0013,SD-06,2025-08-22 10:42:03,Revision,Leve deshidratacion,326.95
+VM-0399,AN-0391,SD-05,2024-07-17 08:26:03,Operacion,Soplo cardiaco detectado,204.24
+VM-0400,AN-0138,SD-02,2025-10-18 10:18:03,Urgencia,Otitis externa,249.2
+VM-0401,AN-0169,SD-06,2024-10-29 11:22:03,Operacion,Cachorro sano,236.55
+VM-0402,AN-0402,SD-04,2025-08-04 20:52:03,Revision,Otitis externa,78.53
+VM-0403,AN-0334,SD-10,2024-10-05 12:16:03,Revision,Cachorro sano,313.36
+VM-0404,AN-0038,SD-08,2025-06-16 12:10:03,Revision,Estado general bueno,86.69
+VM-0405,AN-0073,SD-05,2025-07-17 14:05:03,Revision,Control rutinario ok,178.54
+VM-0406,AN-0280,SD-03,2026-03-16 02:53:03,Revision,Leve deshidratacion,351.78
+VM-0407,AN-0183,SD-01,2025-09-19 23:13:03,Operacion,Leve deshidratacion,366.94
+VM-0408,AN-0169,SD-03,2025-07-24 07:54:03,Vacunacion,Cachorro sano,43.68
+VM-0409,AN-0305,SD-02,2024-11-04 02:03:03,Vacunacion,Leve deshidratacion,372.43
+VM-0410,AN-0281,SD-09,2025-12-13 08:07:03,Operacion,Cachorro sano,287.31
+VM-0411,AN-0038,SD-03,2024-10-30 18:58:03,Urgencia,Estado general bueno,116.04
+VM-0412,AN-0270,SD-04,2024-11-17 20:24:03,Revision,Parasitos detectados,350.61
+VM-0413,AN-0026,SD-07,2025-06-11 15:32:03,Vacunacion,Otitis externa,126.6
+VM-0414,AN-0372,SD-08,2024-08-20 09:29:03,Urgencia,Leve deshidratacion,362.44
+VM-0415,AN-0357,SD-08,2026-02-13 13:34:03,Revision,Cachorro sano,386.3
+VM-0416,AN-0051,SD-03,2025-04-26 13:17:03,Revision,Parasitos detectados,429.13
+VM-0417,AN-0494,SD-09,2025-07-31 17:35:03,Vacunacion,Leve deshidratacion,150.93
+VM-0418,AN-0031,SD-01,2025-07-23 00:51:03,Operacion,Herida en pata trasera,221.12
+VM-0419,AN-0316,SD-05,2025-05-09 04:18:03,Revision,Parasitos detectados,269.22
+VM-0420,AN-0297,SD-04,2025-10-10 20:56:03,Operacion,Alergia alimentaria,435.39
+VM-0421,AN-0287,SD-09,2025-06-05 16:10:03,Revision,Alergia alimentaria,37.99
+VM-0422,AN-0386,SD-02,2024-07-04 14:20:03,Revision,Estado general bueno,95.34
+VM-0423,AN-0440,SD-05,2025-05-12 01:26:03,Vacunacion,Control rutinario ok,444.94
+VM-0424,AN-0477,SD-08,2024-06-27 18:13:03,Vacunacion,Leve deshidratacion,373.79
+VM-0425,AN-0374,SD-03,2025-09-29 08:56:03,Vacunacion,Soplo cardiaco detectado,229.41
+VM-0426,AN-0473,SD-01,2024-12-24 22:06:03,Urgencia,Alergia alimentaria,100.52
+VM-0427,AN-0168,SD-06,2024-11-21 02:49:03,Operacion,Estado general bueno,145.58
+VM-0428,AN-0217,SD-05,2026-03-15 15:53:03,Vacunacion,Leve deshidratacion,414.28
+VM-0429,AN-0229,SD-05,2025-06-07 19:27:03,Revision,Herida en pata trasera,35.98
+VM-0430,AN-0478,SD-04,2024-05-17 23:50:03,Revision,Alergia alimentaria,120.53
+VM-0431,AN-0260,SD-10,2025-09-25 01:25:03,Revision,Soplo cardiaco detectado,300.69
+VM-0432,AN-0439,SD-05,2024-10-03 12:02:03,Urgencia,Soplo cardiaco detectado,186.61
+VM-0433,AN-0034,SD-03,2025-11-13 01:12:03,Revision,Estado general bueno,246.2
+VM-0434,AN-0247,SD-10,2025-10-02 11:33:03,Revision,Leve deshidratacion,170.31
+VM-0435,AN-0333,SD-04,2025-12-04 11:42:03,Operacion,Estado general bueno,78.01
+VM-0436,AN-0318,SD-09,2025-06-22 15:03:03,Urgencia,Estado general bueno,77.74
+VM-0437,AN-0325,SD-05,2024-08-18 11:28:03,Urgencia,Soplo cardiaco detectado,444.43
+VM-0438,AN-0458,SD-01,2024-12-11 12:48:03,Operacion,Herida en pata trasera,107.49
+VM-0439,AN-0243,SD-02,2024-06-24 00:31:03,Vacunacion,Estado general bueno,343.41
+VM-0440,AN-0089,SD-07,2026-01-14 19:08:03,Urgencia,Estado general bueno,361.4
+VM-0441,AN-0269,SD-07,2024-12-02 04:50:03,Revision,Herida en pata trasera,182.45
+VM-0442,AN-0100,SD-06,2026-01-21 00:29:03,Vacunacion,Otitis externa,110.43
+VM-0443,AN-0027,SD-03,2024-08-07 07:00:03,Urgencia,Leve deshidratacion,269.42
+VM-0444,AN-0497,SD-08,2024-09-17 20:23:03,Revision,Soplo cardiaco detectado,332.4
+VM-0445,AN-0424,SD-02,2026-03-12 14:32:03,Urgencia,Soplo cardiaco detectado,64.08
+VM-0446,AN-0452,SD-03,2024-07-31 13:41:03,Urgencia,Control rutinario ok,69.33
+VM-0447,AN-0124,SD-04,2024-09-06 00:29:03,Operacion,Leve deshidratacion,418.93
+VM-0448,AN-0047,SD-05,2026-01-04 10:42:03,Operacion,Soplo cardiaco detectado,178.23
+VM-0449,AN-0033,SD-08,2025-03-06 17:35:03,Vacunacion,Otitis externa,404.09
+VM-0450,AN-0255,SD-01,2026-04-22 06:19:03,Vacunacion,Soplo cardiaco detectado,59.02
+VM-0451,AN-0496,SD-07,2025-08-31 17:46:03,Operacion,Control rutinario ok,408.32
+VM-0452,AN-0074,SD-01,2025-07-24 22:32:03,Operacion,Alergia alimentaria,115.16
+VM-0453,AN-0306,SD-07,2025-10-08 07:13:03,Urgencia,Parasitos detectados,34.5
+VM-0454,AN-0147,SD-05,2025-11-13 17:04:03,Urgencia,Soplo cardiaco detectado,28.85
+VM-0455,AN-0050,SD-04,2025-08-08 12:11:03,Operacion,Leve deshidratacion,221.09
+VM-0456,AN-0420,SD-02,2024-12-30 15:40:03,Urgencia,Control rutinario ok,164.13
+VM-0457,AN-0368,SD-01,2025-03-05 23:43:03,Operacion,Alergia alimentaria,422.87
+VM-0458,AN-0170,SD-02,2025-03-24 23:48:03,Vacunacion,Herida en pata trasera,408.8
+VM-0459,AN-0024,SD-06,2025-03-09 09:03:03,Vacunacion,Alergia alimentaria,175.45
+VM-0460,AN-0073,SD-02,2025-09-19 06:15:03,Operacion,Alergia alimentaria,318.28
+VM-0461,AN-0316,SD-07,2025-09-16 18:39:03,Urgencia,Estado general bueno,348.86
+VM-0462,AN-0275,SD-06,2025-01-19 20:19:03,Urgencia,Estado general bueno,136.42
+VM-0463,AN-0366,SD-02,2025-11-02 20:35:03,Operacion,Alergia alimentaria,243.87
+VM-0464,AN-0077,SD-02,2024-07-21 20:21:03,Vacunacion,Control rutinario ok,223.29
+VM-0465,AN-0046,SD-05,2024-12-15 08:59:03,Revision,Soplo cardiaco detectado,374.51
+VM-0466,AN-0263,SD-05,2024-12-03 19:34:03,Operacion,Parasitos detectados,232.47
+VM-0467,AN-0137,SD-10,2024-12-21 10:41:03,Urgencia,Control rutinario ok,212.63
+VM-0468,AN-0162,SD-10,2025-02-05 21:06:03,Operacion,Leve deshidratacion,258.89
+VM-0469,AN-0407,SD-02,2025-12-25 07:46:03,Vacunacion,Control rutinario ok,22.46
+VM-0470,AN-0075,SD-10,2025-08-22 18:18:03,Operacion,Otitis externa,140.62
+VM-0471,AN-0220,SD-03,2026-03-05 20:58:03,Urgencia,Estado general bueno,56.37
+VM-0472,AN-0265,SD-09,2024-11-27 08:58:03,Operacion,Leve deshidratacion,86.1
+VM-0473,AN-0091,SD-06,2025-07-16 23:04:03,Vacunacion,Parasitos detectados,156.14
+VM-0474,AN-0362,SD-03,2024-09-29 07:54:03,Vacunacion,Estado general bueno,88.32
+VM-0475,AN-0026,SD-07,2024-05-20 13:58:03,Operacion,Cachorro sano,20.62
+VM-0476,AN-0059,SD-05,2025-09-04 04:53:03,Operacion,Parasitos detectados,161.42
+VM-0477,AN-0424,SD-08,2024-06-19 13:18:03,Vacunacion,Estado general bueno,47.24
+VM-0478,AN-0399,SD-07,2026-02-17 00:48:03,Revision,Alergia alimentaria,85.31
+VM-0479,AN-0130,SD-10,2025-04-05 08:49:03,Operacion,Herida en pata trasera,373.93
+VM-0480,AN-0185,SD-07,2025-11-06 09:53:03,Urgencia,Herida en pata trasera,325.72
+VM-0481,AN-0108,SD-07,2025-03-22 12:06:03,Revision,Otitis externa,187.6
+VM-0482,AN-0469,SD-01,2025-04-29 08:02:03,Revision,Parasitos detectados,106.13
+VM-0483,AN-0489,SD-10,2025-07-17 02:54:03,Vacunacion,Alergia alimentaria,136.55
+VM-0484,AN-0388,SD-04,2025-05-26 13:18:03,Operacion,Herida en pata trasera,384.05
+VM-0485,AN-0128,SD-06,2024-07-16 06:54:03,Revision,Otitis externa,160.88
+VM-0486,AN-0021,SD-07,2024-07-27 14:14:03,Revision,Alergia alimentaria,393.67
+VM-0487,AN-0401,SD-04,2024-09-12 20:46:03,Urgencia,Cachorro sano,351.88
+VM-0488,AN-0409,SD-10,2025-01-21 20:51:03,Revision,Estado general bueno,401.59
+VM-0489,AN-0281,SD-03,2026-01-01 18:00:03,Operacion,Cachorro sano,175.8
+VM-0490,AN-0191,SD-05,2025-03-24 06:39:03,Operacion,Alergia alimentaria,334.92
+VM-0491,AN-0012,SD-07,2024-10-18 03:32:03,Operacion,Otitis externa,68.23
+VM-0492,AN-0437,SD-04,2024-09-18 17:57:03,Revision,Alergia alimentaria,344.55
+VM-0493,AN-0161,SD-07,2025-10-30 21:17:03,Revision,Parasitos detectados,49.07
+VM-0494,AN-0379,SD-03,2025-06-06 18:17:03,Operacion,Soplo cardiaco detectado,85.86
+VM-0495,AN-0357,SD-02,2025-05-01 20:37:03,Revision,Leve deshidratacion,378.33
+VM-0496,AN-0028,SD-06,2024-07-03 03:56:03,Vacunacion,Control rutinario ok,175.98
+VM-0497,AN-0271,SD-03,2024-10-27 23:53:03,Operacion,Soplo cardiaco detectado,242.29
+VM-0498,AN-0427,SD-09,2025-05-07 22:17:03,Vacunacion,Estado general bueno,287.16
+VM-0499,AN-0074,SD-03,2026-01-09 03:03:03,Operacion,Control rutinario ok,186.14
+VM-0500,AN-0396,SD-03,2024-08-04 23:45:03,Revision,Soplo cardiaco detectado,239.74
+VM-0501,AN-0087,SD-02,2025-10-20 03:47:03,Vacunacion,Otitis externa,69.77
+VM-0502,AN-0218,SD-04,2025-12-08 11:00:03,Urgencia,Otitis externa,174.52
+VM-0503,AN-0327,SD-05,2026-01-10 19:59:03,Vacunacion,Herida en pata trasera,361.03
+VM-0504,AN-0020,SD-08,2024-09-11 23:22:03,Vacunacion,Estado general bueno,85.95
+VM-0505,AN-0257,SD-02,2025-11-03 07:26:03,Urgencia,Herida en pata trasera,67.0
+VM-0506,AN-0260,SD-08,2025-08-22 01:26:03,Vacunacion,Control rutinario ok,360.4
+VM-0507,AN-0197,SD-06,2026-02-10 12:38:03,Urgencia,Estado general bueno,447.9
+VM-0508,AN-0326,SD-05,2025-07-13 06:59:03,Vacunacion,Alergia alimentaria,43.82
+VM-0509,AN-0046,SD-08,2026-03-26 11:19:03,Vacunacion,Alergia alimentaria,375.58
+VM-0510,AN-0112,SD-08,2024-12-24 18:49:03,Urgencia,Soplo cardiaco detectado,20.88
+VM-0511,AN-0199,SD-04,2026-02-22 03:32:03,Vacunacion,Control rutinario ok,120.49
+VM-0512,AN-0299,SD-06,2025-05-01 22:16:03,Vacunacion,Herida en pata trasera,180.03
+VM-0513,AN-0453,SD-10,2026-03-23 05:32:03,Vacunacion,Cachorro sano,237.96
+VM-0514,AN-0379,SD-03,2026-01-29 21:05:03,Vacunacion,Cachorro sano,274.94
+VM-0515,AN-0192,SD-07,2025-11-29 04:18:03,Urgencia,Cachorro sano,312.13
+VM-0516,AN-0141,SD-05,2025-08-28 15:40:03,Urgencia,Leve deshidratacion,61.79
+VM-0517,AN-0142,SD-03,2026-03-03 11:33:03,Urgencia,Estado general bueno,389.55
+VM-0518,AN-0181,SD-05,2025-04-24 22:20:03,Revision,Leve deshidratacion,140.54
+VM-0519,AN-0063,SD-05,2025-08-09 03:43:03,Operacion,Cachorro sano,331.82
+VM-0520,AN-0275,SD-01,2024-07-14 08:36:03,Revision,Leve deshidratacion,100.37
+VM-0521,AN-0386,SD-01,2025-07-27 01:43:03,Revision,Cachorro sano,293.58
+VM-0522,AN-0059,SD-09,2024-09-30 01:03:03,Revision,Soplo cardiaco detectado,429.93
+VM-0523,AN-0152,SD-07,2025-10-18 04:24:03,Urgencia,Otitis externa,403.27
+VM-0524,AN-0437,SD-03,2024-11-27 02:40:03,Vacunacion,Control rutinario ok,27.27
+VM-0525,AN-0466,SD-04,2025-08-16 15:42:03,Urgencia,Alergia alimentaria,296.82
+VM-0526,AN-0030,SD-03,2025-07-31 13:55:03,Urgencia,Parasitos detectados,195.47
+VM-0527,AN-0241,SD-02,2025-08-24 20:36:03,Vacunacion,Parasitos detectados,365.35
+VM-0528,AN-0146,SD-07,2024-12-12 19:56:03,Operacion,Cachorro sano,329.07
+VM-0529,AN-0313,SD-05,2025-08-16 03:09:03,Urgencia,Parasitos detectados,130.25
+VM-0530,AN-0226,SD-02,2024-06-03 05:39:03,Urgencia,Otitis externa,229.38
+VM-0531,AN-0324,SD-09,2024-11-14 18:07:03,Revision,Cachorro sano,138.66
+VM-0532,AN-0270,SD-05,2026-02-15 19:19:03,Urgencia,Alergia alimentaria,331.33
+VM-0533,AN-0411,SD-07,2026-01-15 17:42:03,Revision,Leve deshidratacion,187.35
+VM-0534,AN-0203,SD-08,2024-08-11 03:04:03,Vacunacion,Estado general bueno,215.68
+VM-0535,AN-0318,SD-07,2025-09-07 05:36:03,Urgencia,Parasitos detectados,48.49
+VM-0536,AN-0150,SD-01,2026-04-03 10:06:03,Revision,Parasitos detectados,284.3
+VM-0537,AN-0089,SD-08,2026-03-22 13:38:03,Vacunacion,Estado general bueno,336.15
+VM-0538,AN-0427,SD-05,2026-05-02 05:17:03,Revision,Soplo cardiaco detectado,309.6
+VM-0539,AN-0064,SD-09,2024-08-02 19:04:03,Vacunacion,Herida en pata trasera,44.83
+VM-0540,AN-0291,SD-08,2025-10-02 06:25:03,Vacunacion,Parasitos detectados,25.28
+VM-0541,AN-0253,SD-08,2024-09-13 20:37:03,Urgencia,Leve deshidratacion,39.61
+VM-0542,AN-0358,SD-04,2025-04-04 21:43:03,Urgencia,Otitis externa,32.22
+VM-0543,AN-0360,SD-08,2025-12-08 13:16:03,Urgencia,Control rutinario ok,191.0
+VM-0544,AN-0157,SD-01,2025-11-15 06:16:03,Revision,Parasitos detectados,423.88
+VM-0545,AN-0108,SD-01,2025-11-29 18:20:03,Operacion,Alergia alimentaria,362.62
+VM-0546,AN-0016,SD-03,2025-06-07 10:13:03,Revision,Otitis externa,298.17
+VM-0547,AN-0383,SD-05,2024-05-29 12:55:03,Operacion,Leve deshidratacion,180.31
+VM-0548,AN-0067,SD-02,2025-11-12 13:46:03,Vacunacion,Otitis externa,211.44
+VM-0549,AN-0186,SD-03,2025-01-17 11:02:03,Vacunacion,Alergia alimentaria,38.74
+VM-0550,AN-0305,SD-02,2025-11-30 16:22:03,Urgencia,Control rutinario ok,145.8
+VM-0551,AN-0428,SD-07,2025-11-22 21:08:03,Vacunacion,Alergia alimentaria,286.96
+VM-0552,AN-0081,SD-10,2025-08-25 23:43:03,Operacion,Alergia alimentaria,160.98
+VM-0553,AN-0432,SD-02,2024-06-08 09:23:03,Operacion,Otitis externa,168.89
+VM-0554,AN-0165,SD-10,2025-05-06 06:33:03,Operacion,Otitis externa,285.41
+VM-0555,AN-0398,SD-07,2024-08-09 06:04:03,Vacunacion,Control rutinario ok,238.96
+VM-0556,AN-0225,SD-02,2024-06-07 20:03:03,Vacunacion,Alergia alimentaria,68.16
+VM-0557,AN-0107,SD-02,2024-10-09 07:01:03,Vacunacion,Herida en pata trasera,293.55
+VM-0558,AN-0339,SD-03,2025-05-09 04:58:03,Revision,Estado general bueno,75.37
+VM-0559,AN-0160,SD-02,2025-01-12 22:26:03,Urgencia,Herida en pata trasera,77.99
+VM-0560,AN-0283,SD-01,2026-04-28 20:06:03,Revision,Parasitos detectados,314.41
+VM-0561,AN-0184,SD-04,2024-08-22 13:41:03,Vacunacion,Cachorro sano,140.0
+VM-0562,AN-0205,SD-06,2026-02-11 20:42:03,Operacion,Cachorro sano,338.46
+VM-0563,AN-0477,SD-08,2025-12-13 00:41:03,Operacion,Control rutinario ok,45.73
+VM-0564,AN-0181,SD-10,2025-09-23 01:44:03,Urgencia,Otitis externa,204.33
+VM-0565,AN-0374,SD-02,2025-08-31 11:55:03,Operacion,Control rutinario ok,264.69
+VM-0566,AN-0240,SD-10,2025-12-31 04:05:03,Urgencia,Leve deshidratacion,193.02
+VM-0567,AN-0401,SD-04,2024-09-24 03:12:03,Operacion,Cachorro sano,40.43
+VM-0568,AN-0110,SD-07,2025-03-06 20:56:03,Revision,Leve deshidratacion,285.39
+VM-0569,AN-0110,SD-03,2025-07-04 12:13:03,Revision,Estado general bueno,158.62
+VM-0570,AN-0374,SD-03,2024-08-07 09:09:03,Operacion,Otitis externa,230.16
+VM-0571,AN-0439,SD-06,2024-08-09 18:37:03,Operacion,Herida en pata trasera,226.55
+VM-0572,AN-0250,SD-05,2025-01-01 06:34:03,Urgencia,Estado general bueno,217.1
+VM-0573,AN-0229,SD-10,2026-04-24 15:41:03,Vacunacion,Soplo cardiaco detectado,182.83
+VM-0574,AN-0248,SD-07,2025-09-24 04:27:03,Operacion,Estado general bueno,76.66
+VM-0575,AN-0161,SD-09,2025-12-07 00:44:03,Revision,Herida en pata trasera,172.38
+VM-0576,AN-0149,SD-08,2024-09-06 00:43:03,Urgencia,Estado general bueno,149.12
+VM-0577,AN-0212,SD-04,2024-08-07 01:04:03,Urgencia,Alergia alimentaria,137.33
+VM-0578,AN-0330,SD-07,2024-10-08 16:27:03,Vacunacion,Cachorro sano,341.36
+VM-0579,AN-0415,SD-05,2025-08-31 05:27:03,Vacunacion,Soplo cardiaco detectado,241.3
+VM-0580,AN-0278,SD-02,2025-07-18 00:03:03,Vacunacion,Herida en pata trasera,27.01
+VM-0581,AN-0317,SD-02,2025-08-26 01:16:03,Vacunacion,Alergia alimentaria,411.86
+VM-0582,AN-0314,SD-09,2025-12-13 22:37:03,Urgencia,Alergia alimentaria,441.05
+VM-0583,AN-0070,SD-02,2024-06-01 17:05:03,Revision,Cachorro sano,58.75
+VM-0584,AN-0348,SD-07,2024-10-17 07:27:03,Revision,Herida en pata trasera,97.02
+VM-0585,AN-0263,SD-08,2024-09-17 22:01:03,Operacion,Soplo cardiaco detectado,119.14
+VM-0586,AN-0153,SD-08,2025-07-13 05:05:03,Operacion,Otitis externa,132.46
+VM-0587,AN-0390,SD-01,2024-12-27 19:29:03,Urgencia,Cachorro sano,429.08
+VM-0588,AN-0394,SD-04,2025-11-07 18:37:03,Operacion,Parasitos detectados,22.08
+VM-0589,AN-0243,SD-10,2026-04-09 09:04:03,Revision,Parasitos detectados,28.34
+VM-0590,AN-0023,SD-04,2025-06-11 02:14:03,Operacion,Parasitos detectados,53.56
+VM-0591,AN-0308,SD-08,2025-12-23 12:52:03,Urgencia,Estado general bueno,383.09
+VM-0592,AN-0156,SD-02,2025-07-16 16:49:03,Urgencia,Soplo cardiaco detectado,251.84
+VM-0593,AN-0203,SD-01,2026-04-21 00:35:03,Operacion,Leve deshidratacion,250.69
+VM-0594,AN-0415,SD-03,2024-09-14 18:36:03,Vacunacion,Otitis externa,307.82
+VM-0595,AN-0014,SD-07,2024-09-27 07:31:03,Vacunacion,Estado general bueno,21.42
+VM-0596,AN-0342,SD-06,2026-05-03 10:33:03,Operacion,Parasitos detectados,301.28
+VM-0597,AN-0074,SD-06,2025-12-11 19:58:03,Revision,Herida en pata trasera,441.06
+VM-0598,AN-0451,SD-03,2025-10-12 00:16:03,Operacion,Soplo cardiaco detectado,195.34
+VM-0599,AN-0064,SD-08,2024-12-03 03:59:03,Vacunacion,Parasitos detectados,323.23
+VM-0600,AN-0435,SD-06,2026-04-15 01:07:03,Operacion,Leve deshidratacion,255.94
+VM-0601,AN-0242,SD-06,2026-01-01 23:58:03,Vacunacion,Control rutinario ok,255.94
+VM-0602,AN-0099,SD-01,2025-10-24 13:50:03,Revision,Leve deshidratacion,297.12
+VM-0603,AN-0167,SD-04,2025-02-05 04:57:03,Revision,Estado general bueno,330.47
+VM-0604,AN-0049,SD-05,2025-02-14 05:45:03,Operacion,Leve deshidratacion,298.62
+VM-0605,AN-0378,SD-03,2025-09-04 13:42:03,Vacunacion,Cachorro sano,88.34
+VM-0606,AN-0419,SD-02,2026-01-22 06:04:03,Operacion,Leve deshidratacion,99.55
+VM-0607,AN-0116,SD-01,2025-04-09 05:34:03,Revision,Alergia alimentaria,328.0
+VM-0608,AN-0320,SD-07,2024-09-16 14:35:03,Revision,Otitis externa,86.66
+VM-0609,AN-0407,SD-04,2025-06-03 20:48:03,Vacunacion,Cachorro sano,64.69
+VM-0610,AN-0386,SD-08,2025-11-14 07:54:03,Vacunacion,Estado general bueno,127.45
+VM-0611,AN-0026,SD-02,2025-12-25 11:23:03,Operacion,Otitis externa,33.29
+VM-0612,AN-0152,SD-03,2024-05-14 12:25:03,Vacunacion,Alergia alimentaria,163.78
+VM-0613,AN-0204,SD-06,2024-07-04 21:17:03,Urgencia,Herida en pata trasera,279.44
+VM-0614,AN-0065,SD-06,2025-05-02 13:05:03,Urgencia,Cachorro sano,70.2
+VM-0615,AN-0388,SD-09,2024-12-27 01:36:03,Revision,Control rutinario ok,33.59
+VM-0616,AN-0428,SD-06,2025-08-20 08:30:03,Revision,Leve deshidratacion,207.71
+VM-0617,AN-0413,SD-07,2025-07-03 02:43:03,Urgencia,Cachorro sano,292.62
+VM-0618,AN-0126,SD-02,2024-06-04 20:19:03,Revision,Herida en pata trasera,365.93
+VM-0619,AN-0002,SD-09,2025-05-18 05:20:03,Urgencia,Estado general bueno,158.53
+VM-0620,AN-0139,SD-10,2025-06-19 18:02:03,Revision,Estado general bueno,323.39
+VM-0621,AN-0378,SD-05,2024-12-05 07:10:03,Vacunacion,Herida en pata trasera,215.8
+VM-0622,AN-0110,SD-01,2025-07-27 00:31:03,Vacunacion,Otitis externa,269.52
+VM-0623,AN-0388,SD-06,2026-01-08 02:14:03,Revision,Herida en pata trasera,145.94
+VM-0624,AN-0370,SD-09,2025-05-18 17:25:03,Urgencia,Estado general bueno,340.97
+VM-0625,AN-0208,SD-06,2024-09-23 23:49:03,Urgencia,Alergia alimentaria,181.13
+VM-0626,AN-0111,SD-07,2025-06-26 01:01:03,Revision,Cachorro sano,38.96
+VM-0627,AN-0070,SD-02,2025-06-06 03:17:03,Vacunacion,Parasitos detectados,409.26
+VM-0628,AN-0032,SD-02,2024-05-20 00:02:03,Urgencia,Soplo cardiaco detectado,42.95
+VM-0629,AN-0157,SD-04,2026-03-09 18:32:03,Operacion,Alergia alimentaria,385.86
+VM-0630,AN-0393,SD-01,2025-03-13 12:28:03,Revision,Soplo cardiaco detectado,234.72
+VM-0631,AN-0349,SD-05,2025-11-30 01:16:03,Operacion,Cachorro sano,422.9
+VM-0632,AN-0375,SD-07,2025-05-27 11:04:03,Urgencia,Cachorro sano,210.99
+VM-0633,AN-0104,SD-07,2024-11-21 15:15:03,Urgencia,Control rutinario ok,341.53
+VM-0634,AN-0236,SD-10,2026-02-15 11:34:03,Operacion,Herida en pata trasera,123.47
+VM-0635,AN-0071,SD-10,2025-01-08 19:06:03,Vacunacion,Parasitos detectados,211.6
+VM-0636,AN-0224,SD-05,2024-12-30 20:25:03,Operacion,Cachorro sano,199.04
+VM-0637,AN-0122,SD-05,2025-04-10 14:48:03,Urgencia,Cachorro sano,267.53
+VM-0638,AN-0444,SD-03,2024-06-10 15:04:03,Urgencia,Alergia alimentaria,425.23
+VM-0639,AN-0169,SD-08,2026-01-27 08:46:03,Urgencia,Herida en pata trasera,38.06
+VM-0640,AN-0436,SD-10,2025-08-03 06:03:03,Revision,Alergia alimentaria,230.89
+VM-0641,AN-0216,SD-05,2025-03-15 10:10:03,Revision,Parasitos detectados,194.89
+VM-0642,AN-0033,SD-09,2024-10-21 10:33:03,Urgencia,Control rutinario ok,226.83
+VM-0643,AN-0090,SD-10,2024-06-11 12:23:03,Vacunacion,Leve deshidratacion,60.86
+VM-0644,AN-0024,SD-02,2025-10-04 20:50:03,Operacion,Alergia alimentaria,378.01
+VM-0645,AN-0145,SD-05,2025-07-25 12:32:03,Operacion,Cachorro sano,87.1
+VM-0646,AN-0465,SD-02,2025-09-21 04:32:03,Vacunacion,Parasitos detectados,96.53
+VM-0647,AN-0074,SD-05,2025-10-20 03:26:03,Revision,Estado general bueno,81.9
+VM-0648,AN-0183,SD-02,2025-06-21 03:15:03,Vacunacion,Control rutinario ok,301.99
+VM-0649,AN-0139,SD-01,2024-06-26 09:10:03,Vacunacion,Leve deshidratacion,339.04
+VM-0650,AN-0083,SD-09,2025-02-13 18:13:03,Revision,Herida en pata trasera,297.35
+VM-0651,AN-0418,SD-05,2024-06-22 02:48:03,Revision,Cachorro sano,85.34
+VM-0652,AN-0178,SD-09,2024-10-26 19:09:03,Revision,Cachorro sano,419.67
+VM-0653,AN-0345,SD-03,2025-02-02 05:34:03,Operacion,Cachorro sano,39.29
+VM-0654,AN-0116,SD-05,2024-09-07 06:02:03,Vacunacion,Estado general bueno,169.52
+VM-0655,AN-0495,SD-08,2025-06-27 21:19:03,Urgencia,Soplo cardiaco detectado,213.24
+VM-0656,AN-0367,SD-05,2026-03-06 07:29:03,Urgencia,Control rutinario ok,372.21
+VM-0657,AN-0177,SD-08,2026-04-13 03:31:03,Operacion,Soplo cardiaco detectado,236.54
+VM-0658,AN-0222,SD-01,2024-08-17 06:38:03,Revision,Parasitos detectados,141.69
+VM-0659,AN-0401,SD-01,2026-01-16 11:03:03,Revision,Estado general bueno,137.79
+VM-0660,AN-0424,SD-01,2025-03-05 11:07:03,Urgencia,Cachorro sano,47.58
+VM-0661,AN-0234,SD-01,2024-08-28 13:52:03,Revision,Parasitos detectados,314.81
+VM-0662,AN-0176,SD-01,2024-09-25 04:16:03,Revision,Herida en pata trasera,331.34
+VM-0663,AN-0260,SD-08,2024-11-15 18:10:03,Operacion,Otitis externa,435.73
+VM-0664,AN-0456,SD-05,2024-10-02 02:44:03,Vacunacion,Herida en pata trasera,402.31
+VM-0665,AN-0277,SD-07,2025-10-13 08:47:03,Urgencia,Soplo cardiaco detectado,195.08
+VM-0666,AN-0034,SD-05,2024-09-16 16:35:03,Urgencia,Cachorro sano,142.64
+VM-0667,AN-0292,SD-10,2025-09-03 05:18:03,Revision,Otitis externa,434.74
+VM-0668,AN-0093,SD-10,2025-08-16 13:05:03,Operacion,Cachorro sano,210.37
+VM-0669,AN-0056,SD-05,2026-04-18 18:06:03,Vacunacion,Estado general bueno,139.87
+VM-0670,AN-0280,SD-08,2025-01-14 07:56:03,Revision,Estado general bueno,289.15
+VM-0671,AN-0056,SD-02,2024-09-22 14:57:03,Vacunacion,Leve deshidratacion,387.87
+VM-0672,AN-0372,SD-07,2026-02-22 03:11:03,Operacion,Parasitos detectados,420.18
+VM-0673,AN-0017,SD-08,2025-01-17 15:28:03,Revision,Parasitos detectados,125.51
+VM-0674,AN-0306,SD-03,2025-10-06 01:43:03,Vacunacion,Estado general bueno,279.3
+VM-0675,AN-0205,SD-02,2024-05-10 00:20:03,Operacion,Control rutinario ok,391.28
+VM-0676,AN-0169,SD-02,2026-04-14 00:15:03,Operacion,Parasitos detectados,92.11
+VM-0677,AN-0333,SD-10,2026-05-01 20:13:03,Operacion,Control rutinario ok,71.28
+VM-0678,AN-0432,SD-04,2025-09-23 01:35:03,Vacunacion,Control rutinario ok,398.74
+VM-0679,AN-0009,SD-05,2025-06-15 00:46:03,Urgencia,Herida en pata trasera,300.35
+VM-0680,AN-0192,SD-02,2026-02-12 01:42:03,Urgencia,Alergia alimentaria,67.4
+VM-0681,AN-0456,SD-09,2025-06-10 10:31:03,Operacion,Leve deshidratacion,286.72
+VM-0682,AN-0311,SD-07,2026-03-08 09:22:03,Urgencia,Alergia alimentaria,348.69
+VM-0683,AN-0394,SD-09,2026-01-16 22:38:03,Urgencia,Soplo cardiaco detectado,420.95
+VM-0684,AN-0340,SD-06,2025-05-24 09:58:03,Urgencia,Otitis externa,34.06
+VM-0685,AN-0159,SD-08,2025-07-22 21:01:03,Vacunacion,Herida en pata trasera,247.72
+VM-0686,AN-0344,SD-07,2026-04-17 06:23:03,Operacion,Herida en pata trasera,206.42
+VM-0687,AN-0192,SD-02,2026-03-16 13:03:03,Vacunacion,Parasitos detectados,380.07
+VM-0688,AN-0203,SD-04,2024-12-30 12:06:03,Vacunacion,Leve deshidratacion,363.08
+VM-0689,AN-0046,SD-07,2026-04-25 22:41:03,Revision,Otitis externa,43.85
+VM-0690,AN-0472,SD-01,2025-06-09 01:45:03,Vacunacion,Estado general bueno,315.45
+VM-0691,AN-0471,SD-03,2026-03-07 02:46:03,Urgencia,Soplo cardiaco detectado,209.09
+VM-0692,AN-0141,SD-01,2025-05-03 01:22:03,Vacunacion,Leve deshidratacion,227.35
+VM-0693,AN-0439,SD-10,2025-07-18 05:53:03,Revision,Parasitos detectados,179.71
+VM-0694,AN-0019,SD-08,2025-02-11 00:10:03,Revision,Leve deshidratacion,334.89
+VM-0695,AN-0332,SD-06,2025-03-24 00:35:03,Revision,Otitis externa,304.59
+VM-0696,AN-0435,SD-10,2025-05-02 18:12:03,Vacunacion,Cachorro sano,364.0
+VM-0697,AN-0151,SD-07,2026-01-17 10:49:03,Revision,Herida en pata trasera,276.05
+VM-0698,AN-0371,SD-08,2025-11-11 17:48:03,Operacion,Alergia alimentaria,145.1
+VM-0699,AN-0161,SD-04,2025-04-20 16:24:03,Vacunacion,Soplo cardiaco detectado,21.23
+VM-0700,AN-0474,SD-02,2024-08-17 04:14:03,Vacunacion,Control rutinario ok,387.79
+VM-0701,AN-0424,SD-07,2024-07-18 16:31:03,Urgencia,Otitis externa,151.79
+VM-0702,AN-0186,SD-06,2025-10-09 20:49:03,Revision,Cachorro sano,205.23
+VM-0703,AN-0300,SD-05,2024-07-06 01:55:03,Revision,Cachorro sano,333.25
+VM-0704,AN-0477,SD-07,2024-11-24 17:51:03,Revision,Leve deshidratacion,65.85
+VM-0705,AN-0081,SD-08,2025-12-11 02:55:03,Revision,Otitis externa,289.31
+VM-0706,AN-0112,SD-04,2024-09-13 23:22:03,Urgencia,Alergia alimentaria,171.74
+VM-0707,AN-0243,SD-03,2025-09-07 20:17:03,Operacion,Leve deshidratacion,379.83
+VM-0708,AN-0423,SD-06,2025-07-19 04:01:03,Vacunacion,Herida en pata trasera,38.69
+VM-0709,AN-0375,SD-05,2025-03-29 13:18:03,Revision,Parasitos detectados,399.39
+VM-0710,AN-0233,SD-10,2025-08-02 06:38:03,Operacion,Alergia alimentaria,356.76
+VM-0711,AN-0164,SD-01,2024-07-13 12:23:03,Operacion,Alergia alimentaria,241.26
+VM-0712,AN-0276,SD-06,2024-07-15 02:18:03,Revision,Alergia alimentaria,431.82
+VM-0713,AN-0411,SD-04,2026-01-30 10:07:03,Operacion,Cachorro sano,43.87
+VM-0714,AN-0378,SD-10,2024-05-16 20:05:03,Revision,Soplo cardiaco detectado,374.83
+VM-0715,AN-0063,SD-03,2024-06-11 03:49:03,Urgencia,Otitis externa,62.41
+VM-0716,AN-0412,SD-09,2024-07-12 15:11:03,Vacunacion,Leve deshidratacion,204.65
+VM-0717,AN-0297,SD-01,2025-07-22 08:57:03,Vacunacion,Herida en pata trasera,182.87
+VM-0718,AN-0063,SD-06,2025-12-08 11:57:03,Urgencia,Soplo cardiaco detectado,123.65
+VM-0719,AN-0241,SD-03,2025-12-08 11:06:03,Revision,Parasitos detectados,229.35
+VM-0720,AN-0445,SD-06,2025-06-17 11:24:03,Operacion,Estado general bueno,269.05
+VM-0721,AN-0307,SD-07,2024-05-18 22:45:03,Vacunacion,Control rutinario ok,370.35
+VM-0722,AN-0483,SD-06,2024-12-06 22:40:03,Urgencia,Soplo cardiaco detectado,261.23
+VM-0723,AN-0153,SD-09,2025-05-14 01:24:03,Revision,Leve deshidratacion,34.97
+VM-0724,AN-0495,SD-07,2025-03-19 18:23:03,Operacion,Alergia alimentaria,111.37
+VM-0725,AN-0301,SD-04,2025-03-14 06:41:03,Revision,Soplo cardiaco detectado,405.06
+VM-0726,AN-0463,SD-01,2025-07-05 22:05:03,Revision,Cachorro sano,198.58
+VM-0727,AN-0115,SD-05,2026-04-02 02:20:03,Vacunacion,Control rutinario ok,268.25
+VM-0728,AN-0275,SD-07,2024-05-10 04:24:03,Operacion,Leve deshidratacion,90.09
+VM-0729,AN-0134,SD-05,2024-07-02 15:55:03,Urgencia,Otitis externa,387.4
+VM-0730,AN-0006,SD-01,2024-07-14 03:57:03,Revision,Alergia alimentaria,259.21
+VM-0731,AN-0380,SD-04,2025-03-23 12:23:03,Vacunacion,Otitis externa,270.56
+VM-0732,AN-0008,SD-05,2026-01-30 16:09:03,Vacunacion,Estado general bueno,334.9
+VM-0733,AN-0056,SD-04,2025-08-06 18:42:03,Vacunacion,Alergia alimentaria,35.17
+VM-0734,AN-0069,SD-09,2025-10-22 08:12:03,Operacion,Parasitos detectados,271.76
+VM-0735,AN-0353,SD-03,2024-11-02 01:50:03,Operacion,Parasitos detectados,224.85
+VM-0736,AN-0103,SD-10,2024-05-09 20:04:03,Operacion,Cachorro sano,208.06
+VM-0737,AN-0345,SD-07,2026-01-02 18:49:03,Urgencia,Alergia alimentaria,374.22
+VM-0738,AN-0152,SD-07,2024-10-06 14:07:03,Operacion,Control rutinario ok,160.73
+VM-0739,AN-0115,SD-03,2024-09-13 10:38:03,Vacunacion,Parasitos detectados,206.77
+VM-0740,AN-0198,SD-06,2026-01-04 15:45:03,Revision,Herida en pata trasera,167.12
+VM-0741,AN-0238,SD-06,2025-07-31 02:07:03,Vacunacion,Cachorro sano,225.88
+VM-0742,AN-0315,SD-06,2024-05-29 21:18:03,Vacunacion,Soplo cardiaco detectado,141.17
+VM-0743,AN-0288,SD-02,2025-12-18 07:13:03,Vacunacion,Parasitos detectados,335.34
+VM-0744,AN-0027,SD-10,2025-09-01 09:23:03,Urgencia,Estado general bueno,57.49
+VM-0745,AN-0220,SD-06,2024-06-18 00:32:03,Urgencia,Leve deshidratacion,338.34
+VM-0746,AN-0440,SD-01,2024-06-29 04:20:03,Urgencia,Leve deshidratacion,340.97
+VM-0747,AN-0348,SD-09,2025-12-08 10:28:03,Urgencia,Otitis externa,348.29
+VM-0748,AN-0437,SD-02,2024-08-31 08:35:03,Vacunacion,Leve deshidratacion,173.44
+VM-0749,AN-0152,SD-05,2025-12-28 17:45:03,Revision,Estado general bueno,113.12
+VM-0750,AN-0395,SD-10,2024-11-22 12:20:03,Operacion,Alergia alimentaria,197.61
+VM-0751,AN-0174,SD-05,2025-12-28 02:19:03,Urgencia,Leve deshidratacion,338.69
+VM-0752,AN-0272,SD-03,2026-04-21 13:14:03,Vacunacion,Alergia alimentaria,282.2
+VM-0753,AN-0447,SD-08,2024-06-04 16:57:03,Urgencia,Otitis externa,74.88
+VM-0754,AN-0261,SD-10,2024-06-13 04:29:03,Urgencia,Herida en pata trasera,63.08
+VM-0755,AN-0392,SD-04,2026-04-25 04:38:03,Urgencia,Alergia alimentaria,141.42
+VM-0756,AN-0223,SD-08,2024-07-16 19:48:03,Operacion,Parasitos detectados,37.55
+VM-0757,AN-0498,SD-03,2024-12-25 10:32:03,Vacunacion,Control rutinario ok,300.68
+VM-0758,AN-0476,SD-09,2026-01-06 19:41:03,Operacion,Otitis externa,377.35
+VM-0759,AN-0417,SD-01,2025-11-11 01:07:03,Vacunacion,Alergia alimentaria,267.98
+VM-0760,AN-0131,SD-06,2024-10-10 18:45:03,Vacunacion,Otitis externa,134.29
+VM-0761,AN-0034,SD-02,2025-12-29 11:25:03,Revision,Soplo cardiaco detectado,84.3
+VM-0762,AN-0470,SD-02,2024-06-03 16:06:03,Vacunacion,Soplo cardiaco detectado,381.55
+VM-0763,AN-0269,SD-09,2025-05-19 03:14:03,Vacunacion,Alergia alimentaria,188.38
+VM-0764,AN-0134,SD-06,2026-04-15 12:22:03,Revision,Otitis externa,109.42
+VM-0765,AN-0246,SD-06,2024-07-10 20:48:03,Urgencia,Otitis externa,293.43
+VM-0766,AN-0342,SD-09,2026-04-27 00:45:03,Revision,Control rutinario ok,418.66
+VM-0767,AN-0236,SD-09,2025-06-07 23:15:03,Revision,Leve deshidratacion,315.03
+VM-0768,AN-0012,SD-08,2025-06-08 13:50:03,Urgencia,Herida en pata trasera,66.67
+VM-0769,AN-0109,SD-02,2024-08-11 03:17:03,Operacion,Leve deshidratacion,97.18
+VM-0770,AN-0378,SD-03,2026-03-13 16:13:03,Operacion,Parasitos detectados,57.98
+VM-0771,AN-0453,SD-08,2024-05-05 00:50:03,Urgencia,Parasitos detectados,365.16
+VM-0772,AN-0345,SD-07,2025-08-24 11:18:03,Urgencia,Soplo cardiaco detectado,49.72
+VM-0773,AN-0414,SD-09,2024-11-09 00:42:03,Vacunacion,Cachorro sano,65.06
+VM-0774,AN-0489,SD-01,2024-11-06 00:17:03,Revision,Cachorro sano,253.6
+VM-0775,AN-0169,SD-06,2025-01-07 10:04:03,Vacunacion,Estado general bueno,399.41
+VM-0776,AN-0342,SD-09,2024-07-08 02:28:03,Operacion,Otitis externa,182.13
+VM-0777,AN-0480,SD-09,2026-01-11 04:21:03,Urgencia,Herida en pata trasera,148.45
+VM-0778,AN-0109,SD-06,2026-01-13 03:13:03,Urgencia,Parasitos detectados,286.87
+VM-0779,AN-0211,SD-01,2025-04-01 02:16:03,Urgencia,Control rutinario ok,435.78
+VM-0780,AN-0433,SD-02,2024-11-10 20:05:03,Revision,Cachorro sano,351.28
+VM-0781,AN-0230,SD-01,2024-09-17 23:47:03,Vacunacion,Control rutinario ok,274.14
+VM-0782,AN-0029,SD-06,2025-03-17 14:32:03,Revision,Control rutinario ok,50.02
+VM-0783,AN-0066,SD-10,2024-06-19 06:12:03,Operacion,Leve deshidratacion,351.47
+VM-0784,AN-0495,SD-10,2025-02-13 15:20:03,Operacion,Otitis externa,132.64
+VM-0785,AN-0040,SD-10,2025-08-16 08:25:03,Urgencia,Soplo cardiaco detectado,419.59
+VM-0786,AN-0401,SD-09,2025-02-23 14:09:03,Vacunacion,Parasitos detectados,273.2
+VM-0787,AN-0154,SD-04,2025-02-07 04:25:03,Revision,Soplo cardiaco detectado,158.82
+VM-0788,AN-0372,SD-03,2024-06-22 08:04:03,Urgencia,Leve deshidratacion,373.31
+VM-0789,AN-0354,SD-01,2026-03-09 07:36:03,Revision,Parasitos detectados,83.87
+VM-0790,AN-0295,SD-10,2025-03-09 08:58:03,Revision,Leve deshidratacion,374.48
+VM-0791,AN-0315,SD-03,2024-05-23 08:11:03,Urgencia,Otitis externa,345.3
+VM-0792,AN-0022,SD-03,2025-12-31 02:29:03,Urgencia,Cachorro sano,78.22
+VM-0793,AN-0029,SD-05,2024-06-04 08:52:03,Revision,Herida en pata trasera,409.55
+VM-0794,AN-0134,SD-09,2024-05-25 10:16:03,Vacunacion,Cachorro sano,198.73
+VM-0795,AN-0227,SD-06,2025-03-05 04:12:03,Urgencia,Leve deshidratacion,62.42
+VM-0796,AN-0221,SD-05,2026-03-05 14:21:03,Vacunacion,Alergia alimentaria,196.85
+VM-0797,AN-0257,SD-04,2025-01-03 09:02:03,Operacion,Control rutinario ok,28.84
+VM-0798,AN-0261,SD-02,2025-09-26 09:47:03,Urgencia,Otitis externa,57.15
+VM-0799,AN-0341,SD-02,2026-03-02 08:06:03,Vacunacion,Cachorro sano,158.57
+VM-0800,AN-0137,SD-04,2025-07-01 04:48:03,Urgencia,Estado general bueno,119.15
+VM-0801,AN-0191,SD-03,2025-08-17 17:36:03,Vacunacion,Control rutinario ok,142.07
+VM-0802,AN-0266,SD-01,2025-08-09 10:24:03,Operacion,Alergia alimentaria,78.41
+VM-0803,AN-0418,SD-02,2026-03-30 13:59:03,Urgencia,Leve deshidratacion,102.63
+VM-0804,AN-0164,SD-05,2025-03-24 02:23:03,Vacunacion,Estado general bueno,58.56
+VM-0805,AN-0049,SD-01,2025-09-08 07:16:03,Operacion,Cachorro sano,435.46
+VM-0806,AN-0287,SD-06,2024-07-11 09:17:03,Urgencia,Cachorro sano,233.3
+VM-0807,AN-0494,SD-01,2025-05-12 18:28:03,Revision,Control rutinario ok,56.67
+VM-0808,AN-0223,SD-07,2025-03-27 15:25:03,Urgencia,Alergia alimentaria,128.97
+VM-0809,AN-0335,SD-08,2025-06-04 13:22:03,Operacion,Leve deshidratacion,23.41
+VM-0810,AN-0308,SD-02,2026-03-29 10:07:03,Operacion,Parasitos detectados,226.69
+VM-0811,AN-0419,SD-09,2024-07-11 09:42:03,Revision,Herida en pata trasera,192.92
+VM-0812,AN-0378,SD-08,2024-09-14 11:45:03,Revision,Otitis externa,414.78
+VM-0813,AN-0196,SD-06,2025-02-26 05:34:03,Vacunacion,Control rutinario ok,23.79
+VM-0814,AN-0365,SD-05,2024-10-02 22:41:03,Urgencia,Otitis externa,183.49
+VM-0815,AN-0077,SD-08,2025-03-08 04:16:03,Vacunacion,Control rutinario ok,165.97
+VM-0816,AN-0176,SD-04,2025-04-04 08:36:03,Vacunacion,Parasitos detectados,293.25
+VM-0817,AN-0374,SD-04,2024-06-21 07:24:03,Operacion,Cachorro sano,233.94
+VM-0818,AN-0291,SD-09,2024-07-21 03:57:03,Urgencia,Estado general bueno,286.49
+VM-0819,AN-0058,SD-01,2024-07-27 06:23:03,Revision,Control rutinario ok,279.18
+VM-0820,AN-0064,SD-10,2026-02-08 16:52:03,Operacion,Otitis externa,126.14
+VM-0821,AN-0258,SD-09,2025-10-05 05:06:03,Urgencia,Otitis externa,158.39
+VM-0822,AN-0091,SD-03,2025-06-16 09:25:03,Revision,Leve deshidratacion,214.03
+VM-0823,AN-0164,SD-03,2025-12-06 15:10:03,Operacion,Control rutinario ok,131.05
+VM-0824,AN-0370,SD-03,2025-10-11 07:59:03,Urgencia,Soplo cardiaco detectado,360.67
+VM-0825,AN-0314,SD-09,2025-05-20 02:43:03,Urgencia,Soplo cardiaco detectado,207.04
+VM-0826,AN-0142,SD-01,2025-06-15 18:42:03,Urgencia,Parasitos detectados,355.69
+VM-0827,AN-0123,SD-09,2025-11-05 07:20:03,Operacion,Herida en pata trasera,23.56
+VM-0828,AN-0188,SD-08,2024-07-28 08:30:03,Operacion,Estado general bueno,140.1
+VM-0829,AN-0272,SD-04,2024-06-17 11:14:03,Revision,Cachorro sano,383.31
+VM-0830,AN-0456,SD-08,2026-04-07 03:00:03,Operacion,Alergia alimentaria,223.62
+VM-0831,AN-0113,SD-04,2025-09-05 08:25:03,Urgencia,Parasitos detectados,331.98
+VM-0832,AN-0059,SD-05,2024-08-28 04:54:03,Urgencia,Alergia alimentaria,31.71
+VM-0833,AN-0030,SD-09,2024-12-09 13:08:03,Urgencia,Otitis externa,34.38
+VM-0834,AN-0437,SD-07,2025-01-20 17:35:03,Operacion,Control rutinario ok,308.24
+VM-0835,AN-0494,SD-02,2025-05-06 06:42:03,Vacunacion,Parasitos detectados,305.34
+VM-0836,AN-0320,SD-02,2025-03-20 02:42:03,Urgencia,Soplo cardiaco detectado,185.28
+VM-0837,AN-0415,SD-03,2024-07-24 12:02:03,Urgencia,Control rutinario ok,239.03
+VM-0838,AN-0173,SD-04,2025-02-20 09:33:03,Revision,Otitis externa,244.22
+VM-0839,AN-0005,SD-06,2025-04-21 13:47:03,Revision,Soplo cardiaco detectado,264.22
+VM-0840,AN-0142,SD-06,2025-02-27 18:03:03,Operacion,Estado general bueno,280.85
+VM-0841,AN-0140,SD-02,2024-10-15 17:27:03,Operacion,Leve deshidratacion,250.76
+VM-0842,AN-0129,SD-04,2024-09-17 19:04:03,Revision,Soplo cardiaco detectado,249.64
+VM-0843,AN-0139,SD-02,2025-09-14 11:28:03,Urgencia,Control rutinario ok,228.18
+VM-0844,AN-0419,SD-10,2025-11-19 17:58:03,Vacunacion,Alergia alimentaria,171.79
+VM-0845,AN-0202,SD-09,2025-05-09 02:24:03,Vacunacion,Estado general bueno,47.09
+VM-0846,AN-0014,SD-05,2024-12-16 21:38:03,Operacion,Soplo cardiaco detectado,375.89
+VM-0847,AN-0484,SD-07,2024-11-10 20:34:03,Vacunacion,Cachorro sano,67.92
+VM-0848,AN-0298,SD-06,2024-06-26 17:54:03,Vacunacion,Soplo cardiaco detectado,168.99
+VM-0849,AN-0438,SD-05,2026-04-12 23:01:03,Urgencia,Alergia alimentaria,77.4
+VM-0850,AN-0099,SD-03,2025-09-22 02:38:03,Operacion,Soplo cardiaco detectado,73.91
+VM-0851,AN-0486,SD-07,2024-06-12 01:21:03,Operacion,Leve deshidratacion,28.85
+VM-0852,AN-0061,SD-01,2025-10-17 11:37:03,Operacion,Alergia alimentaria,361.96
+VM-0853,AN-0206,SD-05,2026-02-27 12:01:03,Vacunacion,Control rutinario ok,386.93
+VM-0854,AN-0370,SD-05,2025-04-28 16:38:03,Revision,Cachorro sano,58.11
+VM-0855,AN-0439,SD-07,2026-05-01 00:13:03,Revision,Parasitos detectados,447.6
+VM-0856,AN-0500,SD-01,2025-06-28 14:03:03,Vacunacion,Alergia alimentaria,315.12
+VM-0857,AN-0215,SD-10,2024-09-27 16:16:03,Vacunacion,Parasitos detectados,50.99
+VM-0858,AN-0148,SD-08,2026-02-19 03:27:03,Urgencia,Control rutinario ok,63.8
+VM-0859,AN-0184,SD-08,2024-07-18 21:43:03,Urgencia,Soplo cardiaco detectado,386.97
+VM-0860,AN-0168,SD-07,2025-01-15 13:58:03,Revision,Cachorro sano,331.85
+VM-0861,AN-0145,SD-06,2025-02-10 09:54:03,Revision,Herida en pata trasera,418.55
+VM-0862,AN-0059,SD-02,2024-07-24 02:23:03,Revision,Alergia alimentaria,198.93
+VM-0863,AN-0370,SD-04,2025-01-15 15:40:03,Operacion,Herida en pata trasera,409.29
+VM-0864,AN-0085,SD-03,2025-03-17 08:52:03,Urgencia,Herida en pata trasera,314.69
+VM-0865,AN-0447,SD-04,2025-02-16 22:03:03,Vacunacion,Parasitos detectados,320.24
+VM-0866,AN-0044,SD-06,2025-02-17 19:46:03,Revision,Herida en pata trasera,64.8
+VM-0867,AN-0241,SD-05,2024-08-22 22:28:03,Revision,Soplo cardiaco detectado,110.79
+VM-0868,AN-0256,SD-09,2025-04-29 09:51:03,Urgencia,Herida en pata trasera,251.0
+VM-0869,AN-0172,SD-02,2024-12-22 21:20:03,Vacunacion,Cachorro sano,70.81
+VM-0870,AN-0439,SD-09,2024-10-26 22:39:03,Operacion,Leve deshidratacion,307.75
+VM-0871,AN-0305,SD-09,2025-03-08 19:27:03,Urgencia,Soplo cardiaco detectado,425.65
+VM-0872,AN-0270,SD-07,2025-02-16 04:05:03,Vacunacion,Alergia alimentaria,196.8
+VM-0873,AN-0459,SD-06,2024-12-20 10:50:03,Operacion,Parasitos detectados,421.08
+VM-0874,AN-0427,SD-06,2026-03-19 04:55:03,Urgencia,Estado general bueno,84.92
+VM-0875,AN-0259,SD-01,2024-10-26 05:30:03,Urgencia,Parasitos detectados,209.45
+VM-0876,AN-0095,SD-06,2026-04-23 03:25:03,Vacunacion,Parasitos detectados,23.38
+VM-0877,AN-0487,SD-10,2024-05-31 08:37:03,Urgencia,Soplo cardiaco detectado,347.99
+VM-0878,AN-0131,SD-08,2024-09-21 15:48:03,Revision,Soplo cardiaco detectado,447.81
+VM-0879,AN-0266,SD-08,2026-03-13 17:02:03,Urgencia,Estado general bueno,306.32
+VM-0880,AN-0077,SD-09,2025-01-27 06:00:03,Operacion,Alergia alimentaria,175.38
+VM-0881,AN-0058,SD-06,2025-12-03 11:33:03,Urgencia,Estado general bueno,435.11
+VM-0882,AN-0481,SD-02,2025-11-01 09:34:03,Revision,Herida en pata trasera,54.73
+VM-0883,AN-0325,SD-04,2024-12-28 08:45:03,Revision,Leve deshidratacion,172.66
+VM-0884,AN-0008,SD-05,2026-02-27 04:18:03,Vacunacion,Otitis externa,332.37
+VM-0885,AN-0234,SD-07,2025-10-25 00:21:03,Revision,Herida en pata trasera,35.39
+VM-0886,AN-0386,SD-01,2025-09-18 12:25:03,Vacunacion,Control rutinario ok,326.27
+VM-0887,AN-0341,SD-01,2025-06-10 14:41:03,Vacunacion,Cachorro sano,166.66
+VM-0888,AN-0096,SD-07,2026-04-06 05:47:03,Operacion,Parasitos detectados,247.87
+VM-0889,AN-0333,SD-05,2025-05-11 01:35:03,Revision,Otitis externa,250.08
+VM-0890,AN-0444,SD-08,2025-05-07 23:29:03,Revision,Alergia alimentaria,243.85
+VM-0891,AN-0204,SD-02,2025-06-28 20:04:03,Vacunacion,Alergia alimentaria,320.38
+VM-0892,AN-0439,SD-02,2026-01-07 12:21:03,Vacunacion,Cachorro sano,394.14
+VM-0893,AN-0265,SD-02,2024-06-27 11:08:03,Operacion,Herida en pata trasera,422.86
+VM-0894,AN-0335,SD-02,2025-02-11 05:54:03,Revision,Estado general bueno,209.47
+VM-0895,AN-0191,SD-04,2024-05-03 02:18:03,Operacion,Soplo cardiaco detectado,363.01
+VM-0896,AN-0195,SD-02,2025-06-23 09:16:03,Operacion,Otitis externa,355.43
+VM-0897,AN-0142,SD-03,2026-03-24 18:02:03,Vacunacion,Estado general bueno,96.89
+VM-0898,AN-0498,SD-02,2025-09-02 06:22:03,Revision,Otitis externa,113.74
+VM-0899,AN-0437,SD-07,2025-04-03 01:30:03,Vacunacion,Control rutinario ok,428.03
+VM-0900,AN-0149,SD-03,2025-01-29 02:30:03,Vacunacion,Cachorro sano,318.65
+VM-0901,AN-0319,SD-06,2025-08-22 22:41:03,Operacion,Soplo cardiaco detectado,200.67
+VM-0902,AN-0300,SD-05,2025-12-26 12:46:03,Vacunacion,Alergia alimentaria,183.67
+VM-0903,AN-0319,SD-05,2024-08-13 17:23:03,Urgencia,Estado general bueno,159.26
+VM-0904,AN-0014,SD-02,2025-09-20 10:40:03,Vacunacion,Herida en pata trasera,154.3
+VM-0905,AN-0486,SD-01,2026-05-03 15:39:03,Urgencia,Parasitos detectados,239.02
+VM-0906,AN-0479,SD-08,2025-11-04 02:28:03,Revision,Parasitos detectados,236.42
+VM-0907,AN-0005,SD-09,2025-04-06 22:22:03,Vacunacion,Soplo cardiaco detectado,111.77
+VM-0908,AN-0088,SD-09,2025-03-24 01:30:03,Operacion,Soplo cardiaco detectado,146.9
+VM-0909,AN-0098,SD-02,2026-02-01 10:12:03,Urgencia,Control rutinario ok,55.65
+VM-0910,AN-0453,SD-02,2025-07-04 07:35:03,Vacunacion,Cachorro sano,198.37
+VM-0911,AN-0484,SD-07,2024-10-04 21:13:03,Revision,Leve deshidratacion,347.36
+VM-0912,AN-0415,SD-05,2025-09-22 14:12:03,Urgencia,Parasitos detectados,353.41
+VM-0913,AN-0462,SD-04,2026-04-13 00:42:03,Revision,Herida en pata trasera,287.58
+VM-0914,AN-0455,SD-09,2024-06-22 18:57:03,Urgencia,Leve deshidratacion,100.91
+VM-0915,AN-0199,SD-01,2026-01-20 12:19:03,Operacion,Soplo cardiaco detectado,217.53
+VM-0916,AN-0243,SD-09,2025-08-03 07:48:03,Urgencia,Cachorro sano,264.31
+VM-0917,AN-0224,SD-07,2024-07-26 21:21:03,Urgencia,Estado general bueno,302.76
+VM-0918,AN-0341,SD-07,2025-11-06 06:02:03,Vacunacion,Otitis externa,110.38
+VM-0919,AN-0010,SD-05,2025-07-05 05:20:03,Vacunacion,Leve deshidratacion,39.15
+VM-0920,AN-0298,SD-02,2025-04-21 08:35:03,Revision,Cachorro sano,113.42
+VM-0921,AN-0400,SD-06,2025-05-18 20:29:03,Operacion,Control rutinario ok,125.85
+VM-0922,AN-0255,SD-09,2024-06-04 21:31:03,Vacunacion,Estado general bueno,108.05
+VM-0923,AN-0124,SD-10,2024-10-24 19:41:03,Operacion,Alergia alimentaria,297.51
+VM-0924,AN-0252,SD-10,2026-02-12 01:05:03,Operacion,Estado general bueno,375.36
+VM-0925,AN-0399,SD-02,2026-04-28 08:50:03,Revision,Alergia alimentaria,147.32
+VM-0926,AN-0428,SD-08,2025-01-05 04:31:03,Operacion,Cachorro sano,263.02
+VM-0927,AN-0376,SD-09,2025-02-03 17:20:03,Vacunacion,Estado general bueno,93.12
+VM-0928,AN-0092,SD-03,2026-03-26 05:47:03,Revision,Control rutinario ok,158.8
+VM-0929,AN-0444,SD-03,2026-01-14 11:38:03,Urgencia,Herida en pata trasera,87.94
+VM-0930,AN-0044,SD-03,2026-03-19 03:30:03,Vacunacion,Alergia alimentaria,72.47
+VM-0931,AN-0236,SD-10,2025-06-08 12:17:03,Vacunacion,Estado general bueno,321.03
+VM-0932,AN-0441,SD-08,2024-09-23 09:37:03,Vacunacion,Parasitos detectados,186.27
+VM-0933,AN-0367,SD-03,2025-05-12 23:08:03,Vacunacion,Estado general bueno,335.94
+VM-0934,AN-0268,SD-10,2024-10-03 18:33:03,Urgencia,Soplo cardiaco detectado,185.11
+VM-0935,AN-0495,SD-10,2024-09-18 16:57:03,Vacunacion,Cachorro sano,45.13
+VM-0936,AN-0496,SD-03,2025-02-12 15:35:03,Revision,Parasitos detectados,95.94
+VM-0937,AN-0457,SD-03,2026-04-17 19:26:03,Vacunacion,Control rutinario ok,241.39
+VM-0938,AN-0249,SD-09,2025-10-16 13:27:03,Revision,Soplo cardiaco detectado,167.95
+VM-0939,AN-0330,SD-09,2025-11-13 17:25:03,Revision,Parasitos detectados,375.78
+VM-0940,AN-0321,SD-10,2024-10-03 09:27:03,Revision,Parasitos detectados,163.89
+VM-0941,AN-0475,SD-06,2025-12-15 13:08:03,Operacion,Otitis externa,261.94
+VM-0942,AN-0119,SD-01,2024-08-26 19:04:03,Revision,Cachorro sano,334.37
+VM-0943,AN-0340,SD-08,2024-09-10 16:53:03,Revision,Estado general bueno,241.4
+VM-0944,AN-0059,SD-05,2026-04-18 00:47:03,Operacion,Otitis externa,270.23
+VM-0945,AN-0337,SD-01,2025-02-22 19:25:03,Revision,Soplo cardiaco detectado,74.46
+VM-0946,AN-0094,SD-10,2025-05-28 14:48:03,Revision,Parasitos detectados,217.25
+VM-0947,AN-0455,SD-01,2024-05-21 02:22:03,Operacion,Soplo cardiaco detectado,346.01
+VM-0948,AN-0081,SD-02,2025-08-28 14:15:03,Operacion,Leve deshidratacion,104.7
+VM-0949,AN-0199,SD-01,2025-01-21 23:53:03,Revision,Otitis externa,340.9
+VM-0950,AN-0282,SD-04,2025-03-12 07:30:03,Vacunacion,Soplo cardiaco detectado,382.6
+VM-0951,AN-0491,SD-01,2024-05-20 12:34:03,Vacunacion,Estado general bueno,171.49
+VM-0952,AN-0430,SD-02,2024-11-26 11:01:03,Revision,Estado general bueno,275.09
+VM-0953,AN-0108,SD-01,2026-04-18 20:09:03,Urgencia,Cachorro sano,195.77
+VM-0954,AN-0413,SD-10,2025-03-01 12:09:03,Revision,Otitis externa,79.52
+VM-0955,AN-0183,SD-01,2025-11-21 09:31:03,Revision,Herida en pata trasera,215.71
+VM-0956,AN-0215,SD-02,2025-11-08 22:04:03,Urgencia,Herida en pata trasera,182.09
+VM-0957,AN-0058,SD-10,2025-02-06 22:12:03,Operacion,Estado general bueno,271.53
+VM-0958,AN-0394,SD-05,2025-05-14 13:25:03,Operacion,Leve deshidratacion,68.31
+VM-0959,AN-0156,SD-01,2025-11-19 05:56:03,Vacunacion,Herida en pata trasera,193.16
+VM-0960,AN-0111,SD-01,2025-08-08 16:08:03,Operacion,Estado general bueno,64.86
+VM-0961,AN-0023,SD-04,2026-04-26 12:59:03,Revision,Control rutinario ok,95.8
+VM-0962,AN-0045,SD-04,2025-06-02 20:14:03,Operacion,Otitis externa,205.59
+VM-0963,AN-0433,SD-03,2025-04-30 01:19:03,Vacunacion,Herida en pata trasera,285.09
+VM-0964,AN-0131,SD-02,2025-04-11 10:24:03,Urgencia,Alergia alimentaria,200.73
+VM-0965,AN-0115,SD-02,2025-01-09 13:47:03,Operacion,Control rutinario ok,322.24
+VM-0966,AN-0435,SD-04,2025-11-29 02:47:03,Operacion,Otitis externa,238.82
+VM-0967,AN-0213,SD-05,2024-12-08 07:27:03,Operacion,Parasitos detectados,253.35
+VM-0968,AN-0490,SD-06,2026-01-01 17:25:03,Vacunacion,Alergia alimentaria,234.23
+VM-0969,AN-0050,SD-01,2024-09-10 12:16:03,Urgencia,Estado general bueno,378.8
+VM-0970,AN-0162,SD-05,2024-05-27 09:00:03,Operacion,Estado general bueno,331.07
+VM-0971,AN-0027,SD-09,2025-06-05 00:28:03,Operacion,Parasitos detectados,263.16
+VM-0972,AN-0033,SD-01,2026-02-06 03:06:03,Urgencia,Control rutinario ok,79.69
+VM-0973,AN-0020,SD-10,2025-11-11 16:14:03,Operacion,Control rutinario ok,414.24
+VM-0974,AN-0325,SD-08,2024-10-30 13:22:03,Vacunacion,Otitis externa,134.37
+VM-0975,AN-0261,SD-06,2025-10-02 11:12:03,Vacunacion,Herida en pata trasera,80.45
+VM-0976,AN-0407,SD-02,2025-06-12 12:05:03,Vacunacion,Alergia alimentaria,296.88
+VM-0977,AN-0021,SD-02,2026-01-28 20:43:03,Vacunacion,Estado general bueno,218.83
+VM-0978,AN-0369,SD-07,2024-05-28 23:14:03,Urgencia,Leve deshidratacion,422.85
+VM-0979,AN-0137,SD-10,2025-03-21 03:08:03,Vacunacion,Parasitos detectados,277.98
+VM-0980,AN-0158,SD-08,2025-06-16 21:23:03,Vacunacion,Estado general bueno,324.81
+VM-0981,AN-0051,SD-05,2025-01-21 19:14:03,Revision,Control rutinario ok,126.63
+VM-0982,AN-0134,SD-03,2025-03-27 20:36:03,Urgencia,Otitis externa,189.41
+VM-0983,AN-0216,SD-08,2026-02-11 12:04:03,Vacunacion,Cachorro sano,448.02
+VM-0984,AN-0214,SD-02,2026-04-29 10:54:03,Vacunacion,Alergia alimentaria,342.68
+VM-0985,AN-0188,SD-04,2025-10-27 12:57:03,Operacion,Control rutinario ok,77.43
+VM-0986,AN-0104,SD-01,2024-08-28 03:17:03,Operacion,Estado general bueno,318.61
+VM-0987,AN-0020,SD-04,2025-03-16 09:26:03,Revision,Herida en pata trasera,383.3
+VM-0988,AN-0328,SD-07,2025-04-19 04:06:03,Vacunacion,Alergia alimentaria,406.46
+VM-0989,AN-0382,SD-03,2025-04-27 09:20:03,Vacunacion,Estado general bueno,49.05
+VM-0990,AN-0157,SD-03,2026-02-18 12:28:03,Operacion,Herida en pata trasera,405.59
+VM-0991,AN-0138,SD-02,2024-11-29 20:18:03,Operacion,Otitis externa,436.67
+VM-0992,AN-0209,SD-07,2026-04-23 11:32:03,Urgencia,Leve deshidratacion,422.57
+VM-0993,AN-0174,SD-03,2024-12-06 07:43:03,Urgencia,Cachorro sano,45.73
+VM-0994,AN-0386,SD-05,2025-02-13 23:24:03,Revision,Control rutinario ok,320.08
+VM-0995,AN-0278,SD-07,2024-05-05 13:43:03,Urgencia,Herida en pata trasera,224.99
+VM-0996,AN-0132,SD-03,2025-03-08 11:07:03,Operacion,Soplo cardiaco detectado,239.42
+VM-0997,AN-0229,SD-03,2025-08-27 12:49:03,Urgencia,Herida en pata trasera,367.16
+VM-0998,AN-0359,SD-02,2024-11-04 15:06:03,Vacunacion,Otitis externa,130.52
+VM-0999,AN-0484,SD-02,2025-09-23 20:48:03,Revision,Otitis externa,442.31
+VM-1000,AN-0256,SD-05,2024-12-01 05:41:03,Vacunacion,Control rutinario ok,75.69
+VM-1001,AN-0456,SD-06,2025-03-26 08:32:03,Vacunacion,Soplo cardiaco detectado,71.13
+VM-1002,AN-0478,SD-09,2024-10-15 04:56:03,Revision,Soplo cardiaco detectado,387.3
+VM-1003,AN-0148,SD-07,2025-01-30 22:04:03,Urgencia,Otitis externa,437.23
+VM-1004,AN-0186,SD-09,2026-04-26 17:25:03,Revision,Soplo cardiaco detectado,112.37
+VM-1005,AN-0252,SD-04,2026-04-30 13:20:03,Vacunacion,Parasitos detectados,262.34
+VM-1006,AN-0413,SD-07,2026-01-24 12:53:03,Urgencia,Parasitos detectados,168.65
+VM-1007,AN-0446,SD-07,2024-12-18 15:20:03,Urgencia,Herida en pata trasera,23.49
+VM-1008,AN-0242,SD-04,2025-07-17 12:11:03,Operacion,Herida en pata trasera,101.39
+VM-1009,AN-0337,SD-08,2025-07-11 11:48:03,Urgencia,Leve deshidratacion,108.0
+VM-1010,AN-0096,SD-04,2026-04-15 19:16:03,Revision,Control rutinario ok,424.53
+VM-1011,AN-0303,SD-08,2025-11-03 18:38:03,Urgencia,Soplo cardiaco detectado,199.88
+VM-1012,AN-0290,SD-05,2024-07-02 02:26:03,Operacion,Alergia alimentaria,336.7
+VM-1013,AN-0039,SD-07,2025-06-26 16:41:03,Urgencia,Control rutinario ok,142.02
+VM-1014,AN-0114,SD-09,2025-10-08 09:50:03,Urgencia,Otitis externa,52.0
+VM-1015,AN-0040,SD-03,2024-06-21 11:55:03,Operacion,Parasitos detectados,154.4
+VM-1016,AN-0428,SD-05,2025-11-04 01:01:03,Urgencia,Estado general bueno,166.91
+VM-1017,AN-0031,SD-05,2025-07-23 07:57:03,Vacunacion,Alergia alimentaria,201.26
+VM-1018,AN-0399,SD-08,2025-10-11 01:23:03,Revision,Soplo cardiaco detectado,170.27
+VM-1019,AN-0029,SD-09,2026-05-03 17:03:03,Revision,Parasitos detectados,162.26
+VM-1020,AN-0436,SD-08,2025-03-05 20:47:03,Vacunacion,Otitis externa,247.62
+VM-1021,AN-0180,SD-09,2025-05-05 16:22:03,Urgencia,Alergia alimentaria,217.04
+VM-1022,AN-0141,SD-03,2024-05-06 00:09:03,Vacunacion,Cachorro sano,206.6
+VM-1023,AN-0424,SD-01,2024-06-14 10:50:03,Revision,Parasitos detectados,37.62
+VM-1024,AN-0389,SD-08,2025-01-02 11:03:03,Urgencia,Leve deshidratacion,154.01
+VM-1025,AN-0153,SD-09,2025-05-09 10:04:03,Revision,Estado general bueno,41.05
+VM-1026,AN-0485,SD-10,2025-03-25 19:35:03,Urgencia,Cachorro sano,315.21
+VM-1027,AN-0047,SD-10,2026-04-04 12:05:03,Urgencia,Herida en pata trasera,287.09
+VM-1028,AN-0438,SD-02,2025-11-25 04:28:03,Vacunacion,Otitis externa,195.96
+VM-1029,AN-0162,SD-05,2025-09-10 23:40:03,Urgencia,Control rutinario ok,101.85
+VM-1030,AN-0093,SD-04,2024-09-29 01:06:03,Revision,Leve deshidratacion,210.21
+VM-1031,AN-0326,SD-10,2025-05-05 19:32:03,Revision,Control rutinario ok,70.67
+VM-1032,AN-0082,SD-03,2025-09-22 19:42:03,Operacion,Alergia alimentaria,104.2
+VM-1033,AN-0288,SD-05,2025-09-03 21:07:03,Urgencia,Leve deshidratacion,176.55
+VM-1034,AN-0334,SD-03,2024-07-13 03:04:03,Revision,Otitis externa,53.96
+VM-1035,AN-0067,SD-08,2025-08-14 01:17:03,Vacunacion,Leve deshidratacion,373.39
+VM-1036,AN-0340,SD-10,2025-01-26 05:43:03,Operacion,Control rutinario ok,405.63
+VM-1037,AN-0084,SD-06,2025-12-19 21:52:03,Revision,Herida en pata trasera,277.46
+VM-1038,AN-0262,SD-03,2024-07-02 11:30:03,Operacion,Soplo cardiaco detectado,106.53
+VM-1039,AN-0157,SD-05,2025-11-28 22:54:03,Urgencia,Estado general bueno,302.56
+VM-1040,AN-0062,SD-02,2026-04-28 19:15:03,Vacunacion,Alergia alimentaria,276.67
+VM-1041,AN-0449,SD-08,2025-11-08 10:05:03,Vacunacion,Estado general bueno,352.62
+VM-1042,AN-0119,SD-06,2024-12-09 01:19:03,Vacunacion,Otitis externa,53.76
+VM-1043,AN-0442,SD-09,2024-08-23 17:12:03,Urgencia,Alergia alimentaria,352.29
+VM-1044,AN-0412,SD-01,2025-03-06 13:49:03,Operacion,Parasitos detectados,192.03
+VM-1045,AN-0358,SD-09,2025-09-24 11:00:03,Revision,Herida en pata trasera,103.16
+VM-1046,AN-0194,SD-06,2026-03-15 08:49:03,Urgencia,Parasitos detectados,188.48
+VM-1047,AN-0477,SD-01,2025-12-25 06:15:03,Revision,Otitis externa,56.64
+VM-1048,AN-0052,SD-03,2024-11-26 07:03:03,Vacunacion,Alergia alimentaria,310.09
+VM-1049,AN-0150,SD-01,2025-10-09 14:57:03,Revision,Otitis externa,187.04
+VM-1050,AN-0056,SD-06,2025-04-01 14:08:03,Vacunacion,Estado general bueno,185.02
+VM-1051,AN-0425,SD-09,2024-05-29 20:06:03,Vacunacion,Otitis externa,51.99
+VM-1052,AN-0254,SD-10,2026-02-25 11:27:03,Operacion,Soplo cardiaco detectado,213.77
+VM-1053,AN-0271,SD-09,2024-10-23 21:32:03,Urgencia,Herida en pata trasera,440.18
+VM-1054,AN-0129,SD-08,2024-06-22 11:09:03,Revision,Cachorro sano,174.39
+VM-1055,AN-0247,SD-06,2024-07-02 16:07:03,Urgencia,Estado general bueno,391.37
+VM-1056,AN-0093,SD-10,2025-07-11 16:11:03,Operacion,Herida en pata trasera,257.11
+VM-1057,AN-0407,SD-02,2025-03-07 23:37:03,Vacunacion,Parasitos detectados,35.77
+VM-1058,AN-0351,SD-05,2025-10-02 11:52:03,Urgencia,Alergia alimentaria,142.68
+VM-1059,AN-0078,SD-02,2025-05-20 14:40:03,Urgencia,Otitis externa,145.53
+VM-1060,AN-0237,SD-07,2026-03-21 18:51:03,Operacion,Herida en pata trasera,135.77
+VM-1061,AN-0006,SD-08,2025-08-27 06:41:03,Revision,Estado general bueno,335.05
+VM-1062,AN-0256,SD-06,2025-12-20 14:26:03,Operacion,Leve deshidratacion,335.97
+VM-1063,AN-0420,SD-09,2026-02-18 05:31:03,Revision,Cachorro sano,156.48
+VM-1064,AN-0033,SD-05,2025-07-02 07:25:03,Vacunacion,Parasitos detectados,45.89
+VM-1065,AN-0306,SD-10,2025-07-04 00:40:03,Revision,Control rutinario ok,421.26
+VM-1066,AN-0265,SD-01,2025-07-15 08:12:03,Urgencia,Estado general bueno,25.97
+VM-1067,AN-0402,SD-01,2024-06-24 20:58:03,Urgencia,Cachorro sano,138.49
+VM-1068,AN-0020,SD-02,2024-06-07 19:43:03,Vacunacion,Otitis externa,396.99
+VM-1069,AN-0067,SD-10,2024-11-27 04:33:03,Vacunacion,Leve deshidratacion,250.55
+VM-1070,AN-0491,SD-08,2026-02-12 16:16:03,Urgencia,Estado general bueno,139.24
+VM-1071,AN-0490,SD-01,2025-06-03 08:22:03,Operacion,Control rutinario ok,99.78
+VM-1072,AN-0421,SD-03,2024-10-02 16:28:03,Operacion,Herida en pata trasera,449.74
+VM-1073,AN-0326,SD-07,2024-09-06 04:47:03,Urgencia,Herida en pata trasera,73.33
+VM-1074,AN-0056,SD-10,2025-06-01 19:32:03,Revision,Leve deshidratacion,247.06
+VM-1075,AN-0207,SD-03,2025-02-18 00:23:03,Revision,Herida en pata trasera,286.31
+VM-1076,AN-0248,SD-08,2024-10-07 22:42:03,Operacion,Cachorro sano,337.78
+VM-1077,AN-0146,SD-04,2025-12-28 02:26:03,Vacunacion,Leve deshidratacion,126.37
+VM-1078,AN-0179,SD-04,2026-04-05 22:20:03,Revision,Otitis externa,282.03
+VM-1079,AN-0087,SD-06,2025-10-16 10:27:03,Operacion,Soplo cardiaco detectado,219.92
+VM-1080,AN-0177,SD-09,2024-07-29 03:23:03,Vacunacion,Herida en pata trasera,424.5
+VM-1081,AN-0081,SD-05,2025-08-23 15:47:03,Vacunacion,Alergia alimentaria,378.95
+VM-1082,AN-0264,SD-05,2026-02-04 12:00:03,Vacunacion,Cachorro sano,163.65
+VM-1083,AN-0064,SD-05,2025-03-05 11:04:03,Operacion,Estado general bueno,67.36
+VM-1084,AN-0193,SD-05,2024-09-28 13:10:03,Revision,Leve deshidratacion,138.69
+VM-1085,AN-0308,SD-06,2025-05-23 20:11:03,Revision,Parasitos detectados,83.63
+VM-1086,AN-0331,SD-09,2025-06-14 08:45:03,Vacunacion,Parasitos detectados,85.95
+VM-1087,AN-0354,SD-03,2025-09-26 22:37:03,Vacunacion,Otitis externa,426.13
+VM-1088,AN-0008,SD-06,2025-09-05 21:53:03,Urgencia,Leve deshidratacion,396.69
+VM-1089,AN-0225,SD-02,2025-06-14 17:16:03,Revision,Leve deshidratacion,383.78
+VM-1090,AN-0095,SD-05,2024-06-24 05:39:03,Urgencia,Otitis externa,137.64
+VM-1091,AN-0348,SD-06,2024-06-09 02:03:03,Operacion,Leve deshidratacion,214.18
+VM-1092,AN-0340,SD-10,2026-01-03 17:35:03,Revision,Herida en pata trasera,409.16
+VM-1093,AN-0088,SD-03,2024-05-29 11:43:03,Vacunacion,Parasitos detectados,195.55
+VM-1094,AN-0109,SD-01,2024-11-25 16:40:03,Urgencia,Cachorro sano,268.68
+VM-1095,AN-0293,SD-08,2024-08-05 04:02:03,Operacion,Soplo cardiaco detectado,195.33
+VM-1096,AN-0017,SD-04,2024-05-29 08:52:03,Urgencia,Otitis externa,347.95
+VM-1097,AN-0057,SD-09,2024-10-16 23:02:03,Operacion,Parasitos detectados,70.32
+VM-1098,AN-0227,SD-02,2025-12-30 23:01:03,Urgencia,Leve deshidratacion,32.47
+VM-1099,AN-0397,SD-01,2025-02-21 00:16:03,Urgencia,Herida en pata trasera,222.51
+VM-1100,AN-0224,SD-05,2024-06-22 21:24:03,Urgencia,Cachorro sano,381.58
+VM-1101,AN-0135,SD-01,2025-12-31 23:25:03,Urgencia,Parasitos detectados,406.31
+VM-1102,AN-0054,SD-08,2024-07-06 01:16:03,Vacunacion,Herida en pata trasera,376.07
+VM-1103,AN-0020,SD-07,2024-07-01 21:33:03,Revision,Control rutinario ok,93.96
+VM-1104,AN-0100,SD-10,2024-11-01 10:22:03,Vacunacion,Control rutinario ok,252.86
+VM-1105,AN-0250,SD-08,2025-07-20 12:46:03,Vacunacion,Cachorro sano,442.43
+VM-1106,AN-0131,SD-06,2025-12-25 11:09:03,Urgencia,Soplo cardiaco detectado,177.82
+VM-1107,AN-0342,SD-10,2025-01-01 07:14:03,Vacunacion,Herida en pata trasera,283.97
+VM-1108,AN-0447,SD-05,2024-08-17 02:41:03,Revision,Parasitos detectados,326.53
+VM-1109,AN-0201,SD-06,2026-03-20 18:37:03,Revision,Estado general bueno,119.73
+VM-1110,AN-0306,SD-09,2025-05-23 23:46:03,Operacion,Soplo cardiaco detectado,421.28
+VM-1111,AN-0403,SD-05,2026-03-31 03:17:03,Operacion,Herida en pata trasera,88.51
+VM-1112,AN-0403,SD-04,2026-01-31 09:20:03,Revision,Control rutinario ok,142.22
+VM-1113,AN-0342,SD-09,2024-09-28 13:29:03,Operacion,Leve deshidratacion,308.68
+VM-1114,AN-0327,SD-06,2024-09-11 05:50:03,Urgencia,Soplo cardiaco detectado,182.91
+VM-1115,AN-0275,SD-10,2025-10-17 22:44:03,Urgencia,Control rutinario ok,300.81
+VM-1116,AN-0482,SD-07,2025-09-09 10:07:03,Operacion,Leve deshidratacion,171.89
+VM-1117,AN-0138,SD-02,2025-04-20 16:51:03,Urgencia,Soplo cardiaco detectado,436.52
+VM-1118,AN-0316,SD-09,2025-02-07 05:26:03,Operacion,Leve deshidratacion,339.96
+VM-1119,AN-0217,SD-02,2025-07-26 04:15:03,Operacion,Control rutinario ok,402.02
+VM-1120,AN-0076,SD-01,2026-02-06 13:10:03,Vacunacion,Leve deshidratacion,365.56
+VM-1121,AN-0473,SD-09,2024-05-27 15:31:03,Urgencia,Leve deshidratacion,410.87
+VM-1122,AN-0124,SD-06,2024-09-26 01:45:03,Revision,Otitis externa,446.43
+VM-1123,AN-0060,SD-10,2026-02-27 01:53:03,Vacunacion,Otitis externa,134.41
+VM-1124,AN-0233,SD-07,2025-09-29 16:05:03,Vacunacion,Cachorro sano,216.65
+VM-1125,AN-0317,SD-06,2024-12-30 07:17:03,Vacunacion,Alergia alimentaria,103.71
+VM-1126,AN-0031,SD-07,2025-12-17 04:20:03,Urgencia,Cachorro sano,102.22
+VM-1127,AN-0233,SD-03,2025-08-19 11:35:03,Operacion,Herida en pata trasera,415.39
+VM-1128,AN-0399,SD-08,2026-03-26 00:44:03,Vacunacion,Control rutinario ok,178.64
+VM-1129,AN-0125,SD-04,2025-02-13 02:42:03,Revision,Parasitos detectados,400.02
+VM-1130,AN-0451,SD-03,2026-01-28 18:27:03,Revision,Parasitos detectados,360.54
+VM-1131,AN-0161,SD-02,2025-02-28 21:17:03,Revision,Parasitos detectados,43.78
+VM-1132,AN-0402,SD-08,2024-10-19 00:23:03,Revision,Alergia alimentaria,274.25
+VM-1133,AN-0276,SD-02,2024-06-07 07:24:03,Vacunacion,Alergia alimentaria,81.77
+VM-1134,AN-0241,SD-07,2025-03-11 04:54:03,Revision,Otitis externa,420.56
+VM-1135,AN-0386,SD-08,2025-05-21 01:34:03,Revision,Leve deshidratacion,263.97
+VM-1136,AN-0055,SD-09,2025-06-19 00:17:03,Operacion,Soplo cardiaco detectado,74.57
+VM-1137,AN-0389,SD-04,2024-05-23 07:20:03,Operacion,Control rutinario ok,409.4
+VM-1138,AN-0327,SD-03,2025-11-25 11:58:03,Operacion,Parasitos detectados,278.53
+VM-1139,AN-0165,SD-04,2025-03-01 14:13:03,Vacunacion,Soplo cardiaco detectado,84.17
+VM-1140,AN-0248,SD-08,2024-07-20 10:29:03,Urgencia,Control rutinario ok,112.29
+VM-1141,AN-0234,SD-03,2026-01-31 11:41:03,Vacunacion,Estado general bueno,228.75
+VM-1142,AN-0132,SD-03,2025-12-17 04:32:03,Vacunacion,Leve deshidratacion,112.48
+VM-1143,AN-0271,SD-04,2025-02-11 20:23:03,Revision,Soplo cardiaco detectado,359.86
+VM-1144,AN-0077,SD-07,2024-07-23 08:39:03,Operacion,Herida en pata trasera,169.21
+VM-1145,AN-0203,SD-08,2025-05-22 17:01:03,Operacion,Parasitos detectados,261.77
+VM-1146,AN-0303,SD-09,2025-04-02 13:48:03,Operacion,Control rutinario ok,387.36
+VM-1147,AN-0105,SD-06,2025-08-11 06:23:03,Urgencia,Estado general bueno,193.29
+VM-1148,AN-0448,SD-07,2024-09-15 17:19:03,Revision,Leve deshidratacion,135.51
+VM-1149,AN-0407,SD-07,2025-08-10 01:54:03,Urgencia,Leve deshidratacion,176.66
+VM-1150,AN-0099,SD-08,2025-10-07 22:27:03,Urgencia,Leve deshidratacion,391.24
+VM-1151,AN-0294,SD-06,2025-08-23 00:54:03,Vacunacion,Estado general bueno,68.46
+VM-1152,AN-0494,SD-06,2024-09-09 08:06:03,Urgencia,Soplo cardiaco detectado,224.36
+VM-1153,AN-0003,SD-02,2024-08-23 20:21:03,Urgencia,Otitis externa,348.6
+VM-1154,AN-0202,SD-08,2025-09-23 04:41:03,Vacunacion,Parasitos detectados,98.97
+VM-1155,AN-0138,SD-06,2024-08-25 23:50:03,Urgencia,Cachorro sano,70.62
+VM-1156,AN-0402,SD-05,2024-07-12 15:28:03,Revision,Cachorro sano,381.07
+VM-1157,AN-0235,SD-03,2025-11-09 09:31:03,Operacion,Control rutinario ok,226.48
+VM-1158,AN-0099,SD-08,2024-08-28 14:46:03,Operacion,Soplo cardiaco detectado,360.99
+VM-1159,AN-0250,SD-05,2025-12-18 03:23:03,Revision,Alergia alimentaria,116.9
+VM-1160,AN-0385,SD-06,2025-04-12 14:22:03,Urgencia,Herida en pata trasera,328.27
+VM-1161,AN-0294,SD-03,2024-05-11 04:51:03,Revision,Herida en pata trasera,58.86
+VM-1162,AN-0292,SD-02,2026-02-15 23:46:03,Revision,Parasitos detectados,381.76
+VM-1163,AN-0500,SD-08,2025-05-27 19:51:03,Urgencia,Control rutinario ok,419.87
+VM-1164,AN-0033,SD-06,2024-05-12 23:55:03,Operacion,Herida en pata trasera,357.57
+VM-1165,AN-0315,SD-04,2024-10-12 13:13:03,Operacion,Soplo cardiaco detectado,242.64
+VM-1166,AN-0339,SD-05,2025-11-27 21:22:03,Urgencia,Parasitos detectados,268.51
+VM-1167,AN-0280,SD-08,2025-10-02 05:03:03,Operacion,Cachorro sano,427.92
+VM-1168,AN-0176,SD-10,2025-01-19 19:25:03,Vacunacion,Parasitos detectados,166.26
+VM-1169,AN-0490,SD-09,2025-12-31 20:49:03,Operacion,Control rutinario ok,412.44
+VM-1170,AN-0341,SD-07,2024-09-18 17:19:03,Revision,Herida en pata trasera,314.54
+VM-1171,AN-0411,SD-08,2024-05-10 14:30:03,Urgencia,Parasitos detectados,223.31
+VM-1172,AN-0432,SD-05,2024-12-11 09:00:03,Urgencia,Alergia alimentaria,260.49
+VM-1173,AN-0086,SD-01,2025-09-26 15:16:03,Urgencia,Control rutinario ok,198.89
+VM-1174,AN-0188,SD-04,2025-01-29 09:58:03,Operacion,Parasitos detectados,84.47
+VM-1175,AN-0442,SD-04,2026-01-27 09:19:03,Operacion,Leve deshidratacion,439.56
+VM-1176,AN-0462,SD-06,2025-02-19 13:14:03,Urgencia,Estado general bueno,268.2
+VM-1177,AN-0439,SD-08,2025-11-18 18:34:03,Revision,Control rutinario ok,241.82
+VM-1178,AN-0135,SD-05,2024-12-22 02:47:03,Operacion,Soplo cardiaco detectado,369.75
+VM-1179,AN-0165,SD-07,2025-08-07 05:43:03,Vacunacion,Parasitos detectados,357.19
+VM-1180,AN-0168,SD-02,2025-05-11 23:31:03,Operacion,Herida en pata trasera,346.5
+VM-1181,AN-0479,SD-09,2025-04-27 18:06:03,Operacion,Otitis externa,366.77
+VM-1182,AN-0464,SD-04,2024-09-12 16:47:03,Urgencia,Soplo cardiaco detectado,344.04
+VM-1183,AN-0170,SD-09,2024-07-29 05:50:03,Vacunacion,Otitis externa,39.31
+VM-1184,AN-0420,SD-06,2024-05-31 16:45:03,Urgencia,Otitis externa,212.66
+VM-1185,AN-0349,SD-08,2025-01-09 18:01:03,Vacunacion,Cachorro sano,283.46
+VM-1186,AN-0258,SD-04,2024-06-22 00:13:03,Vacunacion,Otitis externa,416.31
+VM-1187,AN-0199,SD-01,2025-06-26 20:04:03,Revision,Soplo cardiaco detectado,431.54
+VM-1188,AN-0006,SD-03,2025-11-23 00:41:03,Revision,Otitis externa,76.6
+VM-1189,AN-0132,SD-05,2026-01-30 19:43:03,Operacion,Control rutinario ok,72.27
+VM-1190,AN-0415,SD-04,2025-11-05 02:28:03,Urgencia,Leve deshidratacion,429.74
+VM-1191,AN-0371,SD-06,2024-11-16 15:12:03,Revision,Cachorro sano,322.6
+VM-1192,AN-0203,SD-07,2024-10-11 13:03:03,Operacion,Control rutinario ok,399.28
+VM-1193,AN-0087,SD-05,2024-06-26 01:38:03,Vacunacion,Alergia alimentaria,358.02
+VM-1194,AN-0076,SD-03,2025-07-29 02:19:03,Revision,Parasitos detectados,329.49
+VM-1195,AN-0111,SD-09,2025-03-15 10:38:03,Revision,Control rutinario ok,336.27
+VM-1196,AN-0430,SD-03,2024-10-28 22:00:03,Vacunacion,Otitis externa,330.55
+VM-1197,AN-0095,SD-10,2025-05-20 11:40:03,Operacion,Leve deshidratacion,65.91
+VM-1198,AN-0494,SD-03,2024-12-30 20:37:03,Operacion,Leve deshidratacion,341.8
+VM-1199,AN-0355,SD-03,2025-04-08 20:18:03,Vacunacion,Soplo cardiaco detectado,62.36
+VM-1200,AN-0362,SD-02,2026-05-03 14:52:03,Revision,Estado general bueno,443.45
+VM-1201,AN-0169,SD-06,2025-02-16 08:23:03,Urgencia,Alergia alimentaria,282.93
+VM-1202,AN-0106,SD-08,2025-09-09 08:06:03,Revision,Cachorro sano,220.28
+VM-1203,AN-0322,SD-09,2026-05-03 12:27:03,Vacunacion,Parasitos detectados,143.35
+VM-1204,AN-0211,SD-08,2025-07-25 14:39:03,Urgencia,Parasitos detectados,444.33
+VM-1205,AN-0436,SD-05,2025-06-20 08:57:03,Operacion,Alergia alimentaria,251.47
+VM-1206,AN-0124,SD-02,2026-01-03 09:23:03,Urgencia,Cachorro sano,346.67
+VM-1207,AN-0430,SD-09,2024-05-21 04:56:03,Operacion,Estado general bueno,29.28
+VM-1208,AN-0443,SD-09,2025-06-27 22:16:03,Vacunacion,Parasitos detectados,281.95
+VM-1209,AN-0013,SD-08,2025-11-25 19:41:03,Revision,Soplo cardiaco detectado,429.5
+VM-1210,AN-0181,SD-05,2025-12-02 21:45:03,Revision,Control rutinario ok,421.48
+VM-1211,AN-0236,SD-02,2025-08-24 03:03:03,Vacunacion,Soplo cardiaco detectado,395.84
+VM-1212,AN-0437,SD-06,2025-10-01 15:03:03,Urgencia,Soplo cardiaco detectado,396.96
+VM-1213,AN-0483,SD-05,2026-04-12 14:47:03,Operacion,Alergia alimentaria,165.06
+VM-1214,AN-0309,SD-09,2025-07-08 22:33:03,Operacion,Parasitos detectados,231.11
+VM-1215,AN-0468,SD-02,2025-08-07 08:55:03,Operacion,Parasitos detectados,187.5
+VM-1216,AN-0147,SD-10,2025-10-20 02:49:03,Operacion,Leve deshidratacion,323.17
+VM-1217,AN-0183,SD-02,2025-03-14 23:52:03,Operacion,Cachorro sano,272.89
+VM-1218,AN-0337,SD-06,2025-11-03 05:38:03,Operacion,Soplo cardiaco detectado,421.82
+VM-1219,AN-0324,SD-09,2024-09-01 06:37:03,Revision,Herida en pata trasera,270.73
+VM-1220,AN-0179,SD-01,2024-11-01 03:24:03,Revision,Control rutinario ok,26.42
+VM-1221,AN-0246,SD-09,2025-12-20 20:52:03,Revision,Leve deshidratacion,99.41
+VM-1222,AN-0143,SD-10,2025-04-22 10:30:03,Operacion,Cachorro sano,390.04
+VM-1223,AN-0243,SD-05,2024-10-10 08:53:03,Vacunacion,Cachorro sano,35.02
+VM-1224,AN-0248,SD-01,2026-02-19 11:35:03,Operacion,Cachorro sano,102.91
+VM-1225,AN-0276,SD-06,2024-11-15 05:21:03,Operacion,Estado general bueno,158.2
+VM-1226,AN-0212,SD-05,2025-06-22 12:41:03,Operacion,Herida en pata trasera,397.91
+VM-1227,AN-0181,SD-03,2025-03-10 05:40:03,Operacion,Otitis externa,235.5
+VM-1228,AN-0345,SD-01,2024-10-24 21:58:03,Revision,Alergia alimentaria,428.94
+VM-1229,AN-0021,SD-06,2024-12-07 18:10:03,Revision,Parasitos detectados,73.34
+VM-1230,AN-0261,SD-02,2025-08-26 11:32:03,Urgencia,Alergia alimentaria,196.46
+VM-1231,AN-0191,SD-03,2025-07-05 11:08:03,Vacunacion,Soplo cardiaco detectado,212.04
+VM-1232,AN-0299,SD-10,2026-02-25 06:33:03,Vacunacion,Estado general bueno,435.47
+VM-1233,AN-0150,SD-06,2026-02-01 04:53:03,Urgencia,Leve deshidratacion,443.4
+VM-1234,AN-0195,SD-06,2024-09-01 10:25:03,Operacion,Leve deshidratacion,246.91
+VM-1235,AN-0338,SD-08,2024-06-25 20:20:03,Urgencia,Soplo cardiaco detectado,267.19
+VM-1236,AN-0386,SD-07,2025-12-12 13:21:03,Operacion,Cachorro sano,186.33
+VM-1237,AN-0182,SD-04,2025-01-01 03:24:03,Urgencia,Soplo cardiaco detectado,99.01
+VM-1238,AN-0245,SD-06,2025-05-31 11:22:03,Revision,Estado general bueno,256.0
+VM-1239,AN-0369,SD-02,2024-06-07 23:08:03,Revision,Control rutinario ok,152.56
+VM-1240,AN-0223,SD-05,2025-05-31 12:38:03,Vacunacion,Control rutinario ok,288.77
+VM-1241,AN-0361,SD-08,2024-10-05 13:47:03,Vacunacion,Alergia alimentaria,40.02
+VM-1242,AN-0219,SD-09,2025-06-09 02:19:03,Revision,Estado general bueno,377.21
+VM-1243,AN-0298,SD-01,2024-05-14 13:10:03,Revision,Leve deshidratacion,205.53
+VM-1244,AN-0071,SD-01,2026-03-29 12:57:03,Urgencia,Leve deshidratacion,258.76
+VM-1245,AN-0335,SD-01,2025-10-23 10:01:03,Vacunacion,Otitis externa,124.5
+VM-1246,AN-0282,SD-04,2026-01-03 22:11:03,Operacion,Otitis externa,196.76
+VM-1247,AN-0397,SD-09,2025-11-18 18:25:03,Urgencia,Control rutinario ok,348.63
+VM-1248,AN-0169,SD-07,2026-03-24 23:32:03,Operacion,Parasitos detectados,390.01
+VM-1249,AN-0286,SD-07,2025-04-21 20:53:03,Urgencia,Estado general bueno,24.47
+VM-1250,AN-0493,SD-06,2026-01-12 05:53:03,Urgencia,Cachorro sano,342.09
+VM-1251,AN-0416,SD-06,2025-07-24 23:36:03,Urgencia,Soplo cardiaco detectado,84.09
+VM-1252,AN-0393,SD-01,2025-05-29 08:41:03,Revision,Alergia alimentaria,280.49
+VM-1253,AN-0189,SD-06,2025-11-16 20:09:03,Revision,Soplo cardiaco detectado,145.6
+VM-1254,AN-0375,SD-09,2025-10-03 03:52:03,Revision,Alergia alimentaria,173.19
+VM-1255,AN-0270,SD-04,2025-08-04 07:25:03,Operacion,Otitis externa,231.79
+VM-1256,AN-0338,SD-04,2026-03-29 01:55:03,Revision,Estado general bueno,337.74
+VM-1257,AN-0166,SD-04,2025-03-26 14:56:03,Urgencia,Control rutinario ok,243.03
+VM-1258,AN-0310,SD-10,2025-11-04 19:36:03,Revision,Otitis externa,305.38
+VM-1259,AN-0351,SD-10,2025-04-06 07:32:03,Operacion,Cachorro sano,246.33
+VM-1260,AN-0392,SD-05,2025-02-14 08:35:03,Revision,Control rutinario ok,259.89
+VM-1261,AN-0073,SD-06,2024-06-18 10:35:03,Operacion,Soplo cardiaco detectado,305.46
+VM-1262,AN-0385,SD-10,2025-03-02 14:30:03,Operacion,Herida en pata trasera,98.03
+VM-1263,AN-0095,SD-02,2026-01-02 01:30:03,Operacion,Leve deshidratacion,417.08
+VM-1264,AN-0395,SD-03,2025-01-22 15:51:03,Vacunacion,Leve deshidratacion,34.91
+VM-1265,AN-0431,SD-03,2024-09-13 19:02:03,Urgencia,Cachorro sano,366.35
+VM-1266,AN-0070,SD-07,2025-07-31 10:33:03,Urgencia,Soplo cardiaco detectado,297.6
+VM-1267,AN-0311,SD-01,2026-04-07 03:39:03,Urgencia,Leve deshidratacion,257.58
+VM-1268,AN-0221,SD-04,2025-03-19 22:41:03,Urgencia,Parasitos detectados,326.2
+VM-1269,AN-0116,SD-04,2025-07-24 02:22:03,Vacunacion,Otitis externa,64.84
+VM-1270,AN-0431,SD-04,2025-09-20 07:07:03,Urgencia,Leve deshidratacion,57.62
+VM-1271,AN-0002,SD-03,2024-10-17 12:12:03,Operacion,Cachorro sano,121.19
+VM-1272,AN-0030,SD-02,2025-12-06 07:11:03,Operacion,Soplo cardiaco detectado,434.59
+VM-1273,AN-0147,SD-08,2025-10-21 07:48:03,Vacunacion,Soplo cardiaco detectado,81.06
+VM-1274,AN-0432,SD-09,2025-05-19 14:09:03,Urgencia,Cachorro sano,41.69
+VM-1275,AN-0459,SD-09,2024-06-30 01:10:03,Urgencia,Parasitos detectados,386.77
+VM-1276,AN-0019,SD-02,2025-05-03 16:24:03,Vacunacion,Leve deshidratacion,163.51
+VM-1277,AN-0237,SD-08,2024-12-31 20:42:03,Operacion,Soplo cardiaco detectado,172.21
+VM-1278,AN-0037,SD-07,2026-01-25 16:16:03,Revision,Soplo cardiaco detectado,376.24
+VM-1279,AN-0494,SD-10,2025-01-23 06:56:03,Urgencia,Leve deshidratacion,193.0
+VM-1280,AN-0144,SD-07,2025-03-17 10:55:03,Vacunacion,Alergia alimentaria,48.95
+VM-1281,AN-0306,SD-06,2024-12-15 14:25:03,Operacion,Estado general bueno,208.46
+VM-1282,AN-0380,SD-10,2026-04-12 18:00:03,Operacion,Cachorro sano,346.69
+VM-1283,AN-0421,SD-09,2025-07-27 06:28:03,Vacunacion,Soplo cardiaco detectado,154.17
+VM-1284,AN-0090,SD-08,2024-12-30 10:57:03,Urgencia,Estado general bueno,48.35
+VM-1285,AN-0171,SD-09,2024-09-25 04:37:03,Urgencia,Control rutinario ok,41.78
+VM-1286,AN-0138,SD-03,2025-03-14 23:50:03,Operacion,Leve deshidratacion,184.89
+VM-1287,AN-0077,SD-01,2025-03-14 17:37:03,Operacion,Control rutinario ok,20.65
+VM-1288,AN-0394,SD-02,2026-04-28 14:36:03,Operacion,Leve deshidratacion,276.04
+VM-1289,AN-0050,SD-05,2025-08-06 03:04:03,Operacion,Soplo cardiaco detectado,93.23
+VM-1290,AN-0054,SD-01,2026-03-07 01:42:03,Revision,Leve deshidratacion,128.18
+VM-1291,AN-0288,SD-04,2024-12-25 17:30:03,Revision,Parasitos detectados,23.9
+VM-1292,AN-0284,SD-10,2024-09-25 14:06:03,Revision,Control rutinario ok,312.02
+VM-1293,AN-0268,SD-07,2024-05-30 06:17:03,Urgencia,Alergia alimentaria,276.48
+VM-1294,AN-0128,SD-03,2025-06-01 17:28:03,Vacunacion,Cachorro sano,158.37
+VM-1295,AN-0075,SD-07,2025-07-25 09:18:03,Urgencia,Alergia alimentaria,121.61
+VM-1296,AN-0343,SD-05,2026-01-15 00:23:03,Revision,Parasitos detectados,374.38
+VM-1297,AN-0359,SD-10,2026-02-17 17:21:03,Revision,Herida en pata trasera,79.09
+VM-1298,AN-0439,SD-02,2024-12-08 19:40:03,Operacion,Leve deshidratacion,285.39
+VM-1299,AN-0273,SD-09,2024-06-18 03:59:03,Revision,Parasitos detectados,435.32
+VM-1300,AN-0046,SD-09,2024-08-08 00:06:03,Urgencia,Estado general bueno,332.57
+VM-1301,AN-0441,SD-07,2025-08-03 12:38:03,Revision,Leve deshidratacion,429.16
+VM-1302,AN-0139,SD-02,2026-01-15 19:51:03,Revision,Alergia alimentaria,169.33
+VM-1303,AN-0159,SD-02,2026-01-13 08:07:03,Urgencia,Soplo cardiaco detectado,143.1
+VM-1304,AN-0307,SD-06,2024-07-15 08:10:03,Vacunacion,Alergia alimentaria,168.92
+VM-1305,AN-0412,SD-06,2024-11-18 09:34:03,Urgencia,Leve deshidratacion,438.15
+VM-1306,AN-0101,SD-09,2026-03-04 08:52:03,Urgencia,Estado general bueno,309.86
+VM-1307,AN-0031,SD-10,2026-03-09 20:14:03,Vacunacion,Herida en pata trasera,54.69
+VM-1308,AN-0183,SD-06,2025-08-16 06:04:03,Revision,Leve deshidratacion,381.04
+VM-1309,AN-0012,SD-08,2026-04-04 16:21:03,Urgencia,Parasitos detectados,423.3
+VM-1310,AN-0119,SD-03,2024-12-16 13:37:03,Operacion,Parasitos detectados,389.71
+VM-1311,AN-0352,SD-05,2026-01-03 10:06:03,Urgencia,Otitis externa,209.59
+VM-1312,AN-0052,SD-10,2025-12-11 21:21:03,Urgencia,Leve deshidratacion,344.49
+VM-1313,AN-0457,SD-07,2025-10-02 02:53:03,Vacunacion,Leve deshidratacion,181.22
+VM-1314,AN-0096,SD-04,2024-11-26 09:23:03,Revision,Leve deshidratacion,179.97
+VM-1315,AN-0073,SD-02,2024-06-27 10:00:03,Operacion,Soplo cardiaco detectado,88.19
+VM-1316,AN-0429,SD-07,2024-12-10 19:12:03,Vacunacion,Control rutinario ok,128.98
+VM-1317,AN-0215,SD-08,2024-12-11 23:40:03,Vacunacion,Soplo cardiaco detectado,25.41
+VM-1318,AN-0346,SD-07,2024-11-06 01:32:03,Revision,Herida en pata trasera,55.35
+VM-1319,AN-0464,SD-05,2025-03-24 09:27:03,Revision,Herida en pata trasera,305.55
+VM-1320,AN-0427,SD-08,2024-06-04 23:40:03,Urgencia,Cachorro sano,221.02
+VM-1321,AN-0372,SD-02,2025-06-02 02:47:03,Vacunacion,Otitis externa,226.9
+VM-1322,AN-0319,SD-05,2025-12-24 23:39:03,Operacion,Parasitos detectados,314.57
+VM-1323,AN-0403,SD-01,2024-08-21 08:41:03,Vacunacion,Control rutinario ok,209.84
+VM-1324,AN-0056,SD-04,2026-01-12 00:44:03,Revision,Alergia alimentaria,104.93
+VM-1325,AN-0045,SD-01,2025-11-04 05:23:03,Urgencia,Soplo cardiaco detectado,449.81
+VM-1326,AN-0257,SD-02,2024-11-22 17:18:03,Operacion,Otitis externa,103.42
+VM-1327,AN-0179,SD-10,2024-12-27 00:23:03,Urgencia,Parasitos detectados,202.53
+VM-1328,AN-0274,SD-08,2026-02-28 21:44:03,Operacion,Estado general bueno,214.05
+VM-1329,AN-0044,SD-02,2025-01-24 12:45:03,Operacion,Leve deshidratacion,314.16
+VM-1330,AN-0334,SD-01,2025-08-14 05:01:03,Urgencia,Control rutinario ok,187.78
+VM-1331,AN-0500,SD-10,2024-12-02 21:14:03,Urgencia,Soplo cardiaco detectado,297.7
+VM-1332,AN-0493,SD-09,2024-11-03 15:23:03,Urgencia,Parasitos detectados,401.1
+VM-1333,AN-0499,SD-02,2024-11-26 12:02:03,Revision,Leve deshidratacion,129.42
+VM-1334,AN-0434,SD-06,2025-06-16 22:14:03,Operacion,Parasitos detectados,291.58
+VM-1335,AN-0133,SD-01,2026-01-21 13:00:03,Vacunacion,Herida en pata trasera,194.0
+VM-1336,AN-0090,SD-08,2024-10-02 00:24:03,Vacunacion,Alergia alimentaria,172.01
+VM-1337,AN-0347,SD-03,2026-01-02 22:57:03,Operacion,Leve deshidratacion,151.93
+VM-1338,AN-0393,SD-04,2025-07-01 05:08:03,Urgencia,Herida en pata trasera,116.29
+VM-1339,AN-0189,SD-07,2024-08-30 04:04:03,Urgencia,Parasitos detectados,119.86
+VM-1340,AN-0444,SD-09,2025-09-13 21:29:03,Urgencia,Parasitos detectados,58.7
+VM-1341,AN-0339,SD-01,2024-05-15 19:11:03,Urgencia,Parasitos detectados,240.07
+VM-1342,AN-0021,SD-07,2025-12-04 01:13:03,Vacunacion,Soplo cardiaco detectado,230.32
+VM-1343,AN-0399,SD-07,2024-12-23 17:05:03,Revision,Alergia alimentaria,157.71
+VM-1344,AN-0164,SD-09,2024-12-31 09:58:03,Urgencia,Alergia alimentaria,371.89
+VM-1345,AN-0088,SD-08,2024-09-09 10:41:03,Urgencia,Soplo cardiaco detectado,138.83
+VM-1346,AN-0487,SD-09,2025-04-22 12:39:03,Urgencia,Leve deshidratacion,76.37
+VM-1347,AN-0279,SD-07,2025-12-16 10:40:03,Revision,Alergia alimentaria,176.03
+VM-1348,AN-0041,SD-07,2024-10-12 09:29:03,Urgencia,Cachorro sano,285.98
+VM-1349,AN-0005,SD-03,2025-12-06 12:23:03,Revision,Parasitos detectados,402.25
+VM-1350,AN-0153,SD-01,2025-08-08 04:34:03,Operacion,Leve deshidratacion,449.17
+VM-1351,AN-0266,SD-08,2025-05-04 16:40:03,Operacion,Leve deshidratacion,404.76
+VM-1352,AN-0341,SD-02,2024-12-11 16:44:03,Urgencia,Estado general bueno,135.6
+VM-1353,AN-0191,SD-08,2026-03-05 16:59:03,Operacion,Otitis externa,394.2
+VM-1354,AN-0453,SD-10,2024-06-24 22:38:03,Revision,Alergia alimentaria,445.67
+VM-1355,AN-0176,SD-04,2026-02-02 04:46:03,Operacion,Soplo cardiaco detectado,31.44
+VM-1356,AN-0493,SD-10,2025-11-15 18:15:03,Urgencia,Control rutinario ok,44.19
+VM-1357,AN-0120,SD-04,2024-06-25 07:06:03,Urgencia,Alergia alimentaria,224.41
+VM-1358,AN-0392,SD-04,2025-11-03 12:39:03,Operacion,Parasitos detectados,145.86
+VM-1359,AN-0057,SD-09,2026-03-07 08:47:03,Urgencia,Alergia alimentaria,106.79
+VM-1360,AN-0214,SD-02,2024-06-02 12:49:03,Vacunacion,Estado general bueno,205.2
+VM-1361,AN-0212,SD-08,2024-06-02 01:42:03,Operacion,Parasitos detectados,54.33
+VM-1362,AN-0059,SD-04,2025-09-20 11:52:03,Vacunacion,Control rutinario ok,341.46
+VM-1363,AN-0195,SD-01,2025-12-11 13:55:03,Revision,Leve deshidratacion,308.34
+VM-1364,AN-0368,SD-09,2024-10-16 07:16:03,Revision,Parasitos detectados,262.33
+VM-1365,AN-0100,SD-05,2026-04-23 01:09:03,Revision,Control rutinario ok,389.99
+VM-1366,AN-0198,SD-10,2025-12-24 03:49:03,Urgencia,Parasitos detectados,143.37
+VM-1367,AN-0151,SD-04,2026-04-17 10:11:03,Revision,Cachorro sano,62.44
+VM-1368,AN-0448,SD-09,2024-11-21 18:28:03,Urgencia,Soplo cardiaco detectado,289.56
+VM-1369,AN-0417,SD-06,2025-12-10 11:25:03,Vacunacion,Estado general bueno,390.99
+VM-1370,AN-0102,SD-06,2024-05-27 20:33:03,Operacion,Alergia alimentaria,329.53
+VM-1371,AN-0068,SD-10,2026-01-24 23:11:03,Revision,Soplo cardiaco detectado,111.97
+VM-1372,AN-0152,SD-05,2024-10-14 07:49:03,Urgencia,Herida en pata trasera,23.97
+VM-1373,AN-0401,SD-09,2024-11-26 00:41:03,Operacion,Control rutinario ok,301.02
+VM-1374,AN-0283,SD-08,2026-01-22 04:01:03,Urgencia,Leve deshidratacion,227.47
+VM-1375,AN-0411,SD-04,2026-04-25 13:40:03,Vacunacion,Control rutinario ok,395.49
+VM-1376,AN-0298,SD-04,2025-12-07 13:36:03,Operacion,Leve deshidratacion,290.4
+VM-1377,AN-0369,SD-06,2024-10-17 15:31:03,Vacunacion,Cachorro sano,88.43
+VM-1378,AN-0164,SD-02,2025-03-06 08:34:03,Revision,Alergia alimentaria,254.6
+VM-1379,AN-0123,SD-10,2025-10-28 14:46:03,Operacion,Estado general bueno,31.0
+VM-1380,AN-0022,SD-01,2024-12-07 00:53:03,Revision,Herida en pata trasera,131.12
+VM-1381,AN-0311,SD-09,2025-04-30 10:34:03,Revision,Soplo cardiaco detectado,383.9
+VM-1382,AN-0237,SD-06,2024-10-10 09:50:03,Operacion,Soplo cardiaco detectado,384.22
+VM-1383,AN-0357,SD-04,2025-10-05 18:23:03,Operacion,Herida en pata trasera,168.78
+VM-1384,AN-0180,SD-03,2024-08-16 02:14:03,Urgencia,Herida en pata trasera,331.55
+VM-1385,AN-0026,SD-04,2024-09-10 04:09:03,Revision,Control rutinario ok,299.53
+VM-1386,AN-0373,SD-04,2025-09-13 11:36:03,Urgencia,Parasitos detectados,448.15
+VM-1387,AN-0015,SD-01,2025-05-19 19:28:03,Revision,Parasitos detectados,176.66
+VM-1388,AN-0258,SD-02,2025-04-14 06:00:03,Urgencia,Alergia alimentaria,345.25
+VM-1389,AN-0045,SD-06,2026-04-04 02:25:03,Urgencia,Parasitos detectados,58.85
+VM-1390,AN-0021,SD-07,2025-04-19 21:37:03,Revision,Soplo cardiaco detectado,77.99
+VM-1391,AN-0176,SD-07,2025-12-15 21:31:03,Revision,Parasitos detectados,406.06
+VM-1392,AN-0325,SD-03,2026-03-15 00:45:03,Vacunacion,Soplo cardiaco detectado,367.68
+VM-1393,AN-0423,SD-02,2025-07-31 02:04:03,Revision,Leve deshidratacion,357.81
+VM-1394,AN-0323,SD-09,2024-09-19 18:47:03,Vacunacion,Soplo cardiaco detectado,158.36
+VM-1395,AN-0089,SD-07,2025-11-04 04:50:03,Revision,Estado general bueno,411.36
+VM-1396,AN-0345,SD-02,2024-08-02 09:10:03,Revision,Parasitos detectados,325.16
+VM-1397,AN-0036,SD-10,2024-09-20 23:21:03,Urgencia,Otitis externa,80.85
+VM-1398,AN-0443,SD-06,2026-02-08 03:43:03,Operacion,Cachorro sano,322.23
+VM-1399,AN-0312,SD-07,2025-07-06 10:15:03,Revision,Cachorro sano,281.31
+VM-1400,AN-0260,SD-02,2024-12-03 11:38:03,Vacunacion,Cachorro sano,212.96
+VM-1401,AN-0445,SD-03,2025-03-19 17:19:03,Urgencia,Parasitos detectados,226.07
+VM-1402,AN-0213,SD-10,2026-01-07 11:15:03,Operacion,Alergia alimentaria,71.08
+VM-1403,AN-0030,SD-01,2025-08-25 16:50:03,Revision,Alergia alimentaria,334.99
+VM-1404,AN-0133,SD-05,2026-04-20 22:11:03,Revision,Leve deshidratacion,393.16
+VM-1405,AN-0497,SD-06,2024-07-24 23:00:03,Operacion,Soplo cardiaco detectado,197.45
+VM-1406,AN-0386,SD-10,2025-03-11 09:42:03,Vacunacion,Control rutinario ok,184.27
+VM-1407,AN-0445,SD-05,2024-10-05 05:08:03,Revision,Leve deshidratacion,108.58
+VM-1408,AN-0202,SD-05,2024-05-31 05:44:03,Urgencia,Herida en pata trasera,120.63
+VM-1409,AN-0162,SD-08,2025-11-06 11:51:03,Vacunacion,Parasitos detectados,409.91
+VM-1410,AN-0312,SD-10,2024-10-08 06:01:03,Revision,Soplo cardiaco detectado,311.69
+VM-1411,AN-0394,SD-06,2024-07-20 21:17:03,Operacion,Control rutinario ok,49.57
+VM-1412,AN-0160,SD-06,2025-06-14 03:27:03,Revision,Soplo cardiaco detectado,218.77
+VM-1413,AN-0073,SD-07,2025-03-03 13:54:03,Revision,Parasitos detectados,197.04
+VM-1414,AN-0142,SD-07,2025-11-29 09:37:03,Operacion,Herida en pata trasera,209.92
+VM-1415,AN-0289,SD-10,2024-12-10 21:52:03,Vacunacion,Estado general bueno,264.18
+VM-1416,AN-0347,SD-03,2024-12-21 04:36:03,Operacion,Control rutinario ok,393.64
+VM-1417,AN-0222,SD-08,2025-06-22 04:02:03,Vacunacion,Otitis externa,235.9
+VM-1418,AN-0294,SD-05,2025-05-31 23:02:03,Urgencia,Leve deshidratacion,421.34
+VM-1419,AN-0324,SD-06,2024-07-05 13:31:03,Revision,Parasitos detectados,336.3
+VM-1420,AN-0250,SD-08,2025-03-19 20:11:03,Urgencia,Alergia alimentaria,286.83
+VM-1421,AN-0199,SD-08,2026-01-03 12:24:03,Operacion,Estado general bueno,326.15
+VM-1422,AN-0331,SD-03,2025-04-02 02:23:03,Vacunacion,Alergia alimentaria,172.43
+VM-1423,AN-0137,SD-07,2025-09-05 01:26:03,Operacion,Alergia alimentaria,168.12
+VM-1424,AN-0264,SD-01,2026-03-15 07:19:03,Urgencia,Leve deshidratacion,285.05
+VM-1425,AN-0331,SD-09,2024-07-05 00:08:03,Revision,Parasitos detectados,214.57
+VM-1426,AN-0482,SD-02,2024-07-18 08:14:03,Operacion,Estado general bueno,246.7
+VM-1427,AN-0427,SD-02,2025-01-15 10:25:03,Vacunacion,Alergia alimentaria,313.47
+VM-1428,AN-0289,SD-06,2025-01-15 10:33:03,Vacunacion,Leve deshidratacion,63.42
+VM-1429,AN-0116,SD-03,2025-12-25 18:29:03,Vacunacion,Otitis externa,434.62
+VM-1430,AN-0248,SD-02,2025-11-07 22:42:03,Operacion,Otitis externa,59.2
+VM-1431,AN-0090,SD-06,2025-08-07 01:24:03,Revision,Alergia alimentaria,221.57
+VM-1432,AN-0485,SD-06,2024-11-29 17:06:03,Revision,Otitis externa,358.04
+VM-1433,AN-0498,SD-06,2024-05-19 00:55:03,Revision,Control rutinario ok,57.02
+VM-1434,AN-0118,SD-02,2025-04-01 04:26:03,Operacion,Soplo cardiaco detectado,29.65
+VM-1435,AN-0311,SD-09,2025-02-22 21:36:03,Urgencia,Parasitos detectados,151.03
+VM-1436,AN-0001,SD-09,2026-04-16 11:13:03,Vacunacion,Parasitos detectados,274.08
+VM-1437,AN-0189,SD-06,2024-06-29 08:35:03,Revision,Leve deshidratacion,375.46
+VM-1438,AN-0211,SD-06,2024-12-05 17:57:03,Urgencia,Alergia alimentaria,23.19
+VM-1439,AN-0377,SD-01,2024-10-17 08:09:03,Revision,Cachorro sano,263.86
+VM-1440,AN-0047,SD-04,2026-02-15 23:34:03,Vacunacion,Leve deshidratacion,68.68
+VM-1441,AN-0435,SD-03,2025-07-27 05:05:03,Operacion,Control rutinario ok,170.19
+VM-1442,AN-0387,SD-10,2025-10-02 10:05:03,Operacion,Parasitos detectados,215.49
+VM-1443,AN-0492,SD-10,2024-09-30 15:56:03,Revision,Soplo cardiaco detectado,144.36
+VM-1444,AN-0115,SD-05,2025-07-17 13:55:03,Operacion,Soplo cardiaco detectado,309.09
+VM-1445,AN-0444,SD-08,2024-07-21 11:42:03,Revision,Alergia alimentaria,232.62
+VM-1446,AN-0430,SD-10,2025-10-25 01:28:03,Revision,Estado general bueno,82.97
+VM-1447,AN-0498,SD-09,2025-01-11 14:15:03,Urgencia,Leve deshidratacion,162.97
+VM-1448,AN-0412,SD-08,2024-11-29 08:58:03,Vacunacion,Estado general bueno,391.12
+VM-1449,AN-0413,SD-03,2024-06-02 18:33:03,Operacion,Otitis externa,29.73
+VM-1450,AN-0107,SD-10,2025-12-13 23:51:03,Urgencia,Alergia alimentaria,281.76
+VM-1451,AN-0404,SD-09,2024-10-08 05:40:03,Operacion,Soplo cardiaco detectado,427.25
+VM-1452,AN-0311,SD-03,2025-09-30 21:39:03,Operacion,Parasitos detectados,371.36
+VM-1453,AN-0041,SD-05,2026-01-04 13:09:03,Revision,Leve deshidratacion,61.04
+VM-1454,AN-0457,SD-06,2025-12-22 06:32:03,Revision,Otitis externa,59.49
+VM-1455,AN-0430,SD-06,2024-10-14 17:21:03,Vacunacion,Alergia alimentaria,250.85
+VM-1456,AN-0020,SD-04,2024-11-11 02:02:03,Revision,Cachorro sano,438.05
+VM-1457,AN-0144,SD-07,2025-02-02 13:46:03,Urgencia,Otitis externa,28.86
+VM-1458,AN-0075,SD-03,2024-05-20 03:38:03,Revision,Herida en pata trasera,273.06
+VM-1459,AN-0377,SD-07,2024-08-31 11:48:03,Urgencia,Herida en pata trasera,257.94
+VM-1460,AN-0100,SD-02,2026-04-18 11:57:03,Revision,Parasitos detectados,314.29
+VM-1461,AN-0449,SD-09,2024-06-12 18:28:03,Revision,Parasitos detectados,383.57
+VM-1462,AN-0068,SD-02,2024-06-20 07:09:03,Operacion,Parasitos detectados,34.45
+VM-1463,AN-0101,SD-02,2026-03-08 19:11:03,Revision,Parasitos detectados,45.0
+VM-1464,AN-0024,SD-02,2025-10-13 22:05:03,Revision,Parasitos detectados,193.6
+VM-1465,AN-0398,SD-04,2025-06-02 18:23:03,Revision,Control rutinario ok,224.8
+VM-1466,AN-0133,SD-08,2026-03-25 02:12:03,Urgencia,Leve deshidratacion,66.1
+VM-1467,AN-0347,SD-10,2025-07-13 08:11:03,Vacunacion,Soplo cardiaco detectado,229.46
+VM-1468,AN-0157,SD-09,2024-06-20 10:48:03,Urgencia,Herida en pata trasera,427.89
+VM-1469,AN-0483,SD-01,2025-09-13 17:29:03,Revision,Otitis externa,289.84
+VM-1470,AN-0442,SD-10,2024-07-12 13:37:03,Operacion,Alergia alimentaria,313.55
+VM-1471,AN-0014,SD-10,2024-05-11 21:23:03,Operacion,Soplo cardiaco detectado,79.43
+VM-1472,AN-0446,SD-10,2026-01-30 02:11:03,Revision,Alergia alimentaria,305.51
+VM-1473,AN-0423,SD-10,2025-05-14 03:28:03,Revision,Control rutinario ok,44.06
+VM-1474,AN-0195,SD-03,2025-06-16 13:09:03,Vacunacion,Estado general bueno,341.83
+VM-1475,AN-0271,SD-10,2025-09-27 07:03:03,Revision,Herida en pata trasera,78.82
+VM-1476,AN-0096,SD-02,2025-03-12 06:12:03,Operacion,Herida en pata trasera,208.5
+VM-1477,AN-0131,SD-08,2025-06-28 11:15:03,Urgencia,Alergia alimentaria,137.13
+VM-1478,AN-0017,SD-07,2024-09-11 08:35:03,Urgencia,Cachorro sano,171.6
+VM-1479,AN-0268,SD-02,2026-01-23 03:37:03,Operacion,Estado general bueno,252.98
+VM-1480,AN-0482,SD-07,2025-08-09 16:42:03,Revision,Estado general bueno,409.38
+VM-1481,AN-0233,SD-01,2026-01-14 15:41:03,Revision,Soplo cardiaco detectado,231.81
+VM-1482,AN-0123,SD-03,2025-11-25 20:27:03,Revision,Control rutinario ok,37.72
+VM-1483,AN-0059,SD-04,2026-03-20 02:01:03,Operacion,Leve deshidratacion,341.0
+VM-1484,AN-0051,SD-06,2025-08-17 15:43:03,Urgencia,Soplo cardiaco detectado,406.84
+VM-1485,AN-0372,SD-06,2025-07-12 14:46:03,Urgencia,Cachorro sano,346.57
+VM-1486,AN-0492,SD-02,2026-03-20 10:55:03,Operacion,Leve deshidratacion,42.75
+VM-1487,AN-0078,SD-09,2024-08-22 18:57:03,Operacion,Herida en pata trasera,248.62
+VM-1488,AN-0485,SD-04,2024-11-28 07:42:03,Revision,Soplo cardiaco detectado,170.52
+VM-1489,AN-0117,SD-08,2025-11-29 03:06:03,Urgencia,Soplo cardiaco detectado,84.54
+VM-1490,AN-0268,SD-06,2025-09-01 07:01:03,Urgencia,Leve deshidratacion,114.34
+VM-1491,AN-0358,SD-10,2024-08-05 12:58:03,Vacunacion,Leve deshidratacion,144.81
+VM-1492,AN-0196,SD-02,2026-01-19 10:46:03,Urgencia,Otitis externa,393.8
+VM-1493,AN-0017,SD-05,2024-10-11 02:28:03,Vacunacion,Parasitos detectados,334.44
+VM-1494,AN-0116,SD-04,2025-10-30 08:36:03,Revision,Leve deshidratacion,447.89
+VM-1495,AN-0444,SD-01,2025-09-25 19:40:03,Operacion,Cachorro sano,290.86
+VM-1496,AN-0491,SD-06,2026-03-22 12:02:03,Revision,Soplo cardiaco detectado,107.86
+VM-1497,AN-0476,SD-07,2025-07-19 21:13:03,Urgencia,Cachorro sano,318.48
+VM-1498,AN-0022,SD-03,2025-07-15 13:03:03,Urgencia,Parasitos detectados,276.29
+VM-1499,AN-0133,SD-07,2025-09-21 02:02:03,Urgencia,Cachorro sano,253.51
+VM-1500,AN-0430,SD-06,2025-01-23 23:09:03,Urgencia,Cachorro sano,80.9
+VM-1501,AN-0333,SD-05,2026-04-12 12:29:03,Vacunacion,Leve deshidratacion,182.66
+VM-1502,AN-0429,SD-07,2026-04-14 03:02:03,Vacunacion,Soplo cardiaco detectado,123.2
+VM-1503,AN-0424,SD-03,2024-12-28 03:55:03,Operacion,Soplo cardiaco detectado,320.44
+VM-1504,AN-0099,SD-06,2026-02-24 07:23:03,Vacunacion,Control rutinario ok,61.6
+VM-1505,AN-0359,SD-01,2025-12-22 21:56:03,Vacunacion,Otitis externa,127.35
+VM-1506,AN-0388,SD-08,2026-02-08 12:26:03,Urgencia,Soplo cardiaco detectado,411.5
+VM-1507,AN-0209,SD-01,2025-07-19 04:38:03,Operacion,Alergia alimentaria,76.88
+VM-1508,AN-0211,SD-10,2024-05-08 09:32:03,Revision,Alergia alimentaria,112.04
+VM-1509,AN-0199,SD-01,2024-09-24 01:01:03,Operacion,Estado general bueno,71.8
+VM-1510,AN-0029,SD-09,2026-04-06 18:22:03,Operacion,Parasitos detectados,161.55
+VM-1511,AN-0262,SD-04,2025-10-25 19:38:03,Urgencia,Cachorro sano,176.25
+VM-1512,AN-0187,SD-04,2024-06-02 04:30:03,Urgencia,Estado general bueno,238.22
+VM-1513,AN-0281,SD-01,2025-08-06 05:37:03,Urgencia,Parasitos detectados,251.88
+VM-1514,AN-0420,SD-10,2026-04-01 20:46:03,Vacunacion,Otitis externa,84.97
+VM-1515,AN-0003,SD-02,2025-04-06 01:09:03,Operacion,Estado general bueno,411.5
+VM-1516,AN-0394,SD-05,2026-04-23 13:24:03,Operacion,Herida en pata trasera,27.3
+VM-1517,AN-0134,SD-06,2025-08-23 04:16:03,Revision,Soplo cardiaco detectado,275.07
+VM-1518,AN-0072,SD-02,2025-05-12 20:38:03,Revision,Control rutinario ok,153.99
+VM-1519,AN-0063,SD-08,2024-05-09 19:35:03,Operacion,Cachorro sano,316.84
+VM-1520,AN-0007,SD-09,2025-04-16 19:09:03,Operacion,Leve deshidratacion,183.52
+VM-1521,AN-0218,SD-10,2025-10-11 13:14:03,Revision,Herida en pata trasera,422.91
+VM-1522,AN-0291,SD-10,2025-04-28 03:20:03,Urgencia,Herida en pata trasera,105.62
+VM-1523,AN-0169,SD-03,2025-09-30 01:42:03,Operacion,Parasitos detectados,142.84
+VM-1524,AN-0133,SD-04,2025-01-06 02:28:03,Revision,Leve deshidratacion,238.9
+VM-1525,AN-0296,SD-04,2026-03-10 05:50:03,Vacunacion,Soplo cardiaco detectado,370.27
+VM-1526,AN-0010,SD-01,2025-11-06 05:31:03,Operacion,Alergia alimentaria,371.91
+VM-1527,AN-0211,SD-07,2025-06-10 22:41:03,Urgencia,Herida en pata trasera,157.51
+VM-1528,AN-0425,SD-02,2024-08-13 01:59:03,Revision,Cachorro sano,260.64
+VM-1529,AN-0281,SD-10,2025-09-09 02:35:03,Operacion,Estado general bueno,412.23
+VM-1530,AN-0191,SD-08,2025-08-21 22:29:03,Operacion,Control rutinario ok,424.31
+VM-1531,AN-0268,SD-08,2025-10-28 14:55:03,Vacunacion,Control rutinario ok,429.27
+VM-1532,AN-0146,SD-01,2025-02-26 13:43:03,Revision,Alergia alimentaria,279.66
+VM-1533,AN-0368,SD-05,2026-01-14 17:52:03,Revision,Otitis externa,67.03
+VM-1534,AN-0180,SD-08,2024-08-17 17:40:03,Revision,Control rutinario ok,69.53
+VM-1535,AN-0399,SD-05,2026-01-21 13:44:03,Vacunacion,Alergia alimentaria,204.12
+VM-1536,AN-0032,SD-02,2025-10-09 09:58:03,Operacion,Control rutinario ok,55.74
+VM-1537,AN-0364,SD-08,2026-01-11 05:14:03,Operacion,Herida en pata trasera,218.96
+VM-1538,AN-0468,SD-01,2025-11-09 10:53:03,Revision,Herida en pata trasera,270.76
+VM-1539,AN-0017,SD-07,2024-07-20 16:17:03,Operacion,Leve deshidratacion,85.41
+VM-1540,AN-0373,SD-08,2025-11-22 03:33:03,Vacunacion,Otitis externa,317.54
+VM-1541,AN-0012,SD-08,2024-06-28 13:25:03,Urgencia,Parasitos detectados,135.25
+VM-1542,AN-0210,SD-02,2025-05-02 20:03:03,Operacion,Otitis externa,128.71
+VM-1543,AN-0417,SD-07,2024-12-17 20:57:03,Urgencia,Herida en pata trasera,207.72
+VM-1544,AN-0071,SD-08,2025-06-15 14:08:03,Revision,Parasitos detectados,98.43
+VM-1545,AN-0437,SD-02,2024-07-05 15:30:03,Vacunacion,Parasitos detectados,78.68
+VM-1546,AN-0329,SD-04,2026-01-15 14:04:03,Urgencia,Control rutinario ok,231.39
+VM-1547,AN-0213,SD-03,2025-11-07 01:15:03,Vacunacion,Cachorro sano,272.68
+VM-1548,AN-0361,SD-03,2025-10-27 12:27:03,Operacion,Leve deshidratacion,392.27
+VM-1549,AN-0110,SD-06,2024-10-31 19:42:03,Revision,Cachorro sano,385.73
+VM-1550,AN-0003,SD-04,2025-12-23 23:56:03,Operacion,Leve deshidratacion,27.81
+VM-1551,AN-0013,SD-06,2026-02-08 07:53:03,Vacunacion,Control rutinario ok,355.93
+VM-1552,AN-0370,SD-06,2025-01-20 16:33:03,Revision,Estado general bueno,259.3
+VM-1553,AN-0136,SD-07,2026-01-03 06:36:03,Urgencia,Herida en pata trasera,384.87
+VM-1554,AN-0197,SD-10,2024-11-01 10:02:03,Urgencia,Parasitos detectados,53.03
+VM-1555,AN-0259,SD-09,2024-09-08 22:30:03,Urgencia,Herida en pata trasera,407.01
+VM-1556,AN-0496,SD-06,2024-05-04 03:27:03,Urgencia,Leve deshidratacion,173.1
+VM-1557,AN-0010,SD-06,2026-03-15 14:01:03,Operacion,Herida en pata trasera,77.45
+VM-1558,AN-0109,SD-08,2025-09-01 20:01:03,Operacion,Soplo cardiaco detectado,326.8
+VM-1559,AN-0057,SD-07,2025-01-10 11:38:03,Urgencia,Soplo cardiaco detectado,77.28
+VM-1560,AN-0441,SD-07,2025-05-05 19:45:03,Revision,Alergia alimentaria,363.47
+VM-1561,AN-0368,SD-01,2024-11-04 06:51:03,Revision,Control rutinario ok,426.82
+VM-1562,AN-0358,SD-06,2024-09-30 03:20:03,Urgencia,Cachorro sano,236.55
+VM-1563,AN-0137,SD-07,2024-05-17 06:01:03,Operacion,Leve deshidratacion,66.19
+VM-1564,AN-0110,SD-07,2024-10-02 17:25:03,Urgencia,Cachorro sano,390.44
+VM-1565,AN-0050,SD-01,2025-05-18 15:36:03,Urgencia,Cachorro sano,147.13
+VM-1566,AN-0340,SD-04,2025-03-24 23:47:03,Operacion,Cachorro sano,232.58
+VM-1567,AN-0207,SD-10,2025-09-02 09:46:03,Vacunacion,Alergia alimentaria,252.37
+VM-1568,AN-0258,SD-04,2025-11-05 20:50:03,Revision,Control rutinario ok,113.35
+VM-1569,AN-0034,SD-05,2024-09-19 18:02:03,Vacunacion,Herida en pata trasera,81.86
+VM-1570,AN-0136,SD-10,2025-07-26 10:45:03,Urgencia,Parasitos detectados,391.46
+VM-1571,AN-0292,SD-08,2025-08-20 04:02:03,Revision,Soplo cardiaco detectado,299.75
+VM-1572,AN-0357,SD-01,2024-06-17 04:21:03,Urgencia,Cachorro sano,363.0
+VM-1573,AN-0373,SD-10,2025-05-19 06:54:03,Operacion,Leve deshidratacion,341.11
+VM-1574,AN-0446,SD-04,2024-09-05 10:46:03,Operacion,Herida en pata trasera,431.11
+VM-1575,AN-0475,SD-03,2024-05-14 10:06:03,Vacunacion,Control rutinario ok,309.59
+VM-1576,AN-0288,SD-09,2024-07-09 12:36:03,Vacunacion,Leve deshidratacion,257.14
+VM-1577,AN-0122,SD-01,2026-03-21 11:54:03,Urgencia,Control rutinario ok,346.69
+VM-1578,AN-0202,SD-07,2025-08-19 19:29:03,Operacion,Alergia alimentaria,112.6
+VM-1579,AN-0145,SD-08,2024-10-01 09:39:03,Urgencia,Control rutinario ok,443.75
+VM-1580,AN-0326,SD-10,2025-03-17 17:19:03,Revision,Estado general bueno,56.41
+VM-1581,AN-0353,SD-06,2025-07-19 05:09:03,Vacunacion,Parasitos detectados,434.6
+VM-1582,AN-0226,SD-09,2025-01-31 15:55:03,Vacunacion,Control rutinario ok,281.41
+VM-1583,AN-0226,SD-06,2024-07-14 09:02:03,Revision,Herida en pata trasera,216.31
+VM-1584,AN-0427,SD-08,2026-03-26 17:07:03,Urgencia,Parasitos detectados,102.68
+VM-1585,AN-0341,SD-07,2025-05-05 00:28:03,Vacunacion,Soplo cardiaco detectado,446.81
+VM-1586,AN-0080,SD-08,2025-05-07 18:28:03,Revision,Otitis externa,235.43
+VM-1587,AN-0489,SD-03,2025-05-11 10:57:03,Urgencia,Control rutinario ok,208.95
+VM-1588,AN-0475,SD-08,2025-02-07 21:53:03,Revision,Otitis externa,275.37
+VM-1589,AN-0224,SD-01,2024-05-20 14:36:03,Operacion,Leve deshidratacion,311.79
+VM-1590,AN-0124,SD-08,2024-07-28 02:18:03,Revision,Cachorro sano,107.48
+VM-1591,AN-0005,SD-02,2025-01-23 21:29:03,Urgencia,Alergia alimentaria,383.94
+VM-1592,AN-0363,SD-04,2026-01-30 13:04:03,Urgencia,Control rutinario ok,81.15
+VM-1593,AN-0315,SD-03,2025-02-06 10:17:03,Operacion,Parasitos detectados,412.75
+VM-1594,AN-0091,SD-02,2025-04-10 14:53:03,Revision,Leve deshidratacion,309.13
+VM-1595,AN-0379,SD-08,2025-03-23 03:53:03,Urgencia,Alergia alimentaria,23.16
+VM-1596,AN-0332,SD-04,2025-02-02 06:47:03,Vacunacion,Leve deshidratacion,85.95
+VM-1597,AN-0494,SD-04,2025-11-24 00:48:03,Operacion,Otitis externa,74.21
+VM-1598,AN-0384,SD-10,2025-05-27 03:24:03,Revision,Estado general bueno,184.27
+VM-1599,AN-0364,SD-04,2026-04-18 15:06:03,Vacunacion,Control rutinario ok,268.1
+VM-1600,AN-0120,SD-02,2025-02-18 17:06:03,Urgencia,Herida en pata trasera,392.29
+VM-1601,AN-0367,SD-02,2025-06-20 12:28:03,Urgencia,Leve deshidratacion,196.66
+VM-1602,AN-0284,SD-03,2025-12-07 03:02:03,Operacion,Cachorro sano,401.7
+VM-1603,AN-0402,SD-10,2026-05-02 15:59:03,Operacion,Herida en pata trasera,148.71
+VM-1604,AN-0106,SD-06,2024-12-20 11:55:03,Urgencia,Control rutinario ok,50.97
+VM-1605,AN-0204,SD-03,2025-06-21 20:03:03,Revision,Leve deshidratacion,220.78
+VM-1606,AN-0320,SD-05,2026-02-02 14:59:03,Vacunacion,Cachorro sano,140.51
+VM-1607,AN-0048,SD-06,2025-03-02 08:09:03,Vacunacion,Cachorro sano,187.18
+VM-1608,AN-0058,SD-07,2026-03-15 08:15:03,Operacion,Parasitos detectados,92.67
+VM-1609,AN-0399,SD-09,2025-12-04 11:09:03,Urgencia,Estado general bueno,44.71
+VM-1610,AN-0163,SD-10,2025-10-31 11:25:03,Revision,Cachorro sano,35.36
+VM-1611,AN-0197,SD-04,2024-10-30 03:43:03,Urgencia,Alergia alimentaria,214.96
+VM-1612,AN-0483,SD-09,2024-11-09 20:38:03,Vacunacion,Control rutinario ok,143.86
+VM-1613,AN-0268,SD-02,2024-06-18 01:29:03,Vacunacion,Control rutinario ok,143.97
+VM-1614,AN-0198,SD-07,2025-01-30 19:28:03,Urgencia,Cachorro sano,309.87
+VM-1615,AN-0039,SD-06,2025-02-25 11:30:03,Urgencia,Soplo cardiaco detectado,381.3
+VM-1616,AN-0052,SD-08,2025-11-18 07:00:03,Revision,Parasitos detectados,77.15
+VM-1617,AN-0346,SD-02,2024-12-12 02:43:03,Vacunacion,Estado general bueno,285.93
+VM-1618,AN-0478,SD-09,2026-04-29 20:56:03,Urgencia,Leve deshidratacion,416.58
+VM-1619,AN-0006,SD-05,2024-10-07 03:06:03,Vacunacion,Alergia alimentaria,144.8
+VM-1620,AN-0045,SD-05,2025-04-05 13:47:03,Operacion,Estado general bueno,304.2
+VM-1621,AN-0397,SD-02,2025-03-29 02:59:03,Urgencia,Alergia alimentaria,407.61
+VM-1622,AN-0195,SD-01,2025-11-19 10:16:03,Urgencia,Control rutinario ok,165.76
+VM-1623,AN-0308,SD-07,2025-12-27 16:18:03,Urgencia,Estado general bueno,247.07
+VM-1624,AN-0171,SD-08,2025-12-19 13:32:03,Urgencia,Alergia alimentaria,395.78
+VM-1625,AN-0455,SD-10,2025-04-09 17:25:03,Urgencia,Estado general bueno,196.68
+VM-1626,AN-0404,SD-08,2025-10-15 02:47:03,Urgencia,Leve deshidratacion,433.19
+VM-1627,AN-0178,SD-08,2026-03-02 20:21:03,Operacion,Control rutinario ok,266.97
+VM-1628,AN-0111,SD-07,2024-12-16 22:39:03,Urgencia,Soplo cardiaco detectado,368.97
+VM-1629,AN-0110,SD-01,2025-03-17 02:03:03,Operacion,Alergia alimentaria,156.47
+VM-1630,AN-0214,SD-04,2025-09-08 22:34:03,Revision,Control rutinario ok,235.66
+VM-1631,AN-0059,SD-01,2024-11-15 21:54:03,Operacion,Parasitos detectados,142.82
+VM-1632,AN-0134,SD-01,2026-04-11 18:14:03,Operacion,Estado general bueno,320.64
+VM-1633,AN-0450,SD-04,2025-01-27 05:53:03,Operacion,Parasitos detectados,144.28
+VM-1634,AN-0091,SD-01,2025-12-14 14:05:03,Operacion,Parasitos detectados,285.17
+VM-1635,AN-0043,SD-04,2024-05-14 11:28:03,Vacunacion,Otitis externa,149.99
+VM-1636,AN-0406,SD-10,2026-01-24 09:54:03,Revision,Otitis externa,41.99
+VM-1637,AN-0040,SD-05,2024-10-28 07:57:03,Urgencia,Otitis externa,369.57
+VM-1638,AN-0499,SD-10,2025-04-12 12:34:03,Vacunacion,Estado general bueno,90.3
+VM-1639,AN-0486,SD-01,2025-02-02 12:17:03,Operacion,Otitis externa,44.61
+VM-1640,AN-0115,SD-03,2026-04-10 05:20:03,Operacion,Estado general bueno,379.59
+VM-1641,AN-0114,SD-03,2024-10-25 08:26:03,Revision,Otitis externa,53.43
+VM-1642,AN-0476,SD-04,2025-01-18 15:32:03,Vacunacion,Parasitos detectados,335.27
+VM-1643,AN-0143,SD-02,2025-06-26 17:10:03,Revision,Parasitos detectados,208.02
+VM-1644,AN-0035,SD-07,2025-05-18 19:22:03,Revision,Herida en pata trasera,100.18
+VM-1645,AN-0153,SD-03,2025-01-31 04:29:03,Operacion,Estado general bueno,180.49
+VM-1646,AN-0450,SD-01,2024-05-26 19:21:03,Revision,Estado general bueno,221.82
+VM-1647,AN-0321,SD-06,2025-07-22 18:39:03,Urgencia,Herida en pata trasera,79.74
+VM-1648,AN-0253,SD-02,2025-11-24 11:14:03,Vacunacion,Estado general bueno,22.78
+VM-1649,AN-0380,SD-06,2025-07-17 18:28:03,Revision,Parasitos detectados,199.5
+VM-1650,AN-0234,SD-05,2024-12-30 13:19:03,Revision,Estado general bueno,312.38
+VM-1651,AN-0084,SD-09,2025-06-09 06:40:03,Operacion,Alergia alimentaria,391.59
+VM-1652,AN-0310,SD-10,2024-12-28 09:25:03,Revision,Leve deshidratacion,24.81
+VM-1653,AN-0453,SD-04,2025-08-24 07:59:03,Urgencia,Otitis externa,146.28
+VM-1654,AN-0110,SD-04,2024-12-08 04:23:03,Revision,Cachorro sano,411.92
+VM-1655,AN-0088,SD-05,2025-07-28 17:55:03,Revision,Otitis externa,344.15
+VM-1656,AN-0383,SD-02,2025-04-15 13:31:03,Vacunacion,Soplo cardiaco detectado,308.21
+VM-1657,AN-0128,SD-04,2024-11-12 01:07:03,Vacunacion,Cachorro sano,37.99
+VM-1658,AN-0253,SD-01,2025-10-02 03:54:03,Operacion,Soplo cardiaco detectado,251.87
+VM-1659,AN-0175,SD-07,2024-12-29 09:33:03,Urgencia,Cachorro sano,254.82
+VM-1660,AN-0304,SD-08,2025-04-07 18:53:03,Urgencia,Cachorro sano,388.93
+VM-1661,AN-0373,SD-09,2024-10-05 01:52:03,Vacunacion,Estado general bueno,173.34
+VM-1662,AN-0193,SD-08,2024-12-05 15:54:03,Vacunacion,Alergia alimentaria,120.81
+VM-1663,AN-0262,SD-04,2026-02-24 23:25:03,Operacion,Control rutinario ok,39.15
+VM-1664,AN-0050,SD-02,2025-04-13 01:00:03,Operacion,Otitis externa,292.94
+VM-1665,AN-0142,SD-01,2025-12-01 21:59:03,Revision,Herida en pata trasera,435.73
+VM-1666,AN-0493,SD-05,2025-01-05 11:58:03,Vacunacion,Parasitos detectados,70.18
+VM-1667,AN-0451,SD-09,2025-06-12 05:14:03,Urgencia,Control rutinario ok,261.38
+VM-1668,AN-0092,SD-03,2024-10-16 05:52:03,Urgencia,Alergia alimentaria,114.42
+VM-1669,AN-0416,SD-03,2025-07-24 07:55:03,Urgencia,Control rutinario ok,320.57
+VM-1670,AN-0092,SD-08,2024-11-28 00:27:03,Operacion,Otitis externa,386.48
+VM-1671,AN-0060,SD-04,2024-12-13 19:40:03,Operacion,Cachorro sano,312.71
+VM-1672,AN-0065,SD-01,2026-02-16 19:36:03,Vacunacion,Estado general bueno,388.34
+VM-1673,AN-0379,SD-06,2025-08-11 09:32:03,Revision,Cachorro sano,180.26
+VM-1674,AN-0057,SD-01,2025-04-17 10:46:03,Operacion,Estado general bueno,318.75
+VM-1675,AN-0053,SD-01,2026-05-03 01:33:03,Urgencia,Parasitos detectados,117.72
+VM-1676,AN-0306,SD-07,2024-05-23 13:04:03,Operacion,Soplo cardiaco detectado,302.24
+VM-1677,AN-0137,SD-10,2025-02-04 12:25:03,Operacion,Otitis externa,396.22
+VM-1678,AN-0091,SD-08,2024-09-25 02:07:03,Operacion,Estado general bueno,172.77
+VM-1679,AN-0220,SD-08,2024-06-29 11:36:03,Operacion,Estado general bueno,384.35
+VM-1680,AN-0200,SD-10,2025-07-13 09:01:03,Vacunacion,Parasitos detectados,217.18
+VM-1681,AN-0394,SD-07,2025-06-04 18:35:03,Operacion,Cachorro sano,301.53
+VM-1682,AN-0020,SD-08,2025-08-07 10:59:03,Vacunacion,Control rutinario ok,389.51
+VM-1683,AN-0324,SD-07,2026-04-02 11:22:03,Urgencia,Leve deshidratacion,214.9
+VM-1684,AN-0078,SD-07,2025-06-01 21:25:03,Operacion,Estado general bueno,95.67
+VM-1685,AN-0374,SD-07,2025-10-08 01:19:03,Urgencia,Soplo cardiaco detectado,219.26
+VM-1686,AN-0346,SD-01,2024-09-01 07:02:03,Operacion,Soplo cardiaco detectado,167.02
+VM-1687,AN-0244,SD-04,2025-03-02 05:19:03,Revision,Leve deshidratacion,269.07
+VM-1688,AN-0497,SD-02,2024-11-27 16:58:03,Operacion,Control rutinario ok,226.7
+VM-1689,AN-0414,SD-06,2025-09-06 06:18:03,Urgencia,Cachorro sano,115.62
+VM-1690,AN-0246,SD-07,2025-08-29 12:20:03,Revision,Parasitos detectados,309.2
+VM-1691,AN-0265,SD-09,2026-02-26 21:03:03,Vacunacion,Herida en pata trasera,410.13
+VM-1692,AN-0486,SD-08,2025-08-07 13:57:03,Vacunacion,Estado general bueno,26.45
+VM-1693,AN-0036,SD-01,2024-07-24 10:57:03,Urgencia,Otitis externa,70.43
+VM-1694,AN-0494,SD-09,2025-02-26 19:19:03,Vacunacion,Otitis externa,22.17
+VM-1695,AN-0082,SD-02,2026-02-18 05:06:03,Revision,Estado general bueno,419.05
+VM-1696,AN-0132,SD-02,2024-11-19 15:48:03,Urgencia,Estado general bueno,152.8
+VM-1697,AN-0375,SD-06,2026-02-03 22:48:03,Revision,Herida en pata trasera,188.48
+VM-1698,AN-0191,SD-02,2025-07-26 12:18:03,Urgencia,Soplo cardiaco detectado,296.76
+VM-1699,AN-0379,SD-01,2025-06-19 09:35:03,Operacion,Herida en pata trasera,248.92
+VM-1700,AN-0257,SD-10,2024-09-03 04:13:03,Operacion,Herida en pata trasera,29.34
+VM-1701,AN-0078,SD-10,2025-06-25 20:10:03,Urgencia,Leve deshidratacion,25.08
+VM-1702,AN-0377,SD-03,2026-01-09 16:58:03,Operacion,Alergia alimentaria,372.86
+VM-1703,AN-0010,SD-07,2024-05-06 15:08:03,Revision,Leve deshidratacion,280.46
+VM-1704,AN-0245,SD-05,2025-03-06 00:38:03,Revision,Parasitos detectados,207.43
+VM-1705,AN-0245,SD-04,2024-09-11 15:19:03,Operacion,Leve deshidratacion,362.1
+VM-1706,AN-0454,SD-04,2025-03-22 07:35:03,Operacion,Herida en pata trasera,58.01
+VM-1707,AN-0322,SD-08,2025-04-25 14:31:03,Vacunacion,Cachorro sano,437.57
+VM-1708,AN-0312,SD-04,2024-12-15 18:18:03,Vacunacion,Estado general bueno,130.58
+VM-1709,AN-0144,SD-03,2024-06-08 17:37:03,Operacion,Parasitos detectados,92.32
+VM-1710,AN-0484,SD-10,2025-09-10 16:16:03,Urgencia,Leve deshidratacion,346.13
+VM-1711,AN-0303,SD-07,2024-08-08 21:36:03,Revision,Estado general bueno,236.42
+VM-1712,AN-0461,SD-10,2026-02-27 23:55:03,Revision,Estado general bueno,58.95
+VM-1713,AN-0084,SD-06,2025-11-06 01:40:03,Revision,Herida en pata trasera,55.89
+VM-1714,AN-0216,SD-05,2024-07-15 00:44:03,Urgencia,Alergia alimentaria,201.33
+VM-1715,AN-0322,SD-02,2024-11-01 05:16:03,Vacunacion,Soplo cardiaco detectado,21.35
+VM-1716,AN-0147,SD-07,2025-05-07 02:35:03,Revision,Alergia alimentaria,34.03
+VM-1717,AN-0337,SD-04,2026-02-26 00:42:03,Operacion,Cachorro sano,322.33
+VM-1718,AN-0480,SD-05,2025-02-14 21:38:03,Vacunacion,Control rutinario ok,261.19
+VM-1719,AN-0018,SD-09,2024-05-22 00:12:03,Urgencia,Control rutinario ok,331.82
+VM-1720,AN-0222,SD-06,2025-06-06 21:07:03,Urgencia,Cachorro sano,207.53
+VM-1721,AN-0130,SD-02,2025-03-04 17:50:03,Operacion,Estado general bueno,197.16
+VM-1722,AN-0257,SD-01,2024-06-24 05:37:03,Urgencia,Estado general bueno,65.61
+VM-1723,AN-0073,SD-02,2025-11-21 08:10:03,Operacion,Herida en pata trasera,327.56
+VM-1724,AN-0031,SD-03,2025-06-05 08:41:03,Urgencia,Parasitos detectados,363.27
+VM-1725,AN-0027,SD-08,2026-01-24 21:41:03,Urgencia,Estado general bueno,84.98
+VM-1726,AN-0291,SD-06,2026-04-17 21:56:03,Operacion,Leve deshidratacion,347.27
+VM-1727,AN-0300,SD-07,2025-04-23 00:24:03,Urgencia,Parasitos detectados,125.13
+VM-1728,AN-0011,SD-05,2024-08-28 14:50:03,Vacunacion,Alergia alimentaria,246.28
+VM-1729,AN-0213,SD-02,2024-07-07 12:36:03,Vacunacion,Estado general bueno,260.37
+VM-1730,AN-0220,SD-03,2025-03-01 20:48:03,Operacion,Cachorro sano,92.51
+VM-1731,AN-0463,SD-06,2024-07-23 00:40:03,Revision,Parasitos detectados,201.99
+VM-1732,AN-0398,SD-03,2026-04-28 21:00:03,Vacunacion,Cachorro sano,369.49
+VM-1733,AN-0118,SD-06,2024-09-25 06:40:03,Urgencia,Alergia alimentaria,246.77
+VM-1734,AN-0347,SD-05,2025-09-11 15:28:03,Vacunacion,Alergia alimentaria,306.73
+VM-1735,AN-0331,SD-02,2025-05-01 05:42:03,Vacunacion,Herida en pata trasera,361.84
+VM-1736,AN-0137,SD-04,2025-02-27 17:55:03,Revision,Leve deshidratacion,401.66
+VM-1737,AN-0331,SD-03,2025-08-12 13:50:03,Vacunacion,Leve deshidratacion,159.73
+VM-1738,AN-0459,SD-06,2024-10-25 19:27:03,Operacion,Cachorro sano,233.38
+VM-1739,AN-0035,SD-09,2025-01-03 14:35:03,Vacunacion,Control rutinario ok,385.7
+VM-1740,AN-0201,SD-03,2024-12-19 11:24:03,Operacion,Estado general bueno,34.0
+VM-1741,AN-0290,SD-07,2025-11-17 03:47:03,Revision,Otitis externa,99.02
+VM-1742,AN-0084,SD-06,2025-03-05 22:30:03,Urgencia,Cachorro sano,103.86
+VM-1743,AN-0358,SD-06,2024-06-23 09:23:03,Revision,Cachorro sano,447.8
+VM-1744,AN-0412,SD-09,2025-11-29 19:14:03,Vacunacion,Herida en pata trasera,360.6
+VM-1745,AN-0393,SD-05,2024-06-21 20:26:03,Revision,Soplo cardiaco detectado,202.95
+VM-1746,AN-0179,SD-06,2025-10-28 15:13:03,Urgencia,Alergia alimentaria,187.87
+VM-1747,AN-0171,SD-08,2024-06-14 17:32:03,Operacion,Herida en pata trasera,192.36
+VM-1748,AN-0341,SD-03,2025-02-09 12:05:03,Revision,Parasitos detectados,141.77
+VM-1749,AN-0240,SD-06,2025-03-15 23:10:03,Operacion,Cachorro sano,402.24
+VM-1750,AN-0165,SD-01,2025-12-30 22:16:03,Revision,Alergia alimentaria,328.81
+VM-1751,AN-0382,SD-07,2025-12-06 11:42:03,Urgencia,Cachorro sano,220.58
+VM-1752,AN-0023,SD-09,2025-12-25 14:13:03,Vacunacion,Alergia alimentaria,78.41
+VM-1753,AN-0402,SD-05,2025-10-20 14:42:03,Vacunacion,Otitis externa,138.57
+VM-1754,AN-0026,SD-03,2025-11-20 22:30:03,Urgencia,Soplo cardiaco detectado,323.24
+VM-1755,AN-0023,SD-03,2025-07-28 18:01:03,Revision,Control rutinario ok,229.36
+VM-1756,AN-0246,SD-06,2024-12-02 19:35:03,Operacion,Alergia alimentaria,404.52
+VM-1757,AN-0479,SD-09,2024-06-07 14:30:03,Vacunacion,Estado general bueno,113.04
+VM-1758,AN-0051,SD-06,2024-11-20 09:16:03,Vacunacion,Estado general bueno,344.13
+VM-1759,AN-0492,SD-09,2025-12-12 21:21:03,Vacunacion,Otitis externa,142.99
+VM-1760,AN-0030,SD-06,2024-11-21 04:28:03,Vacunacion,Herida en pata trasera,80.46
+VM-1761,AN-0442,SD-07,2025-07-16 17:36:03,Operacion,Herida en pata trasera,61.99
+VM-1762,AN-0191,SD-02,2024-07-06 13:40:03,Revision,Herida en pata trasera,21.36
+VM-1763,AN-0071,SD-08,2026-04-19 14:44:03,Operacion,Soplo cardiaco detectado,314.98
+VM-1764,AN-0007,SD-08,2024-07-20 04:14:03,Urgencia,Alergia alimentaria,443.59
+VM-1765,AN-0437,SD-07,2024-11-20 09:32:03,Revision,Soplo cardiaco detectado,438.59
+VM-1766,AN-0464,SD-04,2025-01-02 19:53:03,Vacunacion,Herida en pata trasera,351.71
+VM-1767,AN-0252,SD-08,2025-09-30 22:13:03,Revision,Soplo cardiaco detectado,344.33
+VM-1768,AN-0300,SD-04,2025-10-16 14:08:03,Urgencia,Otitis externa,416.44
+VM-1769,AN-0472,SD-10,2026-04-10 18:46:03,Operacion,Cachorro sano,279.26
+VM-1770,AN-0199,SD-10,2025-09-27 09:27:03,Operacion,Estado general bueno,307.09
+VM-1771,AN-0380,SD-03,2025-02-16 05:55:03,Revision,Alergia alimentaria,203.49
+VM-1772,AN-0304,SD-10,2025-03-18 19:39:03,Revision,Otitis externa,154.95
+VM-1773,AN-0070,SD-05,2026-03-05 15:55:03,Revision,Control rutinario ok,187.04
+VM-1774,AN-0224,SD-04,2024-05-15 13:04:03,Revision,Control rutinario ok,134.84
+VM-1775,AN-0168,SD-10,2026-03-16 21:15:03,Operacion,Soplo cardiaco detectado,185.45
+VM-1776,AN-0135,SD-10,2026-04-29 19:35:03,Operacion,Herida en pata trasera,78.77
+VM-1777,AN-0494,SD-02,2024-12-02 06:27:03,Revision,Estado general bueno,79.8
+VM-1778,AN-0439,SD-08,2025-05-18 18:51:03,Operacion,Soplo cardiaco detectado,277.42
+VM-1779,AN-0105,SD-03,2024-08-14 07:54:03,Revision,Herida en pata trasera,431.13
+VM-1780,AN-0261,SD-10,2024-05-13 10:34:03,Revision,Soplo cardiaco detectado,365.75
+VM-1781,AN-0226,SD-10,2025-12-03 01:48:03,Revision,Control rutinario ok,333.41
+VM-1782,AN-0010,SD-03,2025-06-07 11:59:03,Vacunacion,Alergia alimentaria,68.73
+VM-1783,AN-0486,SD-08,2025-12-02 06:17:03,Vacunacion,Leve deshidratacion,363.9
+VM-1784,AN-0493,SD-02,2025-12-11 20:53:03,Revision,Control rutinario ok,133.02
+VM-1785,AN-0255,SD-05,2026-04-20 04:51:03,Operacion,Control rutinario ok,64.71
+VM-1786,AN-0177,SD-09,2024-08-20 16:49:03,Urgencia,Soplo cardiaco detectado,257.24
+VM-1787,AN-0331,SD-05,2025-04-01 15:08:03,Operacion,Otitis externa,449.15
+VM-1788,AN-0117,SD-05,2025-05-25 23:46:03,Urgencia,Estado general bueno,366.62
+VM-1789,AN-0408,SD-03,2025-05-12 08:25:03,Vacunacion,Herida en pata trasera,263.81
+VM-1790,AN-0215,SD-08,2025-08-29 15:37:03,Urgencia,Cachorro sano,96.32
+VM-1791,AN-0074,SD-04,2025-01-07 19:29:03,Urgencia,Alergia alimentaria,361.58
+VM-1792,AN-0005,SD-04,2025-06-07 06:18:03,Vacunacion,Cachorro sano,39.7
+VM-1793,AN-0100,SD-02,2025-06-01 07:43:03,Operacion,Alergia alimentaria,354.46
+VM-1794,AN-0344,SD-07,2024-06-21 08:00:03,Revision,Parasitos detectados,345.28
+VM-1795,AN-0146,SD-02,2025-07-13 09:44:03,Revision,Estado general bueno,318.57
+VM-1796,AN-0221,SD-08,2025-02-17 19:26:03,Operacion,Soplo cardiaco detectado,304.19
+VM-1797,AN-0291,SD-04,2024-09-02 09:57:03,Vacunacion,Cachorro sano,328.08
+VM-1798,AN-0376,SD-08,2025-10-25 02:55:03,Revision,Estado general bueno,337.63
+VM-1799,AN-0352,SD-09,2024-11-09 11:09:03,Urgencia,Herida en pata trasera,204.25
+VM-1800,AN-0481,SD-07,2025-08-01 12:27:03,Urgencia,Cachorro sano,116.93
+VM-1801,AN-0215,SD-05,2025-10-12 16:12:03,Operacion,Parasitos detectados,329.52
+VM-1802,AN-0123,SD-01,2025-11-13 15:34:03,Urgencia,Alergia alimentaria,188.17
+VM-1803,AN-0352,SD-09,2024-11-22 19:35:03,Urgencia,Herida en pata trasera,125.59
+VM-1804,AN-0345,SD-05,2025-08-29 14:13:03,Vacunacion,Alergia alimentaria,138.69
+VM-1805,AN-0291,SD-09,2025-07-25 08:28:03,Vacunacion,Parasitos detectados,337.75
+VM-1806,AN-0084,SD-01,2024-10-18 08:31:03,Operacion,Alergia alimentaria,83.63
+VM-1807,AN-0249,SD-02,2024-07-12 02:49:03,Vacunacion,Estado general bueno,432.13
+VM-1808,AN-0152,SD-01,2024-07-07 18:32:03,Urgencia,Herida en pata trasera,43.58
+VM-1809,AN-0233,SD-02,2025-03-10 17:03:03,Urgencia,Parasitos detectados,372.28
+VM-1810,AN-0441,SD-02,2024-10-31 10:08:03,Vacunacion,Leve deshidratacion,296.18
+VM-1811,AN-0418,SD-02,2025-03-10 17:33:03,Revision,Soplo cardiaco detectado,157.92
+VM-1812,AN-0377,SD-09,2025-06-20 06:17:03,Urgencia,Parasitos detectados,430.14
+VM-1813,AN-0025,SD-10,2024-08-23 17:05:03,Revision,Parasitos detectados,28.4
+VM-1814,AN-0127,SD-10,2024-09-29 07:57:03,Urgencia,Otitis externa,246.08
+VM-1815,AN-0064,SD-07,2025-06-01 01:59:03,Revision,Estado general bueno,402.99
+VM-1816,AN-0166,SD-08,2026-01-03 11:01:03,Operacion,Leve deshidratacion,51.57
+VM-1817,AN-0233,SD-01,2025-07-28 07:50:03,Vacunacion,Parasitos detectados,144.7
+VM-1818,AN-0114,SD-03,2025-11-04 00:49:03,Vacunacion,Herida en pata trasera,84.63
+VM-1819,AN-0452,SD-04,2026-01-17 08:57:03,Urgencia,Soplo cardiaco detectado,92.64
+VM-1820,AN-0361,SD-07,2026-02-27 21:12:03,Operacion,Otitis externa,113.59
+VM-1821,AN-0129,SD-05,2025-01-28 19:49:03,Operacion,Soplo cardiaco detectado,116.75
+VM-1822,AN-0487,SD-09,2026-04-19 04:59:03,Operacion,Otitis externa,161.91
+VM-1823,AN-0317,SD-10,2025-01-06 05:35:03,Operacion,Otitis externa,97.89
+VM-1824,AN-0067,SD-01,2025-11-08 01:03:03,Vacunacion,Soplo cardiaco detectado,148.63
+VM-1825,AN-0114,SD-01,2025-01-19 01:56:03,Vacunacion,Estado general bueno,356.17
+VM-1826,AN-0396,SD-09,2025-04-16 18:05:03,Urgencia,Otitis externa,244.68
+VM-1827,AN-0030,SD-07,2026-02-27 10:30:03,Operacion,Control rutinario ok,356.81
+VM-1828,AN-0135,SD-02,2024-12-02 12:59:03,Operacion,Soplo cardiaco detectado,89.87
+VM-1829,AN-0350,SD-03,2025-05-30 22:27:03,Operacion,Soplo cardiaco detectado,106.01
+VM-1830,AN-0364,SD-02,2024-09-12 01:26:03,Operacion,Estado general bueno,220.37
+VM-1831,AN-0491,SD-07,2025-01-01 04:35:03,Revision,Control rutinario ok,133.89
+VM-1832,AN-0242,SD-08,2025-12-23 13:22:03,Revision,Cachorro sano,32.05
+VM-1833,AN-0245,SD-04,2025-12-17 23:45:03,Revision,Alergia alimentaria,292.26
+VM-1834,AN-0462,SD-04,2025-11-13 11:12:03,Vacunacion,Alergia alimentaria,260.45
+VM-1835,AN-0211,SD-02,2026-02-06 13:31:03,Urgencia,Estado general bueno,438.86
+VM-1836,AN-0207,SD-10,2024-07-17 02:58:03,Vacunacion,Otitis externa,357.09
+VM-1837,AN-0242,SD-03,2024-10-29 16:54:03,Operacion,Control rutinario ok,416.17
+VM-1838,AN-0235,SD-06,2026-02-07 05:34:03,Urgencia,Estado general bueno,35.66
+VM-1839,AN-0500,SD-10,2025-05-08 05:21:03,Revision,Soplo cardiaco detectado,266.72
+VM-1840,AN-0388,SD-07,2024-07-08 01:41:03,Revision,Alergia alimentaria,256.5
+VM-1841,AN-0036,SD-04,2024-07-03 06:18:03,Vacunacion,Leve deshidratacion,150.19
+VM-1842,AN-0186,SD-07,2025-05-18 05:02:03,Operacion,Otitis externa,311.39
+VM-1843,AN-0191,SD-06,2024-06-03 20:50:03,Operacion,Parasitos detectados,257.2
+VM-1844,AN-0229,SD-04,2025-04-23 20:06:03,Vacunacion,Estado general bueno,446.08
+VM-1845,AN-0170,SD-03,2026-04-19 00:41:03,Vacunacion,Otitis externa,260.02
+VM-1846,AN-0400,SD-09,2025-05-12 08:02:03,Vacunacion,Leve deshidratacion,115.43
+VM-1847,AN-0294,SD-01,2025-09-09 09:26:03,Vacunacion,Otitis externa,103.18
+VM-1848,AN-0214,SD-09,2025-05-04 20:44:03,Vacunacion,Control rutinario ok,374.57
+VM-1849,AN-0385,SD-02,2024-07-19 14:07:03,Urgencia,Cachorro sano,365.16
+VM-1850,AN-0231,SD-03,2024-05-13 21:46:03,Urgencia,Leve deshidratacion,405.57
+VM-1851,AN-0455,SD-10,2024-07-12 16:09:03,Revision,Herida en pata trasera,68.08
+VM-1852,AN-0076,SD-09,2026-04-19 11:30:03,Vacunacion,Parasitos detectados,142.3
+VM-1853,AN-0236,SD-01,2025-07-28 14:26:03,Urgencia,Soplo cardiaco detectado,238.22
+VM-1854,AN-0054,SD-05,2024-06-05 09:52:03,Operacion,Herida en pata trasera,38.87
+VM-1855,AN-0180,SD-05,2024-11-14 08:59:03,Revision,Control rutinario ok,121.36
+VM-1856,AN-0154,SD-04,2024-06-12 10:25:03,Vacunacion,Otitis externa,123.82
+VM-1857,AN-0143,SD-01,2025-06-30 13:43:03,Vacunacion,Herida en pata trasera,261.14
+VM-1858,AN-0448,SD-01,2024-08-25 03:40:03,Vacunacion,Leve deshidratacion,110.13
+VM-1859,AN-0208,SD-05,2025-02-16 08:20:03,Vacunacion,Parasitos detectados,308.66
+VM-1860,AN-0166,SD-04,2024-09-12 23:23:03,Revision,Estado general bueno,199.93
+VM-1861,AN-0093,SD-09,2025-05-02 02:21:03,Revision,Herida en pata trasera,110.59
+VM-1862,AN-0326,SD-05,2024-07-03 01:51:03,Vacunacion,Herida en pata trasera,354.33
+VM-1863,AN-0133,SD-05,2024-08-25 09:20:03,Operacion,Alergia alimentaria,157.48
+VM-1864,AN-0272,SD-08,2026-04-23 03:15:03,Urgencia,Estado general bueno,286.77
+VM-1865,AN-0163,SD-08,2025-06-29 03:38:03,Revision,Soplo cardiaco detectado,129.9
+VM-1866,AN-0428,SD-03,2025-11-09 08:29:03,Revision,Otitis externa,432.13
+VM-1867,AN-0190,SD-10,2024-05-27 01:50:03,Urgencia,Herida en pata trasera,427.38
+VM-1868,AN-0139,SD-05,2024-05-10 00:54:03,Vacunacion,Otitis externa,295.94
+VM-1869,AN-0066,SD-03,2025-08-08 13:03:03,Operacion,Soplo cardiaco detectado,303.1
+VM-1870,AN-0103,SD-01,2025-12-03 04:32:03,Urgencia,Soplo cardiaco detectado,252.12
+VM-1871,AN-0199,SD-07,2025-10-25 06:06:03,Urgencia,Parasitos detectados,114.76
+VM-1872,AN-0208,SD-08,2026-01-24 21:27:03,Revision,Estado general bueno,335.42
+VM-1873,AN-0115,SD-01,2026-03-01 23:46:03,Vacunacion,Parasitos detectados,101.03
+VM-1874,AN-0117,SD-03,2024-05-15 18:00:03,Revision,Control rutinario ok,248.6
+VM-1875,AN-0017,SD-07,2025-06-09 01:56:03,Operacion,Soplo cardiaco detectado,447.9
+VM-1876,AN-0172,SD-08,2024-10-20 11:03:03,Operacion,Control rutinario ok,130.18
+VM-1877,AN-0105,SD-01,2025-09-11 07:43:03,Operacion,Herida en pata trasera,94.8
+VM-1878,AN-0451,SD-04,2025-10-18 20:30:03,Urgencia,Alergia alimentaria,360.19
+VM-1879,AN-0443,SD-04,2025-02-16 01:23:03,Operacion,Soplo cardiaco detectado,395.07
+VM-1880,AN-0055,SD-01,2026-02-06 20:07:03,Operacion,Cachorro sano,408.93
+VM-1881,AN-0202,SD-04,2026-02-08 04:06:03,Operacion,Cachorro sano,340.07
+VM-1882,AN-0364,SD-01,2025-08-09 06:34:03,Revision,Estado general bueno,22.55
+VM-1883,AN-0416,SD-02,2025-09-06 04:08:03,Vacunacion,Alergia alimentaria,411.03
+VM-1884,AN-0252,SD-06,2026-02-21 22:44:03,Revision,Cachorro sano,430.03
+VM-1885,AN-0237,SD-05,2025-02-27 17:06:03,Revision,Soplo cardiaco detectado,333.87
+VM-1886,AN-0265,SD-10,2026-01-23 10:25:03,Operacion,Herida en pata trasera,273.15
+VM-1887,AN-0186,SD-04,2025-03-09 00:32:03,Revision,Leve deshidratacion,319.38
+VM-1888,AN-0232,SD-08,2025-12-13 10:21:03,Vacunacion,Alergia alimentaria,154.77
+VM-1889,AN-0214,SD-01,2024-06-04 08:30:03,Vacunacion,Herida en pata trasera,429.41
+VM-1890,AN-0111,SD-01,2024-08-02 04:26:03,Revision,Leve deshidratacion,407.07
+VM-1891,AN-0178,SD-06,2026-01-20 01:27:03,Urgencia,Soplo cardiaco detectado,74.39
+VM-1892,AN-0205,SD-06,2024-05-19 12:54:03,Vacunacion,Alergia alimentaria,365.28
+VM-1893,AN-0154,SD-02,2025-05-21 07:33:03,Urgencia,Cachorro sano,185.64
+VM-1894,AN-0089,SD-03,2025-04-19 00:47:03,Revision,Alergia alimentaria,283.26
+VM-1895,AN-0011,SD-05,2025-04-24 07:57:03,Vacunacion,Cachorro sano,234.33
+VM-1896,AN-0072,SD-02,2026-04-21 16:00:03,Revision,Estado general bueno,273.38
+VM-1897,AN-0002,SD-03,2025-07-25 12:43:03,Operacion,Cachorro sano,449.95
+VM-1898,AN-0284,SD-08,2024-05-26 02:03:03,Vacunacion,Cachorro sano,152.27
+VM-1899,AN-0335,SD-04,2025-10-17 07:43:03,Revision,Cachorro sano,46.93
+VM-1900,AN-0478,SD-05,2024-09-06 04:39:03,Vacunacion,Alergia alimentaria,416.55
+VM-1901,AN-0480,SD-04,2024-08-02 14:10:03,Operacion,Otitis externa,47.72
+VM-1902,AN-0440,SD-10,2025-07-23 21:22:03,Operacion,Herida en pata trasera,188.74
+VM-1903,AN-0325,SD-08,2024-10-21 17:46:03,Vacunacion,Otitis externa,79.63
+VM-1904,AN-0260,SD-10,2025-03-06 23:41:03,Urgencia,Soplo cardiaco detectado,392.88
+VM-1905,AN-0379,SD-04,2025-07-13 19:34:03,Urgencia,Soplo cardiaco detectado,366.02
+VM-1906,AN-0374,SD-09,2025-07-28 17:01:03,Vacunacion,Cachorro sano,433.5
+VM-1907,AN-0323,SD-04,2025-12-16 00:34:03,Revision,Estado general bueno,158.87
+VM-1908,AN-0486,SD-10,2024-08-31 04:16:03,Operacion,Leve deshidratacion,285.31
+VM-1909,AN-0135,SD-04,2024-10-31 02:38:03,Operacion,Herida en pata trasera,358.22
+VM-1910,AN-0149,SD-02,2025-08-31 07:02:03,Revision,Leve deshidratacion,347.84
+VM-1911,AN-0371,SD-09,2024-11-28 12:24:03,Operacion,Estado general bueno,398.34
+VM-1912,AN-0137,SD-06,2024-10-05 01:08:03,Operacion,Otitis externa,275.77
+VM-1913,AN-0123,SD-07,2025-05-07 09:26:03,Revision,Alergia alimentaria,145.58
+VM-1914,AN-0319,SD-02,2025-08-03 10:53:03,Vacunacion,Herida en pata trasera,208.03
+VM-1915,AN-0045,SD-07,2024-07-05 03:03:03,Urgencia,Estado general bueno,393.62
+VM-1916,AN-0086,SD-10,2025-01-05 17:20:03,Revision,Soplo cardiaco detectado,41.01
+VM-1917,AN-0302,SD-05,2025-03-14 14:27:03,Vacunacion,Leve deshidratacion,35.68
+VM-1918,AN-0334,SD-06,2024-12-21 07:54:03,Vacunacion,Control rutinario ok,328.58
+VM-1919,AN-0031,SD-01,2025-02-10 00:17:03,Vacunacion,Alergia alimentaria,217.29
+VM-1920,AN-0113,SD-06,2024-05-10 03:14:03,Urgencia,Soplo cardiaco detectado,183.44
+VM-1921,AN-0409,SD-10,2026-02-14 12:24:03,Vacunacion,Herida en pata trasera,412.59
+VM-1922,AN-0405,SD-02,2024-07-18 17:27:03,Revision,Herida en pata trasera,379.25
+VM-1923,AN-0056,SD-08,2024-09-07 17:35:03,Urgencia,Parasitos detectados,415.38
+VM-1924,AN-0431,SD-06,2025-11-11 06:17:03,Vacunacion,Estado general bueno,401.11
+VM-1925,AN-0258,SD-08,2025-01-15 12:58:03,Revision,Otitis externa,220.32
+VM-1926,AN-0485,SD-06,2025-01-17 21:20:03,Urgencia,Soplo cardiaco detectado,346.48
+VM-1927,AN-0378,SD-04,2025-04-08 07:56:03,Revision,Otitis externa,424.55
+VM-1928,AN-0251,SD-08,2025-02-04 12:17:03,Vacunacion,Otitis externa,36.36
+VM-1929,AN-0427,SD-03,2025-02-18 16:00:03,Urgencia,Leve deshidratacion,157.27
+VM-1930,AN-0316,SD-06,2025-05-08 05:35:03,Urgencia,Estado general bueno,31.56
+VM-1931,AN-0149,SD-08,2026-01-24 16:21:03,Vacunacion,Otitis externa,146.86
+VM-1932,AN-0400,SD-02,2025-06-11 08:32:03,Operacion,Herida en pata trasera,394.37
+VM-1933,AN-0125,SD-09,2024-07-30 20:02:03,Operacion,Cachorro sano,52.66
+VM-1934,AN-0267,SD-03,2025-02-11 04:02:03,Vacunacion,Otitis externa,129.13
+VM-1935,AN-0024,SD-09,2025-05-23 01:49:03,Vacunacion,Alergia alimentaria,86.6
+VM-1936,AN-0456,SD-06,2025-01-12 17:54:03,Revision,Alergia alimentaria,402.97
+VM-1937,AN-0432,SD-01,2026-01-10 20:50:03,Operacion,Soplo cardiaco detectado,384.95
+VM-1938,AN-0392,SD-06,2025-11-23 03:18:03,Vacunacion,Leve deshidratacion,117.61
+VM-1939,AN-0107,SD-01,2024-10-18 14:58:03,Operacion,Estado general bueno,64.99
+VM-1940,AN-0439,SD-09,2024-07-14 15:39:03,Vacunacion,Parasitos detectados,395.54
+VM-1941,AN-0165,SD-01,2024-11-28 21:57:03,Revision,Parasitos detectados,72.1
+VM-1942,AN-0418,SD-04,2024-07-10 18:09:03,Operacion,Cachorro sano,445.85
+VM-1943,AN-0345,SD-06,2024-09-19 18:53:03,Vacunacion,Alergia alimentaria,206.7
+VM-1944,AN-0309,SD-06,2025-10-15 03:32:03,Vacunacion,Cachorro sano,267.91
+VM-1945,AN-0301,SD-04,2024-06-27 02:44:03,Urgencia,Leve deshidratacion,361.73
+VM-1946,AN-0011,SD-07,2024-06-07 08:47:03,Urgencia,Otitis externa,120.33
+VM-1947,AN-0373,SD-02,2025-03-15 11:26:03,Urgencia,Estado general bueno,223.05
+VM-1948,AN-0276,SD-05,2026-04-25 21:45:03,Revision,Control rutinario ok,37.87
+VM-1949,AN-0323,SD-08,2024-11-17 03:26:03,Urgencia,Estado general bueno,181.5
+VM-1950,AN-0039,SD-01,2024-10-08 22:13:03,Urgencia,Parasitos detectados,329.34
+VM-1951,AN-0082,SD-08,2025-02-25 03:06:03,Urgencia,Parasitos detectados,103.93
+VM-1952,AN-0464,SD-01,2025-09-10 07:59:03,Urgencia,Soplo cardiaco detectado,285.45
+VM-1953,AN-0268,SD-08,2024-08-18 23:40:03,Revision,Control rutinario ok,89.04
+VM-1954,AN-0422,SD-01,2026-02-27 17:20:03,Revision,Estado general bueno,379.98
+VM-1955,AN-0053,SD-04,2025-08-04 10:08:03,Vacunacion,Estado general bueno,196.78
+VM-1956,AN-0132,SD-10,2024-08-25 12:48:03,Operacion,Cachorro sano,437.71
+VM-1957,AN-0475,SD-10,2025-08-20 18:57:03,Revision,Alergia alimentaria,40.77
+VM-1958,AN-0219,SD-10,2025-06-18 17:29:03,Operacion,Cachorro sano,274.46
+VM-1959,AN-0156,SD-06,2026-03-28 20:37:03,Operacion,Estado general bueno,173.67
+VM-1960,AN-0214,SD-06,2025-03-21 20:22:03,Urgencia,Estado general bueno,267.73
+VM-1961,AN-0399,SD-02,2024-10-02 11:04:03,Operacion,Soplo cardiaco detectado,280.81
+VM-1962,AN-0281,SD-04,2024-12-10 05:04:03,Revision,Leve deshidratacion,207.84
+VM-1963,AN-0286,SD-05,2025-09-11 03:25:03,Operacion,Herida en pata trasera,73.39
+VM-1964,AN-0202,SD-09,2024-05-24 19:18:03,Revision,Soplo cardiaco detectado,126.29
+VM-1965,AN-0230,SD-09,2024-12-11 09:31:03,Vacunacion,Control rutinario ok,354.06
+VM-1966,AN-0079,SD-05,2025-10-29 20:33:03,Operacion,Alergia alimentaria,215.57
+VM-1967,AN-0282,SD-06,2024-11-22 09:11:03,Vacunacion,Parasitos detectados,125.52
+VM-1968,AN-0179,SD-06,2025-03-25 14:01:03,Operacion,Alergia alimentaria,289.1
+VM-1969,AN-0484,SD-07,2024-05-25 12:49:03,Revision,Soplo cardiaco detectado,363.7
+VM-1970,AN-0353,SD-08,2025-06-09 00:36:03,Vacunacion,Otitis externa,144.2
+VM-1971,AN-0433,SD-05,2024-07-30 04:12:03,Revision,Cachorro sano,276.6
+VM-1972,AN-0060,SD-08,2025-11-02 02:23:03,Vacunacion,Alergia alimentaria,167.21
+VM-1973,AN-0254,SD-04,2024-10-22 20:57:03,Vacunacion,Estado general bueno,393.99
+VM-1974,AN-0325,SD-06,2025-09-05 08:19:03,Operacion,Cachorro sano,176.44
+VM-1975,AN-0281,SD-07,2026-03-08 17:43:03,Revision,Leve deshidratacion,432.26
+VM-1976,AN-0362,SD-10,2025-12-29 18:00:03,Urgencia,Herida en pata trasera,200.01
+VM-1977,AN-0480,SD-02,2024-11-28 23:44:03,Operacion,Leve deshidratacion,187.97
+VM-1978,AN-0241,SD-01,2025-12-21 11:58:03,Operacion,Otitis externa,343.44
+VM-1979,AN-0144,SD-03,2025-03-15 19:42:03,Revision,Soplo cardiaco detectado,21.94
+VM-1980,AN-0278,SD-08,2024-08-15 03:00:03,Vacunacion,Herida en pata trasera,222.49
+VM-1981,AN-0171,SD-02,2025-06-04 02:29:03,Vacunacion,Alergia alimentaria,345.05
+VM-1982,AN-0347,SD-06,2024-07-25 18:38:03,Vacunacion,Alergia alimentaria,252.67
+VM-1983,AN-0172,SD-10,2025-07-16 09:15:03,Urgencia,Soplo cardiaco detectado,213.93
+VM-1984,AN-0373,SD-09,2024-05-07 03:44:03,Operacion,Herida en pata trasera,430.1
+VM-1985,AN-0461,SD-03,2025-09-21 17:11:03,Revision,Cachorro sano,383.81
+VM-1986,AN-0184,SD-03,2025-03-07 01:24:03,Revision,Parasitos detectados,39.65
+VM-1987,AN-0306,SD-02,2024-09-01 22:28:03,Urgencia,Herida en pata trasera,434.35
+VM-1988,AN-0460,SD-06,2025-05-27 04:10:03,Revision,Parasitos detectados,250.46
+VM-1989,AN-0188,SD-09,2025-04-27 20:14:03,Urgencia,Leve deshidratacion,129.46
+VM-1990,AN-0189,SD-07,2024-09-28 11:49:03,Revision,Alergia alimentaria,70.67
+VM-1991,AN-0259,SD-09,2025-11-13 21:51:03,Urgencia,Soplo cardiaco detectado,37.63
+VM-1992,AN-0394,SD-09,2024-09-08 11:12:03,Vacunacion,Soplo cardiaco detectado,375.03
+VM-1993,AN-0102,SD-06,2025-05-15 04:02:03,Urgencia,Otitis externa,252.49
+VM-1994,AN-0060,SD-02,2025-12-15 18:48:03,Vacunacion,Parasitos detectados,240.05
+VM-1995,AN-0085,SD-05,2025-09-12 20:21:03,Vacunacion,Soplo cardiaco detectado,291.76
+VM-1996,AN-0359,SD-08,2025-12-09 14:48:03,Revision,Herida en pata trasera,312.57
+VM-1997,AN-0200,SD-09,2024-08-15 23:34:03,Vacunacion,Estado general bueno,101.97
+VM-1998,AN-0453,SD-10,2024-10-03 04:41:03,Operacion,Estado general bueno,74.65
+VM-1999,AN-0418,SD-10,2026-02-26 16:56:03,Revision,Alergia alimentaria,344.68
+VM-2000,AN-0101,SD-07,2025-05-28 12:46:03,Operacion,Cachorro sano,77.63

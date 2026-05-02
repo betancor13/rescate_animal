@@ -1,0 +1,11 @@
+id_sede,nombre_sede,tipo_instalacion,capacidad_maxima,direccion,ciudad,codigo_postal,telefono,responsable_sede,es_activa,fecha_actualizacion
+SD-01,Refugio Sierra Nevada,Montaña,40,"Ctra. de la Sierra, km 12",Monachil,1840,958123456,Juan Perez,True,2023-10-27 10:00:00
+SD-02,  REFUGIO POQUEIRA  ,Alta Montaña,60,Barranco del Poqueira s/n,Capileira,18412,958654321,Maria Lopez,True,2023-10-27 11:15:00
+SD-03,Refugio Postero Alto,Montaña,65,Loma de Enmedio s/n,Jerez del Marquesado,18511,600700800,Elena Sanz,False,2023-10-26 18:00:00
+SD-04,  REFUGIO SAN FRANCISCO  ,Historico,20,Peñones de San Francisco,Monachil,18196,958111222,Carlos Ruiz,True,2023-10-27 09:30:00
+SD-05,Refugio La Cucaracha,Vivac,-50,Verea de la Estrella,Guejar Sierra,18191,958999888,Luis Gomez,True,2023-10-27 12:00:00
+SD-06,Refugio Elorrieta,Vivac,115,Cresta de los Tajos,Lanteira,18400,655443322,Marta Tello,False,27/10/2023
+SD-07,Albergue Puerto de la Ragua,Albergue,30,Puerto de la Ragua s/n,Ferreira,18517,958000111,Jorge Cano,True,2023-10-27 08:45:00
+SD-08,Refugio de Peña Partida,,100,Loma de los Cuartos,Guejar Sierra,18191,677889900,Ana Belen,True,2023-10-27 16:10:00
+SD-09,Albergue Inturjoven Viznar,Albergue,80,Camino de la Fuente s/n,Viznar,18179,958-111-222,Antonio Vila,True,2023-10-24 10:05:00
+SD-10,Refugio de Lanjarón,Montaña,125,Calle Real 12,Lanjarón,18420,958556677,Sofia Marin,SÍ,2023-10-27 17:30:00
